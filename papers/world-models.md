@@ -2,6 +2,125 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-11-30
+
+### [Mundo: Towards Customizable World Models](https://arxiv.org/abs/2611.37932v1)
+
+- **arXiv**: `2611.37932v1`  |  **提交日期**: 2026-11-27
+- **作者**: Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao, Zerui Gong et al.
+
+World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present Mundo, a customizable world model that represents objects and their physical properties in an editable, executable scene program. Given context views of a scene, a vision-language agent recovers the object layout and refines it through automatic visual verification and numerical fitting. The program separates spatial…
+
+---
+
+### [AMBI: Anytime Model-Based $π$-Improvement](https://arxiv.org/abs/2611.37844v1)
+
+- **arXiv**: `2611.37844v1`  |  **提交日期**: 2026-11-27
+- **作者**: Richard Gao, Shane Parr, George Konidaris
+
+Model-based reinforcement learning (RL) enables additional computation at decision time to improve policies before executing them. Traditionally, this policy improvement is facilitated by an online planning algorithm that interacts with the model. Using the learned policy as a prior, the planning algorithm specializes it to the decision at the current state. In continuous control, this pattern has demonstrated the potential for improved sample efficiency and better performance that scales with compute. At the same time, this model that enables online planning can also generate simulated…
+
+---
+
+### [LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening](https://arxiv.org/abs/2611.37632v1)
+
+- **arXiv**: `2611.37632v1`  |  **提交日期**: 2026-11-27
+- **作者**: Halid A. Kadi, John Oyekan, Kasim Terzic
+
+Manipulating cloth is a grand challenge in robotics: its many degrees of freedom yield an enormous state-action space that makes learning-based control extremely difficult to train. We present a goal-conditioned recurrent state-space model (GC-RSSM) that learns the latent dynamics of pick-and-place garment manipulation. Unlike the velocity- and position-controlled settings in which latent world models are usually studied, high-level pick-and-place is quasi-static: consecutive observations are not temporally continuous, and each transition is a single large deformation. We first show that a…
+
+---
+
+### [Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics](https://arxiv.org/abs/2611.37579v1)
+
+- **arXiv**: `2611.37579v1`  |  **提交日期**: 2026-11-27
+- **作者**: Angel Villar-Corrales, Phillip Rust, Or Tal, Revant Teotia, Dongyan Lin, Jiaang Li et al.
+
+Sight and sound provide complementary supervision on a shared time axis. Yet, audio-visual (AV) self-supervised methods commonly encode the two streams separately and align them only per clip, and few benchmarks require integrating them; we address both gaps. We introduce JEP-AV, a joint-embedding predictive architecture whose single transformer encodes video, audio, or both over a shared time axis. It predicts a teacher's assignments to learned prototypes (ProtoLoss) within and across modalities, using token-level and 500 ms chunk-level targets. Building on JEP-AV, we explore world modeling…
+
+---
+
+### [PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models](https://arxiv.org/abs/2611.37459v1)
+
+- **arXiv**: `2611.37459v1`  |  **提交日期**: 2026-11-27
+- **作者**: Nicolas Schischka, Rohit Mohan, Abhinav Valada
+
+3D semantic occupancy world models provide rich semantic and spatial scene understanding of the environment evolution. However, their training typically requires expensive human-labeled 3D semantic annotations derived from LiDAR data. Existing approaches that avoid manual 3D annotations rely on 2D supervision, which provides only indirect constraints on 3D geometry and therefore underperforms. We propose PseudoWorld, a novel framework that leverages foundation models to generate 3D semantic pseudo-labels from posed multi-view images, enabling semantic occupancy world model training without…
+
+---
+
+### [MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory](https://arxiv.org/abs/2611.37359v1)
+
+- **arXiv**: `2611.37359v1`  |  **提交日期**: 2026-11-27
+- **作者**: Ming Lin, Li Yin, Zehuan Huang, Yuzhen Wang, Yang-Tian Sun, Haoran Feng et al.
+
+Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance. However, persistent world state alone does not ensure consistent appearance beyond a streaming renderer's recent context. We present MemoRenderer, a generative world renderer with geometry-aligned visual memory. Engine-provided normal and instance maps constrain scene structure, while world coordinate maps (WCMs) and instance-level canonical coordinate maps (CCMs) establish surface correspondences across viewpoints and object motion. Code-driven retrieval uses these…
+
+---
+
+### [SocialDreamer: Imagining Social Futures for Individual Decision-Making](https://arxiv.org/abs/2611.37264v1)
+
+- **arXiv**: `2611.37264v1`  |  **提交日期**: 2026-11-27
+- **作者**: Kailai Sun, Xiaochen Chang, Ziyou Zhang, Baotong Mi, Yunpeng Chai
+
+World models use imagined futures to guide action. However, in social environments, the same proposal can elicit different responses because participants have observed different events or interpret them in light of different beliefs and goals. We introduce SocialDreamer, an ego-centric world model that treats other participants' responses as both drivers of social change and evidence about hidden social states. From its interaction history, the ego agent maintains a distribution over structured state hypotheses that distinguish each participant's physical circumstances, available information,…
+
+---
+
+### [EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization](https://arxiv.org/abs/2611.37129v1)
+
+- **arXiv**: `2611.37129v1`  |  **提交日期**: 2026-11-27
+- **作者**: Haiyan Qin, Rui Wan, Jinchen Han, Shulin Zeng, Guohao Dai, Yu Wang et al.
+
+Production inference frameworks such as vLLM and SGLang span models, devices, schedulers, and workloads. Their breadth creates a large, coupled optimization surface: retrieving editable fragments does not give a coding agent a coherent view of the complete execution path or a change's end-to-end effects. EngineTailor instead provides each model-device-workload target with a minimal but complete inference engine. It excludes unrelated serving functionality while retaining the target's complete execution and verification path. A Manager Agent turns measured bottlenecks into bounded tasks for…
+
+---
+
+### [FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation](https://arxiv.org/abs/2611.37049v1)
+
+- **arXiv**: `2611.37049v1`  |  **提交日期**: 2026-11-27
+- **作者**: Ziyuan Zhao, Yuxuan Wu, Gus Xia
+
+Current video generation models can produce high-quality, game-style videos from text prompts. Game world models build on this by injecting action control into video backbones, turning generative models into interactive game simulators. While such works move toward playable world models, maintaining consistency with underlying game rules remains a key challenge, which is crucial for human gameplay. Recent works typically address this by explicitly modeling rule-based states. However, these methods depend on deterministic logic programmed by humans or LLM agents, or on full-parameter joint…
+
+---
+
+### [World-R0: A Unified Representation for World Modeling](https://arxiv.org/abs/2611.37003v1)
+
+- **arXiv**: `2611.37003v1`  |  **提交日期**: 2026-11-27
+- **作者**: Yifeng Shi, Mingwei Xing, Xinliang Wang, Jinrang Jia, Zhenjia Li
+
+World models support video generation, action generation, and 3D scene generation, but these tasks often rely on different visual representations. Existing methods adapt foundation representations separately for each task, hindering a unified, reusable interface and potentially discarding information. We propose World-R0, a general-purpose world representation that supports causal updates and serves as a unified interface across world-modeling tasks. We compare representation adaptation strategies and develop a simple yet effective post-training approach based on asymmetric distillation. A…
+
+---
+
+### [Which World-Model Errors Matter for Training Language Agents?](https://arxiv.org/abs/2611.36982v1)
+
+- **arXiv**: `2611.36982v1`  |  **提交日期**: 2026-11-27
+- **作者**: Yuchen Mao, Zhihao Wen, Yiwen Zhao, Sijie Dong, Yimin Wang, Pan Wang et al.
+
+Language agents can practice in text world models instead of slow real environments, but simulated feedback is often wrong, and checking it by execution gives up the savings. Which errors are worth checking? Not necessarily the likeliest mislabels. Group-relative learners such as GRPO score each attempt against its peers, so errors differ sharply in how much they change the learning signal. In WebShop, executable and simulated feedback prove complementary. After a short executable warm-up, mixing them ends above either alone, while executing 40% fewer groups than executable training. Replay…
+
+---
+
+### [VolMusCo: Learning Full-Body Motion Control with Volumetric Muscles](https://arxiv.org/abs/2611.36883v1)
+
+- **arXiv**: `2611.36883v1`  |  **提交日期**: 2026-11-27
+- **作者**: Wangyingqi Ding, Yusen Feng, Kaibo He, Bingchen Han, Libin Liu
+
+We present a simulation and learning framework for full-body motion control driven by volumetric muscles. Our approach establishes two-way coupling between muscles and the skeleton: muscle activations induce contraction along embedded fibers, deforming the volumetric tissue and generating forces that are transmitted to the skeleton through muscle attachments and wrapping contacts. In turn, skeletal motion changes the attachment and wrapping geometry, influencing tissue deformation and force transmission. This coupling brings volumetric deformation directly into the controlled dynamics. To…
+
+---
+
+### [WorldOcc: A Real-Time Occupancy Simulator Towards Closed-Loop Evaluation with Diverse and Learnable Traffic Behaviors](https://arxiv.org/abs/2611.36881v1)
+
+- **arXiv**: `2611.36881v1`  |  **提交日期**: 2026-11-27
+- **作者**: Cong Feng, Jiakai Wang, Haozheng Wang, Pu Feng, Xuesong Bai, Hui He et al.
+
+Closed-loop simulation for autonomous driving has garnered widespread attention in recent years, yet, to our knowledge, no occupancy simulator is at once real-time, high-fidelity, long-horizon, and able to exercise diverse, learnable traffic. This shortfall stems largely from the prevailing practice of building occupancy simulators on a learned world model, which entangles scene evolution with the decision making of traffic participants (i.e., actors). We therefore rethink whether an occupancy simulator must rely on a learned world model, and propose WorldOcc, an occupancy simulator that is…
+
+---
+
 ## 📅 2026-11-26
 
 ### [Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models](https://arxiv.org/abs/2611.34830v1)

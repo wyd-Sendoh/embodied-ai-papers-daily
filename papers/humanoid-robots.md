@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-11-30
+
+### [Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots](https://arxiv.org/abs/2611.37799v1)
+
+- **arXiv**: `2611.37799v1`  |  **提交日期**: 2026-11-27
+- **作者**: Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo, Chen Liang, Lei Chen et al.
+
+Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning…
+
+---
+
+### [Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation](https://arxiv.org/abs/2611.37099v1)
+
+- **arXiv**: `2611.37099v1`  |  **提交日期**: 2026-11-27
+- **作者**: Mahdi Nozari, Aghil Yousefi-Koma, Alireza Naeini
+
+The advancement of smart materials has contributed to their expanded role in robotics, despite their typically low operational frequency. Examples of these materials include SMA wires and TCPs, which are activated by heat and require cooling to return to their original state without external forces. This study introduces a new mechanism for the Surena-V humanoid robot's finger, inspired by the function of the human hand. The design incorporates two TCP actuators and tendons to control the flexion and extension motion of the finger joint in contrast to studies where a spring returned mechanism…
+
+---
+
+### [PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces](https://arxiv.org/abs/2611.36906v1)
+
+- **arXiv**: `2611.36906v1`  |  **提交日期**: 2026-11-27
+- **作者**: Amir Hossain Raj, Dibyendu Das, Harsh Rangwala, Xuesu Xiao
+
+While humanoid robots can walk, carry, and manipulate on their own, many everyday objects, from ladders to dining tables, can be too large for one robot to transport alone and require two to work as a team. In this paper, we develop a learning framework for vision-based cooperative transport, allowing two humanoid robots to carry long and large objects through confined passages. Our approach treats the two robots as a single system built around the load they share: their views are fused in a frame attached to the load, and one policy plans its motion together with both carriers. A unified…
+
+---
+
+### [InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding](https://arxiv.org/abs/2611.36812v1)
+
+- **arXiv**: `2611.36812v1`  |  **提交日期**: 2026-11-27
+- **作者**: Lin Wu, Bowen Dang, Jinxian Zhou, Xiangyu Huang, Hengjin Zhu, Jianglin Lan
+
+Describing a two-person interaction requires knowing not only what happens but who does what to whom. We find that current motion-language models largely lack this ability: a strong two-person baseline gives both people the same description in 67.8% of interactions, and when the two motion streams are exchanged, its participant and relation descriptions stay attached to the input slots instead of following the people. We formalize participant grounding as a swap-consistency law over four semantic views, introduce reference-free counterfactual and probing diagnostics, and attribute the failure…
+
+---
+
 ## 📅 2026-11-26
 
 ### [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884v1)
