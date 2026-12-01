@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-01
+
+### [HumanBridge: Bridging Dissimilar Human Motions with Contact Planning](https://arxiv.org/abs/2611.39566v1)
+
+- **arXiv**: `2611.39566v1`  |  **提交日期**: 2026-11-29
+- **作者**: Fa-Ting Hong, Xiangjun Tang, Peter Wonka
+
+Connecting two existing motions is a fundamental operation in character animation. Both clips must be played back unchanged, yet they usually come from different motions and disagree in pose, velocity, and gait phase, so no ground-truth transition exists. Inertialization keeps the boundaries smooth, but it only blends the offset between the clips, so the feet slide and sink into the floor. In-betweening and motion diffusion methods instead synthesize new motion, but they produce visible jumps at the boundaries. To address both problems, we introduce HumanBridge, a diffusion-based framework…
+
+---
+
 ## 📅 2026-11-26
 
 ### [ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics](https://arxiv.org/abs/2611.34027v1)

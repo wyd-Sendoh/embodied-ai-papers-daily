@@ -2,6 +2,71 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-01
+
+### [Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity](https://arxiv.org/abs/2611.41707v1)
+
+- **arXiv**: `2611.41707v1`  |  **提交日期**: 2026-11-30
+- **作者**: Akash Kumar, Jagadeesh Kadiyam
+
+Legged robots that walk on the seabed and cross the shoreline must work with joint actuators sized for both media, yet the loads a leg meets in water and on land are rarely compared under identical conditions. This paper presents a simulation framework in which the same three-joint quadruped leg, with the same leg trajectory and joint controller, is run on land in Gazebo and in still water in Stonefish, with buoyancy, pressure drag, skin friction and added mass applied to every link. Because the leg is almost neutrally buoyant, water removes the gravity load that dominates on land: at 0.20…
+
+---
+
+### [QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation](https://arxiv.org/abs/2611.40244v1)
+
+- **arXiv**: `2611.40244v1`  |  **提交日期**: 2026-11-30
+- **作者**: Zhiming Xu, Xu Li, Yi Zou, Lei Zhao, Jiawei He
+
+Autonomous quadrupedal loco-manipulation systems remain underexplored. Extending humanoid vision-language-action (VLA) pipelines is not straightforward, as this composite embodiment has no direct kinematic counterpart from which motion references can be retargeted. This raises two open questions: how an arm-body-coordinated whole-body controller should be derived, and how it should be bridged with a VLA policy using an appropriate action representation. Our key insight is that coordination discovery and execution can be separated. We first train a whole-body controller that discovers arm-body…
+
+---
+
+### [A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families](https://arxiv.org/abs/2611.39775v1)
+
+- **arXiv**: `2611.39775v1`  |  **提交日期**: 2026-11-29
+- **作者**: Ebasa Temesgen, Minghao Zou, Maria Gini, Karthik Desingh
+
+Arm-mediated pushing lets a mobile manipulator reposition large or geometrically complex objects without first acquiring a grasp. Learning this behavior is difficult because rewards based on object motion provide little guidance for establishing a useful robot-object contact. We present a hierarchical reinforcement-learning system for goal-conditioned non-prehensile pushing with a quadrupedal mobile manipulator. A high-level policy jointly commands planar base velocity and six arm-joint targets, while a frozen low-level locomotion policy stabilizes the legged base. During training, we reward…
+
+---
+
+### [Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer](https://arxiv.org/abs/2611.39423v1)
+
+- **arXiv**: `2611.39423v1`  |  **提交日期**: 2026-11-29
+- **作者**: Hanzhong Zhong, Dongjie Zhu, Yu Chen, Xiang Li
+
+Learning coordinated behaviors in multi-agent systems remains challenging due to delayed scoring events, strong inter-agent coupling, and large joint action spaces, which make model-free exploration highly sample-inefficient. We study this problem in multi-quadruped robot soccer, which is a representative and commonly-used benchmark. Specifically, each robot selects among pretrained repositioning, dribbling, and kicking skills together with continuous command parameters while competing against mobile opponents through self-play. We propose an online model-based multi-agent reinforcement…
+
+---
+
+### [ViSiR-Parkour: Visual Sim-to-Real Locomotion for Scalable and Generalizable Legged Robot In-the-Wild Parkour](https://arxiv.org/abs/2611.39105v1)
+
+- **arXiv**: `2611.39105v1`  |  **提交日期**: 2026-11-28
+- **作者**: Haitong Wang, Souren Pashangpour, Matthew Lisondra, Yaseen Rehman, Goldie Nejat
+
+Visual locomotion methods for legged robot parkour face challenges in transferring policies from simulations to real-world environments as well as generalizing to unseen terrain geometries and layouts. In this paper, we introduce Visual Sim-to-Real Parkour (ViSiR-Parkour), a novel architecture for generalizable legged robot parkour in the wild. ViSiR-Parkour trains a single teacher policy with privileged observations on a scaled-up distribution of diverse primitive and combination terrains. A unique progress-aware terrain reallocation (PATR) curriculum learning approach uses traversal success…
+
+---
+
+### [Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation](https://arxiv.org/abs/2611.38817v1)
+
+- **arXiv**: `2611.38817v1`  |  **提交日期**: 2026-11-28
+- **作者**: Abhishek Seetharamu, Badrikanath Praharaj, Sreeram M.
+
+Underground and subway tunnels are among the hardest settings for autonomous navigation: they are Global Navigation Satellite System (GNSS) denied because no satellite signal penetrates the surrounding rock, and geometrically degenerate - long, featureless, near-uniform cross-sections offer almost no landmarks, so onboard state estimation drifts along the tunnel axis. We present Subterra, an open-source benchmark for GNSS-denied tunnel navigation whose difficulty is inherited rather than designed: its geometry is reconstructed directly from real LiDAR in the GEODE dataset and released as a…
+
+---
+
+### [Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation](https://arxiv.org/abs/2611.38548v1)
+
+- **arXiv**: `2611.38548v1`  |  **提交日期**: 2026-11-28
+- **作者**: Zichen Feng, Hansheng Liang, Weifeng Huang, Bin Xu
+
+Legged robots can recover from collisions using proprioceptive feedback, but recovery does not imply route memory: that a later decision remembers what the contact revealed. We find that widening the privileged teacher that supervises such memory from contacted wall segments to the full map makes it a stronger controller and the distilled student worse, so the supervision boundary rather than teacher strength governs what transfers. Acting on this, we present Contact-to-Latent Navigation (CTLN), whose teacher sees only wall segments revealed by physical contact. CTLN distills a 32-dimensional…
+
+---
+
 ## 📅 2026-11-30
 
 ### [PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching](https://arxiv.org/abs/2611.37622v1)

@@ -2,6 +2,98 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-01
+
+### [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798v1)
+
+- **arXiv**: `2611.40798v1`  |  **提交日期**: 2026-11-30
+- **作者**: Lian Fu, Fengbi Lan, Ruihan Yu, Kaipeng Zhang, Zhixiang Wang
+
+Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once,…
+
+---
+
+### [Towards Agentic Embodied Intelligence](https://arxiv.org/abs/2611.40518v1)
+
+- **arXiv**: `2611.40518v1`  |  **提交日期**: 2026-11-30
+- **作者**: Shengjun Zhang, Simin Huang, Chong Xia, Chensheng Dai, Cheng Nian, Xin Fei et al.
+
+Embodied Intelligence represents the ultimate frontier of bridging artificial intelligence with physical reality to achieve general-purpose physical agency. Recently, the infusion of multimodal foundation models has catalyzed an end-to-end sensorimotor paradigm, translating internet-scale semantic representations and human intents into motor actions. However, the prevailing monolithic paradigm treats continuous physical interaction as an unconstrained, open-loop sequence generation task. Consequently, it suffers from catastrophic compounding covariate drift, temporal attention dispersion over…
+
+---
+
+### [PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments](https://arxiv.org/abs/2611.40424v1)
+
+- **arXiv**: `2611.40424v1`  |  **提交日期**: 2026-11-30
+- **作者**: Kang Feng, Yi Wang, Jian Wang, Lin Shen, Dong Liu, Weijie Wang et al.
+
+As embodied agents take on customer-facing roles in retail, food service, and reception, evaluating how reliably they interact in shared physical environments becomes a practical requirement for real-world applications. The evidence needed to interpret a request is distributed across people, speech, objects, and actions, and changes as the interaction unfolds. The agent's own actions shape how people respond, while local rules and social boundaries constrain how it can achieve a goal. Evaluating these systems therefore requires evidence about both how an interaction unfolds and what it…
+
+---
+
+### [Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation](https://arxiv.org/abs/2611.40343v1)
+
+- **arXiv**: `2611.40343v1`  |  **提交日期**: 2026-11-30
+- **作者**: Mulang Shi, Mingyu Ding
+
+Zero-shot object navigation requires an embodied agent to explore unseen environments and reliably stop upon locating a target category. Recent approaches integrate vision-language models (VLMs) with frontier-based exploration, but remain limited by three structural issues: i) collapsing spatial frontier candidates into scalar scores, ii) relying on brittle single-frame stopping decisions, and iii) employing heuristic recovery strategies that fail to prevent repeated false positives. We propose Frontier-as-Token (FaT), a unified decision framework that reformulates frontier exploration as…
+
+---
+
+### [Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds](https://arxiv.org/abs/2611.39809v1)
+
+- **arXiv**: `2611.39809v1`  |  **提交日期**: 2026-11-29
+- **作者**: Chang Dong, Jiatong Xia, Wenxuan Song, Lishan Yang, Jiajun Liu, King Hang Wong et al.
+
+Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence. Environments and embodied agents are the basic elements of EVA, and recursive self-improvement is the route…
+
+---
+
+### [EmbodiedBrain: 3D Visual Harness for Embodied Agents](https://arxiv.org/abs/2611.39655v1)
+
+- **arXiv**: `2611.39655v1`  |  **提交日期**: 2026-11-29
+- **作者**: Xinze Du, Haokai Zhang, Chi Zhang, Yunze Zhang, Zichong Shi, Linhao Zhong et al.
+
+What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model…
+
+---
+
+### [LoGo: Look-to-Go via Task-Aware Active Perception for End-to-End Legged Mobility](https://arxiv.org/abs/2611.39475v1)
+
+- **arXiv**: `2611.39475v1`  |  **提交日期**: 2026-11-29
+- **作者**: Dapeng Jia, LI Peizhuo, Hongyi Li, Yujie Chen, Zhiheng Zou, Weilin Xia et al.
+
+Humans actively seek out task-relevant visual information, directing their gaze toward regions that can inform subsequent actions. In contrast, robotic locomotion often relies on fixed or predefined perceptual strategies, limiting its ability to anticipate terrain changes and explore alternative paths during movement. To address this limitation, we introduce LoGo (Look-to-Go), a bio-inspired, end-to-end reinforcement learning framework that jointly learns task-aware active visual perception, goal-directed navigation, and whole-body locomotion within a single policy. By reasoning over its…
+
+---
+
+### [A multi-domain physical AI agent for operating energy systems](https://arxiv.org/abs/2611.39146v1)
+
+- **arXiv**: `2611.39146v1`  |  **提交日期**: 2026-11-28
+- **作者**: Yoon Pyo Lee, Samrendra Roy, Kazuma Kobayashi, Souvik Chakraborty, Syed Bahauddin Alam
+
+Energy infrastructure is operated to achieve human objectives, but each objective must be expressed through physical commands specific to each system, and the operating knowledge that determines those commands is built separately for each system. Here we investigate a language-model-based multi-domain physical AI agent that learns from simulated and measured operating records to generate numerical commands together with physical explanations from human-readable states and objectives. One model without domain-specific modules operates across transient nuclear-reactor kinetics, Rankine-cycle…
+
+---
+
+### [Short--Long Memory Cooperation for Streaming Scene Reconstruction](https://arxiv.org/abs/2611.38765v1)
+
+- **arXiv**: `2611.38765v1`  |  **提交日期**: 2026-11-28
+- **作者**: Jiayu Xiong, Qi Zhang
+
+An embodied agent must render earlier scene regions after they have left its recent observations, without making every novel-view query process an expanding history. A compact working representation supports economical rendering but must continually integrate incoming views without overwriting distant structure. We present \method{}, a biologically inspired architecture built on cooperating short- and long-term scene memory. A fixed-capacity working latent remains directly renderable, while a bounded patch bank stores historical evidence alongside its source camera geometry. Pre-update…
+
+---
+
+### [MARCH: Morphable Affine Robot with Cellular Hierarchy](https://arxiv.org/abs/2611.38555v1)
+
+- **arXiv**: `2611.38555v1`  |  **提交日期**: 2026-11-28
+- **作者**: Eric Lewis, Mile Chen, Hossein Rastgoftar
+
+This paper presents an affine-transformation framework for coordinating the deformation of a morphable ground vehicle composed of mechanically interconnected powered and unpowered cells. Three boundary cells specify the desired global affine motion, while interior-cell reference positions are defined through fixed barycentric combinations of neighboring cell positions over a hierarchical interaction graph. By leveraging the affine invariance of barycentric coordinates, the prescribed global deformation is mapped directly into boundary-cell position references and inter-cell linkage angle…
+
+---
+
 ## 📅 2026-11-30
 
 ### [RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2611.37700v1)
