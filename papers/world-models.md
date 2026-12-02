@@ -2,6 +2,296 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-02
+
+### [CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models](https://arxiv.org/abs/2612.02452v1)
+
+- **arXiv**: `2612.02452v1`  |  **提交日期**: 2026-12-01
+- **作者**: Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, Jingqi Tian, Cheng Chen et al.
+
+Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and…
+
+---
+
+### [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100v1)
+
+- **arXiv**: `2612.02100v1`  |  **提交日期**: 2026-12-01
+- **作者**: Haohua Que, Yishan Wang, Haojia Gao, Mingkai Liu, Qian Zhang, Aolin You et al.
+
+Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these tasks, from perception to motion, unload mixed loads in closed loop. A system drives a replaceable robot through frozen physics scenes using sensor streams, proprioception and the shipment manifest, without ground truth. Only simulator-verified outcomes enter the score. A benchmark-side ledger counts delivered, disturbed and damaged…
+
+---
+
+### [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869v1)
+
+- **arXiv**: `2612.01869v1`  |  **提交日期**: 2026-12-01
+- **作者**: Marc Höftmann, Jan Robine, Stefan Harmeling
+
+A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task. We extend LeWorldModel (LeWM) to plan toward sets of successful outcomes by separating predictive representations from goal-specific cost evaluation. We freeze the encoder and action-conditioned latent dynamics and learn a goal projector, used as either a linear map or a nonlinear network. The distance between a projected latent vector and the mean of projected goal examples defines the planning cost. Training combines compactness of…
+
+---
+
+### [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672v1)
+
+- **arXiv**: `2612.01672v1`  |  **提交日期**: 2026-12-01
+- **作者**: Jianqiang Xiao, Zhengyang Han, Xiang Deng, Zhekai Zhang, Changfeng Sun, Liqiang Nie
+
+Three-dimensional semantic occupancy provides a structured representation of scene geometry, free space, and unobserved regions, offering a promising foundation for unmanned aerial vehicle (UAV) motion planning. However, onboard sensors provide only partial observations, motivating generative models that learn the spatiotemporal distribution of aerial occupancy as a foundation for future predictive world models. Existing 4D occupancy generation methods target autonomous driving, whose planar motion and constrained viewpoints differ from aerial environments. To address this gap, we introduce…
+
+---
+
+### [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651v1)
+
+- **arXiv**: `2612.01651v1`  |  **提交日期**: 2026-12-01
+- **作者**: Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, Nicola Messina, Fabio Carrara
+
+Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts. In this work, we show that mask-based visual planning offers a robust and practical alternative, provided the optimization landscape is guided by an informative geometric cost function. By employing distance-aware formulations like Generalized Intersection over Union (gIoU), the planner receives continuous, non-local optimization signals across the scene to drive effective trajectory…
+
+---
+
+### [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530v1)
+
+- **arXiv**: `2612.01530v1`  |  **提交日期**: 2026-12-01
+- **作者**: Guo An, Yuhao Yan, Zijing Wu, Honghua Dong, Yurong Ling
+
+Latent world models learn environment dynamics to predict future states from visual observations and action sequences. These dynamics are not always fixed, and interaction history can help models adapt their predictions to different conditions. Yet low prediction error does not necessarily indicate that models have learned to adapt from interaction history. We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. ContextWorld uses paired counterfactual evaluations that vary interaction histories…
+
+---
+
+### [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411v1)
+
+- **arXiv**: `2612.01411v1`  |  **提交日期**: 2026-12-01
+- **作者**: Junbin Xie, Kaixi Zhou, Zhuo Li, Mingyue Zhou, Ruibing Hou, Hong Chang et al.
+
+Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions…
+
+---
+
+### [CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling](https://arxiv.org/abs/2612.01376v1)
+
+- **arXiv**: `2612.01376v1`  |  **提交日期**: 2026-12-01
+- **作者**: Anirudhh Ramesh
+
+Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording human participants is hard to scale, and scripted bots do not capture human behavior. We introduce CounterStrike-25K, a dataset of ~25,000 player-view hours of professional…
+
+---
+
+### [Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249v1)
+
+- **arXiv**: `2612.01249v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yuqi Li, Zike Wu, Junming Liu, Huiran Duan, Jizhong Xiao, Renjie Liao et al.
+
+Code world models couple executable representations with generative video: programs determine selected world transitions, while learned generators depict their consequences. Their central design choice is which responsibilities to assign to code. This review organizes that choice into six roles: rules and discrete state, physical and kinematic simulation, scene and layout proxies, verification and gating, persistence and memory, and world authoring. We compare how existing systems implement these roles and distinguish them from interface design and operating horizon. Relative to…
+
+---
+
+### [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237v1)
+
+- **arXiv**: `2612.01237v1`  |  **提交日期**: 2026-12-01
+- **作者**: Xu-Jing Ye, Yuan-Gen Wang
+
+Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning. We introduce ShiftWM-Bench, a benchmark of four task-specific, state-triggered dynamics changes in manipulation and navigation, with event timing and response parameters hidden from the planner. We study a planning stack with two complementary components and no test-time parameter updates. Proposal Shift combines latent retrieval, cross-entropy method (CEM) initialization, and reliability-weighted…
+
+---
+
+### [MetaBioFab: towards a world model for self-building and self-planning biofoundries](https://arxiv.org/abs/2612.01229v1)
+
+- **arXiv**: `2612.01229v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yuan Gao, Tong Si
+
+Autonomous science calls for AI that can help design the laboratories in which it experiments. Building biofoundries and translating scientific goals into executable workflows draw on scarce expertise spanning biology, automation and systems integration. A laboratory world model could help AI reason from scientific goals to the capabilities a facility would need (self-building), and from a proposed configuration to executable experimental plans (self-planning). We developed MetaBioFab as a step toward this vision. It uses a shared executable model to generate and rehearse experimental plans…
+
+---
+
+### [FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.01211v1)
+
+- **arXiv**: `2612.01211v1`  |  **提交日期**: 2026-12-01
+- **作者**: Masanari Oi, Taiki Miyanishi, Nakamasa Inoue, Daisuke Oba, Naoaki Okazaki
+
+In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to…
+
+---
+
+### [Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models](https://arxiv.org/abs/2612.01206v1)
+
+- **arXiv**: `2612.01206v1`  |  **提交日期**: 2026-12-01
+- **作者**: Xijun Wang, Yizhen Zhang, Zanwei Zhou, Yuchi Xu, Liangyu Yuan, Yicheng Ji et al.
+
+Interactive video world models require high-fidelity, temporally coherent visual feedback under tight latency constraints, yet low-resolution latents and accelerated sampling degrade visual quality. Standard backends decode latents with a native VAE before applying separate video refinement, incurring sequential overhead. We present Video-PiD, a streaming pixel-space diffusion renderer that directly maps generative latents to high-resolution, temporally coherent video in one forward pass per chunk, unifying decoding, upsampling, and detail synthesis. A visual transformer organizes…
+
+---
+
+### [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144v1)
+
+- **arXiv**: `2612.01144v1`  |  **提交日期**: 2026-12-01
+- **作者**: Hao Wu, Fan Zhang, Yuqi Li, Yizhou Zhao, Yingli Tian, Linsey Pang et al.
+
+Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each $17$-frame causal chunk, a code agent emits…
+
+---
+
+### [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123v1)
+
+- **arXiv**: `2612.01123v1`  |  **提交日期**: 2026-12-01
+- **作者**: Dongting Li, Shilong Tao, Tianyi Zhang, Jie Hu, Zipeng Ye, Yuchen Xie
+
+Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill…
+
+---
+
+### [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978v1)
+
+- **arXiv**: `2612.00978v1`  |  **提交日期**: 2026-12-01
+- **作者**: Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv, Qiming Zhang et al.
+
+General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges: episode-level supervision rarely covers multi-granularity instructions, and missing action labels and…
+
+---
+
+### [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](https://arxiv.org/abs/2612.00916v1)
+
+- **arXiv**: `2612.00916v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yuheng Zhao, Jianshu Hu, Zhiyuan Guan, Shujia Li, Yutong Ban
+
+Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine details of interactions between dexterous hands and objects. To better incorporate object-awareness into action generation, we introduce DexLaWAM, a geometry-supervised latent…
+
+---
+
+### [Retail Merchandise Planning using Reinforcement Learning](https://arxiv.org/abs/2612.00913v1)
+
+- **arXiv**: `2612.00913v1`  |  **提交日期**: 2026-12-01
+- **作者**: Ankur Verma, Namrata Gupta, Siddharth Shahi, Ankit Raj, Vasu Bhanderi, Vishnu Bhanderi et al.
+
+Retail planning often treats demand forecasting, inventory, and pricing in silos, even though decisions in one function affect outcomes in the others. We present an integrated planning framework that connects these functions in a single decision system. Each function keeps its own model but exposes a small set of sanctioned, probabilistic actions. Neural network demand models and Operations Research simulations form a probabilistic world model of how planning choices may affect business outcomes. A Reinforcement Learning agent uses this model to evaluate interconnected decisions over time,…
+
+---
+
+### [What do elite plans tell us? Matched controls for visual world-model planning](https://arxiv.org/abs/2612.00814v1)
+
+- **arXiv**: `2612.00814v1`  |  **提交日期**: 2026-12-01
+- **作者**: Alexandre Cassimiro Andreani
+
+A visual planner keeps the action sequences with the lowest predicted cost for its next round of search. Does learning to rank plans on opposite sides of that cutoff help an agent reach its goal? In Wall, we tested whether the agent could navigate when a doorway moved (adaptation) and still solve tasks with the doorway in its original position (retention). In a pilot, ranking across the cutoff (frontier ranking) solved eight more adaptation tasks than uniform ranking and one more than multistep regression alone. We then tested 64 new tasks, 32 per layout. Regression solved more adaptation…
+
+---
+
+### [World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents](https://arxiv.org/abs/2612.00802v1)
+
+- **arXiv**: `2612.00802v1`  |  **提交日期**: 2026-12-01
+- **作者**: Bo Shen, Junjie Zhang, Peijie Gao, Yongjie Zeng, Shixin Hong, Lifeng Chang et al.
+
+In long-horizon coding and computer-use workflows, actions that appear benign in isolation can combine across steps into data exposure or scope violations. Reviewing every action creates an approval bottleneck. We introduce the World Decision Model (WDM), an actor-independent runtime monitoring framework grounded in decision-aware world modeling. World represents task context as a Decision-Sufficient State (DSS) capturing decision-relevant entities, provenance, and authorization scope; Dynamics updates DSS and predicts candidate-action effects via parallel typed decision queries; and Decision…
+
+---
+
+### [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716v1)
+
+- **arXiv**: `2612.00716v1`  |  **提交日期**: 2026-12-01
+- **作者**: Kanglin Ning, Xingtao Wang, Wenrui Li, Kaiyuan Dong, Yu Gong, Xiaopeng Fan
+
+Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving. Current methods have two limitations: limited perception quality leaves scene initialization incomplete, while the lack of explicit local rigidity constraints permits structural drift during prediction. We propose EvoGauss a multimodal structured Gaussian evolution world model that addresses scene initialization and predictive consistency within a unified framework. EvoGauss reuses semantic Gaussians and encoder features from camera--LiDAR perception, then…
+
+---
+
+### [Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning](https://arxiv.org/abs/2612.00695v1)
+
+- **arXiv**: `2612.00695v1`  |  **提交日期**: 2026-12-01
+- **作者**: Hyungmin Kim, Jinhyeok Jang, Min-Gyu Kim
+
+Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of…
+
+---
+
+### [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636v1)
+
+- **arXiv**: `2612.00636v1`  |  **提交日期**: 2026-12-01
+- **作者**: Mohsen Kaboli
+
+Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object identity. We connect contact mechanics and heterogeneous sensing with physical observability, interactive and predictive perception, sensorimotor learning, grasping, dexterous manipulation, foundation models and world models. We distinguish transferable representations from transferable policies,…
+
+---
+
+### [Linearize the World: A Linear-Quadratic Control Framework for World Models](https://arxiv.org/abs/2612.00552v1)
+
+- **arXiv**: `2612.00552v1`  |  **提交日期**: 2026-11-30
+- **作者**: Ziheng Cheng, Xin Guo, Fanghan Liu, Qinxin Yan
+
+World models enable image-goal control by predicting the effects of candidate actions. This paper introduces a Linear-Quadratic World Model (LQ-WM), which jointly learns a visual encoder and latent dynamics from RGB observations and executed actions. In LQ-WM, the latent dynamics is affine in the current physical action at each fixed history. In the training process, it combines multistep latent prediction, RGB reconstruction and prediction, and Gaussian regularization of the latent representations. At inference, it solves a model-based control problem to find successful executed actions. As…
+
+---
+
+### [AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation](https://arxiv.org/abs/2612.00517v1)
+
+- **arXiv**: `2612.00517v1`  |  **提交日期**: 2026-11-30
+- **作者**: Pingchuan Ma, Yifan Li, Zhi Tu, Mayank Darbari, Zhen Tan, Liang Wu
+
+Musculoskeletal humanoids have many muscles actuating far fewer joints, resulting in a high-dimensional, underdetermined control problem that makes efficient and generalizable policy learning challenging. Learned world models enable efficient first-order optimization through differentiable dynamics predictions. However, forward-prediction training does not directly constrain their derivatives, and inaccurate gradients can limit generalization to unseen motions. Alternatively, differentiable simulators provide high-fidelity physics-based gradients and improve generalization, but their backward…
+
+---
+
+### [Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence](https://arxiv.org/abs/2612.00432v1)
+
+- **arXiv**: `2612.00432v1`  |  **提交日期**: 2026-11-30
+- **作者**: Mohsen Kaboli
+
+Robotic object manipulation in unstructured environments requires intelligent systems to perceive, interpret, and regulate physical interactions under uncertainty. Although significant advances in visual perception and robot learning have improved manipulation capabilities, vision alone cannot reliably characterize local contact conditions, friction, compliance, incipient slip, internal object dynamics, or physical interactions under occlusion. Tactile sensing provides complementary information that enables robots to infer object properties, estimate interaction states, adapt manipulation…
+
+---
+
+### [A Vision for Hierarchical World Models for City-Scale Intelligence](https://arxiv.org/abs/2612.00420v1)
+
+- **arXiv**: `2612.00420v1`  |  **提交日期**: 2026-11-30
+- **作者**: Muhammad Shahbaz, Fazle Rahat, Saumya Gupta, Shaurya Agarwal
+
+Cities are observed through vehicle cameras, roadside sensors, aerial platforms, and mobility records, yet these diverse sources rarely provide a unified view of how local events influence the wider urban system. World models offer a promising approach by learning predictive representations of an environment to support future decisions. However, extending them from individual vehicles or scenes to an entire city requires more than increasing model size: observations, interactions, and decisions must be coordinated across different spatial and temporal scales. We propose a vision of…
+
+---
+
+### [WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency](https://arxiv.org/abs/2612.00270v1)
+
+- **arXiv**: `2612.00270v1`  |  **提交日期**: 2026-11-30
+- **作者**: Tarık Buğra Akbaş, Sude Önder, Omer Burak Cinar, Yağmur Türkmen, Sinan Kalkan, Jiaee Cheong
+
+Existing works attempting to evaluate world model trustworthiness chiefly do so from a robustness perspective. Furthermore, they are evaluated almost exclusively using performance-measures such as perceptual or consistency-based qualities. In this work, we introduce WM-TRUST to (1) systematically evaluate world model trustworthiness across eight dimensions: appearance fidelity, motion fidelity, robustness, privacy, hallucination, error propagation, fairness, and causality. Our audit spans high-stakes domains, surgery, driving and robotics, as well as simulated environments, covering both…
+
+---
+
+### [GRAVITY: Physically Grounded Audio-Visual Object Removal](https://arxiv.org/abs/2612.00215v1)
+
+- **arXiv**: `2612.00215v1`  |  **提交日期**: 2026-11-30
+- **作者**: Zijun Cui, Weiguo Pian, Kai Wang, Saksham Singh Kushwaha, Sayan Nag, Qi Chen et al.
+
+Removing an object from interactions changes the state of the world, and a different state leads to a different future: other objects could take new paths, contact new objects of different materials, and make new sounds. Recent video object removal methods begin to delete an object together with some of its effects: if a hand were deleted, the balloon it held would float up. However, these models fail when the removal leads to new contacts with different objects, and they do not generate the sounds of these new contacts. We introduce physically grounded audio-visual object removal, a new task…
+
+---
+
+### [Large Language and Vision-Language Models as World Models: A Survey](https://arxiv.org/abs/2612.00190v1)
+
+- **arXiv**: `2612.00190v1`  |  **提交日期**: 2026-11-30
+- **作者**: Azmine Toushik Wasi, Sadia Tasnim Meem, Riashat Islam, Md Rizwan Parvez
+
+Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation…
+
+---
+
+### [World Turing Machine: Learning Read-Write Memory for 3D Worlds](https://arxiv.org/abs/2612.00140v1)
+
+- **arXiv**: `2612.00140v1`  |  **提交日期**: 2026-11-30
+- **作者**: Mingrui Wu, Zhaozhi Wang, Shiping Fu, Kaicheng Yu, Qixiang Ye, Tong Zhang
+
+Spatial world modeling requires collecting evidence across viewpoints and maintaining it in a persistent state for predictions at unobserved views. However, organizing and accessing such accumulated information over time remains a central challenge. In this study, we introduce the World Turing Machine (WTM), which addresses this through learned read-write computation over an Address-Content memory. This memory evolves with observations, while the learned read-write operations remain fixed at inference. Before each write, the Reader predicts incoming visual features from the current memory and…
+
+---
+
+### [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729v2)
+
+- **arXiv**: `2611.41729v2`  |  **提交日期**: 2026-11-30
+- **作者**: Hongjin Chen, Liangwei Qin, Shaojie Ren, Weicheng Feng, Jingwen Sun, Zezhi Liu et al.
+
+Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front…
+
+---
+
 ## 📅 2026-12-01
 
 ### [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](https://arxiv.org/abs/2611.41903v1)

@@ -2,6 +2,35 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-02
+
+### [ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration](https://arxiv.org/abs/2612.02234v1)
+
+- **arXiv**: `2612.02234v1`  |  **提交日期**: 2026-12-01
+- **作者**: Sreehari Rajan, Kunal Bhosikar, Charu Sharma, Nikos Athanasiou
+
+Given a single image of a room and a text prompt, producing a 3D motion sequence of a virtual person performing the described action is out of reach for existing methods. Scene-conditioned methods need hours of paired (scene, motion, language) capture. Zero-shot methods need a pre-scanned 3D scene. Image-based methods produce only static poses. We propose a training-free pipeline that synthesizes scene-aware human-scene interaction (HSI) motion from a single RGB image and a free-form text prompt, with no HSI-specific training and no pre-scanned 3D scene. The key observation is that every…
+
+---
+
+### [Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling](https://arxiv.org/abs/2612.01350v1)
+
+- **arXiv**: `2612.01350v1`  |  **提交日期**: 2026-12-01
+- **作者**: Kelvin Toonen, Jiaen Wu, Zhaoming Xie, Shengling Shi
+
+Musculoskeletal simulation is an important tool that gives insights into the kinematics, kinetics and most importantly joint loads for human motion. Recent approaches have focused on training controllers using reinforcement learning to track a given reference trajectory under the guidance of a physics model. However, many methods struggle to track diverse motions with a single controller. To overcome this issue, other works utilize complex architectures and an abundant observation space, resulting in extensive training and a high amount of design complexity. This work investigates whether a…
+
+---
+
+### [3D Manipulation Sketches Make Robot Data Generation Controllable](https://arxiv.org/abs/2612.01057v1)
+
+- **arXiv**: `2612.01057v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yangtao Chen, Chuan Mao, Zijun Pan, Hongyu Duan, Ziheng Xi, Sipeng Zheng et al.
+
+Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, a robot demonstration synthesis framework built around lightweight, editable 3D manipulation sketches. Each sketch combines coarse object proxies made of a few planar faces with a moving sphere representing intended hand motion. Its rendering guides video generation, while the retained object…
+
+---
+
 ## 📅 2026-12-01
 
 ### [HumanBridge: Bridging Dissimilar Human Motions with Contact Planning](https://arxiv.org/abs/2611.39566v1)

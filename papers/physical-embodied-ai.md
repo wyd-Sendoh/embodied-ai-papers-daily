@@ -2,6 +2,80 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-02
+
+### [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893v1)
+
+- **arXiv**: `2612.01893v1`  |  **提交日期**: 2026-12-01
+- **作者**: Chunyang Zhang, Chenxu Wang, Yehang Zhang, Haojian Huang, Wenqian Li, Dan Qiao et al.
+
+We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits. During scored practice, the agent edits instructions and Python helpers through interaction; cross-run review removes scene-specific coordinates and angles before freezing the skill for testing. At test time, active wrist views…
+
+---
+
+### [Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence](https://arxiv.org/abs/2612.01730v1)
+
+- **arXiv**: `2612.01730v1`  |  **提交日期**: 2026-12-01
+- **作者**: Xinghang Li, Jiahang Cao, Jun Guo, Jingen Qu, Jiaxi Song, Hang Lai et al.
+
+Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images. This extends style transfer conditioned on…
+
+---
+
+### [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472v1)
+
+- **arXiv**: `2612.01472v1`  |  **提交日期**: 2026-12-01
+- **作者**: Tim Stelzner, Marian Renz, Felix Igelbrink, Martin Atzmueller
+
+3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box nature of these models obscures their internal decision-making processes, making it difficult to determine whether…
+
+---
+
+### [BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation](https://arxiv.org/abs/2612.01439v1)
+
+- **arXiv**: `2612.01439v1`  |  **提交日期**: 2026-12-01
+- **作者**: Hanyu Liu, Guoxuan Chi, Yuchong Gao, Danyang Li, Zheng Yang
+
+Audio--visual navigation in multi-source environments requires an embodied agent to determine whether auditory and visual observations refer to the target, reject salient distractors, and retrieve useful history during long-horizon search. Existing methods often fuse modality-specific observations and memory features without explicitly modeling target-conditioned cross-modal congruency or selective information regulation, leading to false confirmation and redundant exploration. We propose BioAVNav, a bio-inspired hierarchical framework with two components. A congruency gate inspired by the…
+
+---
+
+### [OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](https://arxiv.org/abs/2612.01380v1)
+
+- **arXiv**: `2612.01380v1`  |  **提交日期**: 2026-12-01
+- **作者**: Jaeyoon Lee, Hojoon Jung, Woohyeon Kim, Jihyong Oh, Jongwon Choi
+
+Open-vocabulary 3D visual grounding from streaming observations requires embodied agents to preserve visual and geometric evidence for queries about previously observed objects. Existing methods based on 3D Gaussian Splatting (3DGS) often precompute and store detailed semantic representations, increasing processing and storage costs as observations accumulate and risking a mismatch with the object granularity and spatial relations required by later queries. We propose OnQue, a novel agentic memory framework for efficient grounding using 3DGS. OnQue separates Persistent Spatial Memory (PSM)…
+
+---
+
+### [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920v1)
+
+- **arXiv**: `2612.00920v1`  |  **提交日期**: 2026-12-01
+- **作者**: Sparsh Rastogi, Toan Nguyen, Chinmaya Panigrahy, Jatin Bedi, Flora D. Salim
+
+With the growing adoption of smart glasses, wearable cameras and embodied agents such as autonomous robots, an increasing amount of egocentric video is becoming available, powering applications such as lost-object retrieval, personalised assistance and robot navigation. Many of these applications rely on visual query localisation (VQL), which involves localising the most recent occurrence of a given object in previously observed video. However, existing VQL methods mostly operate offline, storing the entire recording and searching it for every query, which causes storage and latency to grow…
+
+---
+
+### [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://arxiv.org/abs/2612.00725v1)
+
+- **arXiv**: `2612.00725v1`  |  **提交日期**: 2026-12-01
+- **作者**: Ran Chen, Haodong Wang, Haojian Huang
+
+As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle…
+
+---
+
+### [TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks](https://arxiv.org/abs/2612.00210v1)
+
+- **arXiv**: `2612.00210v1`  |  **提交日期**: 2026-11-30
+- **作者**: Leo Segre, Yoad Tewel, Gal Chechik, Yuval Atzmon, Yoni Kasten
+
+Rendering dynamic scenes from monocular video has attracted growing interest, driven by applications in AR/VR, egocentric perception, and embodied AI. The task is challenging, as it requires jointly recovering accurate geometry, motion, and appearance from a single moving viewpoint. Recently, pretrained foundation models for tracking and reconstruction have made remarkable progress on the first two, providing robust 3D geometry and dense correspondences across diverse environments. However, their outputs are point clouds, which lack the representation needed to render high-quality video. We…
+
+---
+
 ## 📅 2026-12-01
 
 ### [AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly](https://arxiv.org/abs/2611.40798v1)

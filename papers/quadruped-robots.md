@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-02
+
+### [Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion](https://arxiv.org/abs/2612.01882v1)
+
+- **arXiv**: `2612.01882v1`  |  **提交日期**: 2026-12-01
+- **作者**: Chaitanya Parate, Akash Kumar, Jagadeesh Kadiyam
+
+Moving a simulation-trained quadruped policy onto a low-cost robot exposes timing and estimation mismatches all along the command-to-foot chain. On the Hiwonder ROSpug, an STM32 co-processor serves only one servo read per request (about 20~ms each, 240~ms for 12 joints), so our 20~Hz (50~ms) controller has to walk open-loop on a software observer. Swapping the nominal 40~ms first-order filter for an unshifted second-order observer halves benchtop prediction error, yet 36 runway trials ($N=4$ seeds) show no statistically detectable gain. We audit the full pipeline to find out why. Direct SDK…
+
+---
+
+### [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711v1)
+
+- **arXiv**: `2612.00711v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yinhong Qin, Sriram S. K. S. Narayanan, Umesh Vaidya, Luyang Zhao
+
+A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load. Retraining the world model can be costly, raising two research questions: when is lightweight online correction sufficient to adapt a pretrained world model, and when does improved prediction translate into better robot performance? To explore these questions, we introduce a compact error-feedback predictor that is fitted by ridge regression and adapted using recursive least squares, with corrected states fed back into the model's recurrent history. Our experiments…
+
+---
+
 ## 📅 2026-12-01
 
 ### [Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity](https://arxiv.org/abs/2611.41707v1)
