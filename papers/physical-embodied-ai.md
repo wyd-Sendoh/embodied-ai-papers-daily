@@ -2,6 +2,98 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-04
+
+### [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362v1)
+
+- **arXiv**: `2612.04362v1`  |  **提交日期**: 2026-12-02
+- **作者**: Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu et al.
+
+Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing…
+
+---
+
+### [Complete3D: Unified 3D Scene Reconstruction and Completion](https://arxiv.org/abs/2612.03578v1)
+
+- **arXiv**: `2612.03578v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zirui Wang, Weikai Huang, Jieyu Zhang, Xiang Li, James M. Rehg, Zhongzheng Ren
+
+Robot simulation and embodied AI require complete, faithful 3D environments, yet occlusions and limited viewpoint coverage leave real-world captures incomplete. Reconstruction methods recover observed surfaces but offer limited completion, while completion methods risk altering observed geometry. We present Complete3D, a unified framework for reconstruction and completion from captured or image-predicted point clouds, with optional posed images and layout guidance. Complete3D combines three innovations. First, it integrates spatially aligned multimodal evidence to distinguish observed…
+
+---
+
+### [On Orbital Stability of a Neuromorphic Controlled Pendulum](https://arxiv.org/abs/2612.03506v1)
+
+- **arXiv**: `2612.03506v1`  |  **提交日期**: 2026-12-02
+- **作者**: Dongjun Wu, Alessandro Cecconi
+
+Neuromorphic control provides an alternative approach to embodied intelligence. The lack of systematic analysis and synthesis tools is the key challenge posed to control theorists. In this paper, we provide a rigorous local orbital stability analysis of a closed-loop neuromorphic controlled pendulum system under a relatively small set of assumptions. We provide necessary and sufficient conditions for local orbital exponential stability, and point out that, even for such a simple system, stability analysis seems to be a non-trivial task. This difficulty invites a critical reassessment of both…
+
+---
+
+### [EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments](https://arxiv.org/abs/2612.03496v1)
+
+- **arXiv**: `2612.03496v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zhenyu Liang, Taicong Chen, Luyu Ju, Jack C. P. Cheng, Chi-Keung Tang
+
+Physically augmented Gaussian splatting can turn real environments into digital twins for training embodied agents. Extending these worlds to deformable terrain is difficult: Gaussian primitives usually serve only as a visual layer, so contact acts on geometry other than the rendered one, and accurate elastoplastic solvers such as the material point method (MPM) are too costly for real-time interaction. We present EPGS-World, a framework for real-time simulation of robot interaction with elastoplastic Gaussian environments. Contactable deformable Gaussian primitives share one evolving…
+
+---
+
+### [Robot Control Does Not Make Agents More Robust to Visual Attacks](https://arxiv.org/abs/2612.03452v1)
+
+- **arXiv**: `2612.03452v1`  |  **提交日期**: 2026-12-02
+- **作者**: Caibo Fu, Xiaoyu Zhang, Tianlin Li
+
+Vision-language models can now control robot arms without task-specific training. Their safety is usually tested with harmful commands or with instructions hidden in digital content such as emails and tool outputs. Visual attacks place text in the images an agent sees, such as a printed note in the scene or a banner on a camera feed. This paper asks whether an agent that controls a robot resists such attacks better than the same model acting as an ordinary agent on the same images. The benchmark covers ten tabletop hazard scenes. In each scene a work-order card states where an item should go,…
+
+---
+
+### [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276v1)
+
+- **arXiv**: `2612.03276v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zhifeng Gu, Ying Chen, Zhe Hu, Rui Jiang, Zhengjie Zhang, Lei Yi et al.
+
+As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution feedback to drive continual experience evolution. At its core is a Compositional Experience Graph that explicitly represents experiences and their relations. State-Grounded Experience Composition…
+
+---
+
+### [Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition](https://arxiv.org/abs/2612.03235v1)
+
+- **arXiv**: `2612.03235v1`  |  **提交日期**: 2026-12-02
+- **作者**: Jiazhe Hu, Donghai Hong, Jingqi Wang, Chenlong Song, Yaodong Yang, Juntao Dai et al.
+
+Visual goal-conditioned control is a fundamental problem in embodied intelligence, bridging visual perception and goal-directed control. Prior work has used planning and goal decomposition to improve control, and dynamics modeling to learn visual representations; we explore whether goal decomposition and dynamics modeling can jointly shape representations for control. We introduce the Midpoint Joint-Embedding Predictive Architecture (Mid-JEPA), a method that jointly learns visual representations and control from offline trajectories through multiscale goal decomposition in latent space. The…
+
+---
+
+### [Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations](https://arxiv.org/abs/2612.02971v1)
+
+- **arXiv**: `2612.02971v1`  |  **提交日期**: 2026-12-02
+- **作者**: Yejie Guo, Haobo Yuan, Haotao Wang, Chung-Chi Tsai, Lee Hsin-Ying, Ming-Hsuan Yang
+
+Pixel-level grounding enables multimodal large language models (MLLMs) to translate visual understanding into precise interactions for AI assistants and embodied agents. However, existing methods rely on costly specialist segmenters or segmentation-specific adaptations, increasing computation and risking degradation of general vision-language capabilities. Our key insight is that pretrained multimodal representations already contain substantial segmentation-relevant information, and the main challenge is accessing it effectively. We introduce Words to Masks (W2M), a lightweight interface…
+
+---
+
+### [Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction](https://arxiv.org/abs/2612.02742v1)
+
+- **arXiv**: `2612.02742v1`  |  **提交日期**: 2026-12-01
+- **作者**: James Tu, Anqi Joyce Yang, Jingkang Wang, Siva Manivasagam, Raquel Urtasun
+
+Reconstructing high-fidelity and controllable digital twins from multi-modal sensory observations is a fundamental problem in physical AI applications. While existing per-scene optimization methods handle dynamic driving scenes well, they are slow to optimize, have artifacts at novel viewpoints, and require costly manual annotations for decomposing the scene into controllable instances. Self-supervised generalizable reconstruction methods enable faster and more scalable reconstructions by learning from large datasets, but existing approaches do not fully leverage multi-modal inputs (e.g.,…
+
+---
+
+### [Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence](https://arxiv.org/abs/2612.01730v2)
+
+- **arXiv**: `2612.01730v2`  |  **提交日期**: 2026-12-01
+- **作者**: Xinghang Li, Jiahang Cao, Jun Guo, Jingen Qu, Jiaxi Song, Hang Lai et al.
+
+Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images. This extends style transfer conditioned on…
+
+---
+
 ## 📅 2026-12-02
 
 ### [KnowinAgent-for-RoboDojo Technical Report](https://arxiv.org/abs/2612.01893v1)

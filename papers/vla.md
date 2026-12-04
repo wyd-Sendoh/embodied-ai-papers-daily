@@ -2,6 +2,251 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-04
+
+### [AnyH: One Action-Chunking Policy for Any Execution Horizon](https://arxiv.org/abs/2612.04360v1)
+
+- **arXiv**: `2612.04360v1`  |  **提交日期**: 2026-12-02
+- **作者**: Guian Fang, Hai Ci, Mike Zheng Shou
+
+Modern robot manipulation policies predict action chunks and execute a prefix before replanning. The execution horizon governs a fundamental deployment trade-off: short horizons exhaust their action queue when inference is delayed, whereas long horizons commit to outdated observations as the scene evolves. Existing chunking policies nevertheless fix the execution horizon during training, leaving one model unable to adapt as latency and scene speed change online. We present AnyH, a horizon-conditioned policy that turns the execution horizon into an explicit runtime command across the integer…
+
+---
+
+### [Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action](https://arxiv.org/abs/2612.04141v1)
+
+- **arXiv**: `2612.04141v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zuoxu Wang, Davood Soleymanzadeh, Minghui Zheng, Xiao Liang
+
+Recent vision-language-action (VLA) models leverage pre-trained vision-language models (VLMs) for robotic manipulation, while emerging world-action models (WAMs) extend this paradigm by anticipating future world states to guide action prediction. However, existing WAMs often rely on computationally expensive future video generation, while inaccurate predictions can mislead action generation and degrade manipulation performance. To address these challenges, we introduce GateWAM, a confidence-gated world-action framework that unifies past observations, present perception, and predicted future…
+
+---
+
+### [SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.04110v1)
+
+- **arXiv**: `2612.04110v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zhen Li, Zhongrui You, Junli Liu, Bin Zhao, Zhigang Wang, Xuelong Li
+
+Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important for continuous flight in open 3D space without predefined route-network constraints. We introduce SpatioSight to provide spatial context aligned with intended motion, connecting…
+
+---
+
+### [PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation](https://arxiv.org/abs/2612.04051v1)
+
+- **arXiv**: `2612.04051v1`  |  **提交日期**: 2026-12-02
+- **作者**: Fei Ni, Zhuo Chen, Xianze Yao, Zerui Chen, Changrui Chen, Yifu Yuan et al.
+
+Vision-language-action (VLA) models have made rapid progress in robotic manipulation, yet the policy acts with no sense of the pace at which its own execution unfolds, whether it is advancing, stalling, or has quietly gone wrong, especially for long-horizon tasks. Recent methods supply progress through external reward models or as an auxiliary prediction inside the policy, but the signal runs alongside action generation rather than actively shaping it. Moreover, progress is inherently tied to the terminal state, making estimation fragile when the policy lacks an internal awareness of where…
+
+---
+
+### [Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation](https://arxiv.org/abs/2612.03961v1)
+
+- **arXiv**: `2612.03961v1`  |  **提交日期**: 2026-12-02
+- **作者**: Baolong Gao, Yuhan Dong, Xudong Zhang, Yikai Wang
+
+Denoising-based Vision-Language-Action (VLA) policies are often parameterized by a single denoiser shared across denoising time. This paper provides controlled evidence that denoising-time assignment can be consequential in VLA action generation. We mix two full action experts at the velocity-field level with a fixed smooth schedule, enabling fixed-schedule interventions that keep expert capacity matched while changing when each expert is emphasized. The empirical evidence is organized as a matched chain in the studied settings: semantically distinct expert pairs test denoising-phase…
+
+---
+
+### [Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models](https://arxiv.org/abs/2612.03897v1)
+
+- **arXiv**: `2612.03897v1`  |  **提交日期**: 2026-12-02
+- **作者**: Xuan Dong, Zhe Han, Tianhao Niu, Qingfu Zhu, Wanxiang Che
+
+Vision-Language-Action (VLA) models map visual observations and language instructions into executable robot actions. Recent progress has mainly strengthened the underlying policy through larger models, broader data, stronger pretraining, and more expressive action representations. However, reliable closed-loop deployment depends not only on the learned observation-to-action mapping, but also on how the policy is invoked, guided, evaluated, and updated as observations and feedback unfold. Existing VLA surveys largely focus on policy construction and optimization, leaving deployment-time…
+
+---
+
+### [DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies](https://arxiv.org/abs/2612.03855v1)
+
+- **arXiv**: `2612.03855v1`  |  **提交日期**: 2026-12-02
+- **作者**: Kwanjoon Park, Kwanyoung Kim
+
+Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidance has addressed, and recent guidance for VLA policies brings this remedy at the cost of additional policy evaluations. In image generation, attention-space guidance avoids this cost by regulating attention as modern Hopfield retrieval, either sparsifying text cross-attention or rebalancing the…
+
+---
+
+### [Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection](https://arxiv.org/abs/2612.03777v1)
+
+- **arXiv**: `2612.03777v1`  |  **提交日期**: 2026-12-02
+- **作者**: Xu Han, Ziyi Liu, Xin Liu, Tao Li, Qichen Tan, Zhijun Li
+
+A motion controller may reach several poses near an object, but a frozen Vision-Language-Action (VLA) policy can grasp reliably from some and fail from others. We study how to select a handoff pose suited to the downstream policy's grasp capability. Controlled rollouts support task-conditioned capability regions. Grasp success varies across positions, with favorable outcomes extending to neighboring poses and persisting under additional policy seeds at selected locations. We train a capability scorer on grasp outcomes recorded after verified arrival. A cross-attention head combines frozen…
+
+---
+
+### [Noise-Space Safety Corrector for Vision-Language-Action Models](https://arxiv.org/abs/2612.03665v1)
+
+- **arXiv**: `2612.03665v1`  |  **提交日期**: 2026-12-02
+- **作者**: Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, Jaewoo Lee, Jeongmin Park et al.
+
+Vision-Language-Action (VLA) models have demonstrated strong generalization capabilities across diverse robotic manipulation tasks. However, physical deployment of these models requires satisfying safety constraints while retaining task performance. Existing approaches enforce safety by correcting actions during sampling or projecting them after generation. Although these approaches produce safe actions, they either ignore chunk level dependencies within action sequences or push actions away from the learned behavior of the pretrained policy, thereby degrading task performance. To address…
+
+---
+
+### [LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534v1)
+
+- **arXiv**: `2612.03534v1`  |  **提交日期**: 2026-12-02
+- **作者**: Ji Woong Kim, Ke Wang, Ajay Sridhar, Aneesh Muppidi, Marcel Torne, Chelsea Finn
+
+Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen3.5-4B, LongContextVLA combines dense visual history with reasoning supervision that explicitly teaches the policy to interpret past events before generating actions. To reduce inference latency, we reuse cached visual features and model states, decode reasoning in parallel, and predict action…
+
+---
+
+### [SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models](https://arxiv.org/abs/2612.03522v1)
+
+- **arXiv**: `2612.03522v1`  |  **提交日期**: 2026-12-02
+- **作者**: Lufang Chiang, Yu-Cheng Lin, Kang-Shuo Li, Chi-Pin Huang, Fu-En Yang, Yu-Chiang Frank Wang
+
+Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain visual history, adding more frames to their memory state increases computation and storage overhead without necessarily improving performance, and visual history alone does not record what the robot has done. In this paper, we propose SnapAct, an efficient VLA memory framework that achieves a lightweight and informative memory via visual-action tokens. SnapAct takes a snapshot as a visual anchor at…
+
+---
+
+### [World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution](https://arxiv.org/abs/2612.03472v1)
+
+- **arXiv**: `2612.03472v1`  |  **提交日期**: 2026-12-02
+- **作者**: Jianjie Fang, Ziyou Wang, Yichun Zheng, Zhaolu Wang, Rongze Tang, jiacheng xu et al.
+
+Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on individual variations may fail on new combinations. Agent or planner wrappers still leave the shifted observation in the control loop. We introduce World-as-Prompt (WAP), which uses an in-domain reference image and a structured appearance description to specify the visual world a frozen policy…
+
+---
+
+### [AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight](https://arxiv.org/abs/2612.03337v1)
+
+- **arXiv**: `2612.03337v1`  |  **提交日期**: 2026-12-02
+- **作者**: Kaibo Yang, Enze Zhu, Xuyang Li, Wenxiang Huo, Yongkang Zou, Yajie Chai et al.
+
+Language-guided fine-grained UAV flight requires translating short instructions and egocentric observations into continuous, precise low-level flight actions. Vision-language-action (VLA) models offer an end-to-end framework by jointly modeling visual observations, language instructions, and control actions. Although each instruction typically describes a compact maneuver, its execution unfolds over time and across changing viewpoints, requiring the policy to jointly model temporal evolution and the cross-view geometry linking observations to the current scene. To this end, we propose…
+
+---
+
+### [Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models](https://arxiv.org/abs/2612.03325v1)
+
+- **arXiv**: `2612.03325v1`  |  **提交日期**: 2026-12-02
+- **作者**: Xiwen Chen, Zelin Li, Zhiruo Zhou, Chenwei Wang, Huiming Chen, Xiaojun Zhu et al.
+
+Physical AI needs models that turn language into precise physical action. Yet embodied vision-language models and vision-language-action (VLA) models often express spatial grounding as autoregressive text coordinates, which must be generated number by number and parsed back into pixels, or as opaque action tokens, which hide the spatial rationale from inspection. We present a vision-language-action model built around a dorsal pathway that reads geometry directly from the hidden states of a frozen embodied vision-language backbone, which keeps the ventral role of recognizing and reasoning.…
+
+---
+
+### [RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models](https://arxiv.org/abs/2612.03293v1)
+
+- **arXiv**: `2612.03293v1`  |  **提交日期**: 2026-12-02
+- **作者**: Shijie Zhou, Zhuoxin Liu, Bin Zhu, Jingjing Chen, Yu-Gang Jiang
+
+Vision-language-action (VLA) models have achieved strong performance in robotic manipulation, yet adapting them to new tasks remains constrained by costly real-world demonstrations. We introduce trajectory-compatible instruction generalization, leveraging knowledge-rich image editing foundation models to transform observations and instructions for target tasks while preserving action trajectories. However, directly applying such models suffers from physically inconsistent interactions and synthetic-to-camera appearance gaps, while VLA policies often struggle to ground instructions in unseen…
+
+---
+
+### [Situated Learning: Grounding Actions in Task Context](https://arxiv.org/abs/2612.03264v1)
+
+- **arXiv**: `2612.03264v1`  |  **提交日期**: 2026-12-02
+- **作者**: Guochen Xu, Xuyuan Li, Yushen Huang, Sixuan Zhao, Qingqian Tu, Hongyu Li et al.
+
+Robot demonstrations encode actions together with the local goals, contact relations, and physical conditions that connect successive operations. Recovering this structure from continuous, multi-view recordings is difficult because decisive evidence is brief and demonstrations may follow different task paths. We introduce Situated Learning, a demonstration-driven framework that learns task structure to guide skill preparation and execution. From demonstrations without phase annotations, it constructs a Situation: a phase graph whose contracts link local goals and physical conditions to…
+
+---
+
+### [Not Where You Think: Which Steps Matter to Robot Policies](https://arxiv.org/abs/2612.03212v1)
+
+- **arXiv**: `2612.03212v1`  |  **提交日期**: 2026-12-02
+- **作者**: Haoyun Yang, Ziheng Huang, Ruixi Zhou, Junhao Wu, Xueyang Zhou, Yi Ding et al.
+
+A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and world action models with two measures at each phase of an episode. Breaking measures what an error costs: two branches from the same saved simulator state differ only by a brief horizontal push of the hand. Fixing measures what a correction can recover: a residual policy trained with reinforcement learning may act only inside one short window. The assumption does not hold. A push costs the most…
+
+---
+
+### [AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.03209v1)
+
+- **arXiv**: `2612.03209v1`  |  **提交日期**: 2026-12-02
+- **作者**: Sehee Kweon, Wooyul Jung, Geunhee Kim, Donghwa Kang, Jiwon Mun, Byoung-Tak Zhang et al.
+
+Recent work has explored augmenting Vision-Language-Action (VLA) models with Chain-of-Thought (CoT) reasoning to improve robotic manipulation by generating intermediate deliberative representations prior to action prediction. While CoT can improve task performance, it also introduces significant inference overhead and may even degrade performance in simple or unambiguous situations where direct action prediction is sufficient. This raises a practical question for closed-loop robot control: When is reasoning necessary before acting? To address this, we propose Action-Uncertainty-Conditioned…
+
+---
+
+### [Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models](https://arxiv.org/abs/2612.03186v1)
+
+- **arXiv**: `2612.03186v1`  |  **提交日期**: 2026-12-02
+- **作者**: Takumi Majima, Takayuki Nishio
+
+Vision-Language-Action (VLA) models are too large to run continuously on a mobile robot, which makes split inference attractive: the robot keeps the vision encoder and offloads the large language model (LLM) and action head to an edge server. In this split, the vision tokens produced on the robot must be transmitted at every inference, and this traffic hinders split inference. This paper addresses this problem by selecting, before transmission, only the vision tokens relevant to the language instruction the robot already holds, without additional training of the policy. The instruction names…
+
+---
+
+### [InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems](https://arxiv.org/abs/2612.03110v1)
+
+- **arXiv**: `2612.03110v1`  |  **提交日期**: 2026-12-02
+- **作者**: Haotian Zhou
+
+Vision-language-action (VLA) models are moving from single-robot control to teams of embodied agents that share a workspace, observe one another, and coordinate over long horizons. This shift creates a new attack surface: a victim observes teammates whose articulated activities may serve as visual trigger conditions. Existing VLA backdoors focus on isolated agents and triggers inserted into their own observations. Extending them to teams is difficult because teammate motion is entangled with root trajectories, object state changes, and task progress. We present InterTrojan, a backdoor attack…
+
+---
+
+### [When Vision Falters: Vision-Language-Action Control for Indoor UAVs](https://arxiv.org/abs/2612.03092v1)
+
+- **arXiv**: `2612.03092v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zhouyi Zheng, Yaoyang Xu, Hongde Shen, Xin Ge, Bi Yuanjie, Yong-Sheng Huang
+
+In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory quality of vision-language-action (VLA) models. To mitigate this issue, we draw on cross-frame relationships in visual sequences and introduce the prediction of future correspondence distributions as an auxiliary task for action learning. Our method represents similarities between local features…
+
+---
+
+### [SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models](https://arxiv.org/abs/2612.03080v1)
+
+- **arXiv**: `2612.03080v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zikun Guo, Chongchong Song, Minglan Chen, Jinyou Zhai, Rongjin Zou
+
+Driving vision-language-action (VLA) models increasingly adopt Mixture-of-Experts (MoE) routing to balance representation capacity and computational cost across diverse driving maneuvers. However, real-world driving safety depends on rare sudden hazards near physical braking deadlines, where routine cruising logs dominate router training. Empirical diagnosis on the sudden-hazard benchmark shows that semantic MoE routers misroute 77.6% to 85.3% of sudden hazards to non-emergency experts across compute tiers. Even spatially attentive semantic routers misroute 50.2% to 60.1% of hazards. On Tier…
+
+---
+
+### [ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation](https://arxiv.org/abs/2612.02981v1)
+
+- **arXiv**: `2612.02981v1`  |  **提交日期**: 2026-12-02
+- **作者**: Aathman Tharmasanthiran, Robin M. A. Eshraghi, Jayanth Srinivasa, Akshay Jajoo, Upinder Kaur
+
+End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still rely on foundation models to track task state in text transcripts, judge visual groundings, and dispatch irreversible physical motions. We contend that dependable zero-shot robot autonomy depends on moving these executive responsibilities into a dedicated runtime harness. We present ANCHOR, a verify-before-commit…
+
+---
+
+### [Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models](https://arxiv.org/abs/2612.02941v1)
+
+- **arXiv**: `2612.02941v1`  |  **提交日期**: 2026-12-02
+- **作者**: Yangchenchen Jin, Yuning Han, Yudong Liu, Yunze Man, Lin Duan, Tamer Kahveci et al.
+
+Test-time scaling (TTS) improves the performance of vision-language-action (VLA) models by sampling multiple candidate actions and selecting the best one at each action step. However, applying TTS at every step introduces substantial computational overhead from both candidate generation and selection, significantly increasing task completion time. We observe that the effectiveness of TTS varies substantially between action steps, and applying TTS at certain steps can even reduce task success rates. Motivated by this observation, we propose the Scaling Gain Estimator (SGE), which learns "when…
+
+---
+
+### [Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation](https://arxiv.org/abs/2612.02878v1)
+
+- **arXiv**: `2612.02878v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yuan Gao, Chen Li, Lim Yung Loon, Finn Rasmus Schäfer, Felix Jahncke, Mattia Piccinini et al.
+
+Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithfully reflect the user's query remains challenging. We present Loop2Scenic, a self-refining agentic framework for multimodal driving scenario generation with closed-loop visual feedback, uniquely…
+
+---
+
+### [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720v1)
+
+- **arXiv**: `2612.02720v1`  |  **提交日期**: 2026-12-01
+- **作者**: Milan Ganai, Brett Barkley, Katie Luo, Dragomir Anguelov, Mingxing Tan, Payam Nikdel et al.
+
+Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor trajectory predictions and generate textual…
+
+---
+
+### [SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation](https://arxiv.org/abs/2612.02556v1)
+
+- **arXiv**: `2612.02556v1`  |  **提交日期**: 2026-12-01
+- **作者**: Yangkun Zhu, Yifan Zhu, Chengyu Lin, Jiaqi Quan, Zilong Xie, Wensi Huang et al.
+
+Generalist vision-language-action(VLA) policies can generate task-level plans, but dexterous manipulation requires adapting ongoing actions to changing contact conditions while preserving task intent. We present SageVLA-D0, an asynchronous dual-system framework that, to our knowledge, is the first VLA framework to couple a generalist task-level planner with a dedicated high-frequency interaction expert pretrained on paired end-effector pose-wrench data. We adopt a two-stage pretraining paradigm: System 1 learns coordinated arm-hand planning from human and robot trajectories with…
+
+---
+
 ## 📅 2026-12-02
 
 ### [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385v1)

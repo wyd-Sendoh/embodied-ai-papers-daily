@@ -2,6 +2,89 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-04
+
+### [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358v1)
+
+- **arXiv**: `2612.04358v1`  |  **提交日期**: 2026-12-02
+- **作者**: Yinxi Wang, Yiming Zhang, Jiaming Liu, Hao Chen, Zeping Xi, Zean Xi et al.
+
+Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only partially capture whole-body dynamics and leave body-environment relationships implicit. We introduce SomaWAM, a body-grounded WAM that extends joint video-action prediction with awareness of the robot's own actuation, enabling it to explicitly model its physical interactions with the environment to guide action generation.…
+
+---
+
+### [EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.03948v1)
+
+- **arXiv**: `2612.03948v1`  |  **提交日期**: 2026-12-02
+- **作者**: Zuxing Lu, Jinyi Sun, Han Zhou, Changyin Sun, Xingxing Zuo
+
+Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most existing methods address a single domain and face a trade-off between speed and physical fidelity: fast retargeters ignore contact and collision geometry, whereas contact-aware optimizers run at a few frames per second. We present Efficient and High-Fidelity Motion Retargeting (EMR), a unified kinematic retargeting…
+
+---
+
+### [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747v1)
+
+- **arXiv**: `2612.03747v1`  |  **提交日期**: 2026-12-02
+- **作者**: Ariel Bowen Hu, Ishneet Sukhvinder Singh, Jasshan Kumeresh, Zhi Yoong Lim, Alejandro Elias Garcia, Jia Qi Yip et al.
+
+Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware and reference training code, so the interface and training choices that decide transfer are already made. On new humanoids, these choices must be made from scratch, yet how to make them is rarely documented. We address this on Asimov 1, an open-source humanoid for which we build the firmware and training pipeline…
+
+---
+
+### [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166v1)
+
+- **arXiv**: `2612.03166v1`  |  **提交日期**: 2026-12-02
+- **作者**: Kenya Mori, Shoichi Matsuda, Taiki Ishigaki, Mehdi Benallegue, Marwan Hamze, Soh Yukizaki et al.
+
+Linkage mechanisms are commonly incorporated into humanoid robots to improve their motion capabilities. Although these mechanisms contribute to reducing distal inertia, they also make torque transmission from the actuators to the joints state-dependent. These state-dependent variations may introduce discrepancies between simulation and hardware, but their influence has not been sufficiently investigated. In this study, we explicitly incorporate linkage mechanisms into the joint-level dynamics of a humanoid robot and investigate how they induce state-dependent variations in quantities such as…
+
+---
+
+### [BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments](https://arxiv.org/abs/2612.03153v1)
+
+- **arXiv**: `2612.03153v1`  |  **提交日期**: 2026-12-02
+- **作者**: Vignesh Rajagopal, Rohan Chandra
+
+A typical approach to robot locomotion in highly unstructured environments is to retrain (or finetune) them for every scenario. Retraining, however, is not always possible or even successful. This is because even though retraining manages to bridge the sim2real gap which helps address robustness and perception-related issues, it does not enable a robot to execute entire behavior modes that it did not see during retraining. For example, a walking humanoid robot would only be retrained across a vast distribution of the walking policy it would not be retrained on crouching, crawling, and…
+
+---
+
+### [Safety-Conditioned Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2612.03087v1)
+
+- **arXiv**: `2612.03087v1`  |  **提交日期**: 2026-12-02
+- **作者**: Daniel Morton, Marco Pavone, Carmelo Sferrazza, Koushil Sreenath
+
+Reinforcement learning has recently enabled humanoid robots to track agile reference motions, but blindly tracking these motions (with no knowledge of the external environment) can quickly lead to damage or injury to the robot, its surroundings, and any people in close proximity. Purely model-based safety layers provide an initial approach to addressing these problems, but these typically require strong assumptions about the dynamics model and contacts to work reliably. To reduce assumptions and address this gap in humanoid safety, we present a procedure for training whole-body tracking…
+
+---
+
+### [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074v1)
+
+- **arXiv**: `2612.03074v1`  |  **提交日期**: 2026-12-02
+- **作者**: Aneesh Chavan, Claudia Castagna, Rohan Chandra
+
+We aim to enable humanoid robot locomotion policies trained in simulation to generalize to unseen, real-world environments by overcoming domain shift, also known as closing the sim2real gap. A growing area of research focuses on doing so through test-time training via Real2Sim2Real environment generation. This paradigm is relatively unexplored for photorealistic RGB-based test-time training of RL locomotion policies. Most state-of-the-art Real2Sim2Real frameworks for humanoid locomotion are either limited to depth and proprioception or do not use RGB information to its full potential. In this…
+
+---
+
+### [Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain](https://arxiv.org/abs/2612.02168v2)
+
+- **arXiv**: `2612.02168v2`  |  **提交日期**: 2026-12-01
+- **作者**: Seokju Lee, Jeonghyeok Lim, Jeongtae Lee, Byungwook Lee, Dongil Park, Kyung-Soo Kim
+
+This letter proposes Persistent Belief Filtering (PBF) for humanoid locomotion over structured terrains, such as regular staircases and continuous slopes, without relying on exteroceptive sensors. Existing proprioceptive locomotion methods leverage observation histories to infer terrain information but do not explicitly maintain spatially aligned terrain estimates across successive robot motions. Inspired by how humans infer terrain structure through repeated physical interactions when walking without visual feedback, PBF estimates current terrain information from a short proprioceptive…
+
+---
+
+### [Perceptive whole-body loco-manipulation in the wild](https://arxiv.org/abs/2612.00607v2)
+
+- **arXiv**: `2612.00607v2`  |  **提交日期**: 2026-12-01
+- **作者**: Aravind Elanjimattathil Vijayan, Emilio Palma, Andrei Cramariuc, Christian Gehring, Marco Hutter
+
+Legged manipulators have the promise to excel in unstructured environments, yet existing systems remain confined to flat ground, stationary tasks, or suffer from low precision. We present a perceptive whole-body policy that unifies the capabilities of the best existing rough-terrain locomotion policies with precise task-space end-effector twist tracking. Precision is achieved through a combination of the following techniques: expressing manipulation references in a terrain-adaptive control frame, training with constant-twist trajectories via screw linear interpolation, and compensating for…
+
+---
+
 ## 📅 2026-12-02
 
 ### [RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions](https://arxiv.org/abs/2612.02450v1)
