@@ -2,6 +2,80 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-05
+
+### [QAPT: Question-Aware Path Tracing for Vision-Language Models](https://arxiv.org/abs/2612.06237v1)
+
+- **arXiv**: `2612.06237v1`  |  **提交日期**: 2026-12-03
+- **作者**: Jiahui Fan, Matthias Nießner
+
+Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in such pipelines for higher-fidelity rendering, but at considerable sampling cost, especially for difficult light transports. We observe that a visually satisfying full rendering is not always necessary for a VLM to answer the question, and not all pixels and samples contribute equally to the answer accuracy. We propose QAPT, a question-aware PT pipeline that…
+
+---
+
+### [Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots](https://arxiv.org/abs/2612.05701v1)
+
+- **arXiv**: `2612.05701v1`  |  **提交日期**: 2026-12-03
+- **作者**: Shiyu Huang, Junjie He, Lianrui Fan, Qize Yu, Zetian Song, Wenxuan Song et al.
+
+We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control…
+
+---
+
+### [EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining](https://arxiv.org/abs/2612.05581v1)
+
+- **arXiv**: `2612.05581v1`  |  **提交日期**: 2026-12-03
+- **作者**: Vardhan Dongre, Chirag Jitendra Chandnani, Songwen Chen, Ryan A. Rossi, John Reid, Dilek Hakkani-Tür
+
+Diffusion models can generate large and diverse worlds, but making persistent edits to specific regions remains difficult. We introduce EditableWorlds, a training-free framework for making local, persistent edits to diffusion-generated worlds using natural language. EditableWorlds represents a world with a seed and an ordered edit history. It updates the desired region while reusing unaffected content and recomputing only the parts needed for the edit. In terrain experiments, EditableWorlds meets the fidelity criterion against full regeneration on the four scored edit families and roughly…
+
+---
+
+### [World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds](https://arxiv.org/abs/2612.05553v1)
+
+- **arXiv**: `2612.05553v1`  |  **提交日期**: 2026-12-03
+- **作者**: Haifei Liu, Peiyao Zhao, Shuhan Guo, Yaqing Wang
+
+What if an embodied agent could inspect the world it has explored, rather than reconstructing its layout mentally from scattered observations? We investigate this possibility through World as Interface: exposing a persistent, reconstructed 3D world as a space that pretrained frontier agents can actively inspect and act upon. This shifts part of the burden of integrating observations across viewpoints to an external world representation, while allowing the agent to decide what to examine and where to move. We introduce 3DWorld-Nav, a training-free navigation system that lets agents control…
+
+---
+
+### [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163v1)
+
+- **arXiv**: `2612.05163v1`  |  **提交日期**: 2026-12-03
+- **作者**: Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun, Weizhen Li et al.
+
+Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning…
+
+---
+
+### [EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos](https://arxiv.org/abs/2612.05088v1)
+
+- **arXiv**: `2612.05088v1`  |  **提交日期**: 2026-12-03
+- **作者**: Gen Li, Jian Wang, Chengan He, Taein Kwon, Federica Bogo, Siyu Tang et al.
+
+Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target camera poses, and we demonstrate it on six wearable camera placements across the head, face, chest, and wrists. We first estimate depth from the exocentric video and render the resulting point cloud from the target camera. This render provides camera motion and coarse scene layout, but under large viewpoint changes it…
+
+---
+
+### [In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments](https://arxiv.org/abs/2612.04994v1)
+
+- **arXiv**: `2612.04994v1`  |  **提交日期**: 2026-12-03
+- **作者**: Jaewon Bae, Ue-Hwan Kim
+
+Scene graphs provide embodied agents with a structured representation for maintaining knowledge of their surroundings. Dynamic human environments, however, require both a persistent estimate of the current scene state and human-object events with their temporal extent. Existing 3D scene graph methods typically emphasize persistent scene structure, while many 4D approaches focus on time-varying interactions; jointly modeling both remains underexplored. We formulate incremental global-temporal 4D scene graph generation, in which a system incrementally updates a persistent scene graph while…
+
+---
+
+### [PingParty: Real-Time Coordination of Embodied Agent Teams](https://arxiv.org/abs/2612.04935v1)
+
+- **arXiv**: `2612.04935v1`  |  **提交日期**: 2026-12-03
+- **作者**: Yunwei Jiang, Fanrui Zhang, Kang He, Zizhen Li, Jianwen Sun, Yukang Feng et al.
+
+Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of…
+
+---
+
 ## 📅 2026-12-04
 
 ### [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362v1)
