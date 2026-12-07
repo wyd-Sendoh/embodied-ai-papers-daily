@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-07
+
+### [Annealed Particle Consensus for Multimodal Motion Planning](https://arxiv.org/abs/2612.07001v1)
+
+- **arXiv**: `2612.07001v1`  |  **提交日期**: 2026-12-04
+- **作者**: Mizuho Aoki, Taku Okawara, Aoki Takanose, Kenji Koide, Shuji Oishi, Masashi Yokozuka
+
+Sampling-based model predictive control (MPC) requires efficient exploration of high-dimensional control-sequence spaces under a limited sampling budget. A key challenge is to refine multiple promising solution candidates while preserving sufficient diversity among them. We propose Annealed Particle Consensus (APC), a unified framework that promotes consensus within promising solution regions while preserving diversity across them. By varying its parameters, APC continuously interpolates between single-mode exploitation and multimodal exploration. We evaluate APC on navigation tasks with…
+
+---
+
+### [AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments](https://arxiv.org/abs/2612.06980v1)
+
+- **arXiv**: `2612.06980v1`  |  **提交日期**: 2026-12-04
+- **作者**: Andrew Ting Yan Li, Zhelin Yang, Quentin Rouxel, Fei Chen
+
+Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a reward for each, and keep each new reward from undoing the skills learned before it, and must redo all of it for every new robot. We present AutoStageRL, which turns one human video and a robot description into a trained policy for any type of embodiment. A vision-language model (VLM) decomposes a long-horizon task into…
+
+---
+
 ## 📅 2026-12-05
 
 ### [Language to Co-Design (L2D): Towards Self Evolving Robots](https://arxiv.org/abs/2612.06259v1)

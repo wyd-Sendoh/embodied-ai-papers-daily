@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-07
+
+### [MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders](https://arxiv.org/abs/2612.07664v1)
+
+- **arXiv**: `2612.07664v1`  |  **提交日期**: 2026-12-04
+- **作者**: Riku Takahashi, Ryugo Morita, Stanislav Frolov, Brian Bernhard Moser, Ko Watanabe, Andreas Dengel et al.
+
+Text-driven streaming motion synthesis aims to generate motion sequentially in response to text prompts that arrive over time. Recent autoregressive diffusion models have shown their impressive capability of producing high-quality motion sequences; however, the iterative denoising process incurs substantial latency, limiting their use in real-time applications. In this paper, we propose MotionEVA, a streaming-native text-to-motion synthesis approach. We introduce a specialized architecture for interactive streaming generation, built on the Empirical Variational Autoencoder. Moreover, to…
+
+---
+
 ## 📅 2026-12-04
 
 ### [ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration](https://arxiv.org/abs/2612.02234v2)

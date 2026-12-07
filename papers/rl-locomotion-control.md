@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-07
+
+### [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.07034v1)
+
+- **arXiv**: `2612.07034v1`  |  **提交日期**: 2026-12-04
+- **作者**: Adrian Liu, Yifei Cui, Boyu Jin, Wan-Hsuan Lin, Hanyu Wang, Jason Cong
+
+Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions. In this work, we introduce SynQBench, a hardware-grounded synthetic benchmark for neural QEC decoders. SynQBench integrates device-dependent physical profiles and empirical calibrations into a circuit-aware…
+
+---
+
+### [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016v1)
+
+- **arXiv**: `2612.07016v1`  |  **提交日期**: 2026-12-04
+- **作者**: Yitong Li, Zhen Luo, Luyang Mei, Jinchuan Zhang, Ziquan Lan, Wanyu Li et al.
+
+Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence. Elevators, which robots must share with people to serve multi-floor buildings, pose this requirement at its most demanding: within a narrow doorway and a fleeting time window, a robot must resolve right-of-way conflicts with exiting, entering, and crossing pedestrians. We present EleNav, which learns such courtesy entirely in simulation and transfers it zero-shot to a real robot. A code world model generates the worlds in which…
+
+---
+
 ## 📅 2026-12-05
 
 ### [UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265v1)

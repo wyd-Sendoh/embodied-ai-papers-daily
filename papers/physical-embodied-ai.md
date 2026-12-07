@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-07
+
+### [Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning](https://arxiv.org/abs/2612.07823v1)
+
+- **arXiv**: `2612.07823v1`  |  **提交日期**: 2026-12-04
+- **作者**: Xianbin Yang, Shan Zhang, Yifan Xu, Yaguang Song, Xiaoshan Yang, Changsheng Xu
+
+Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation. When critical fine-grained evidence is distant or visually ambiguous, no amount of additional reasoning can recover information that was never perceived, leading to incorrect affordance…
+
+---
+
+### [Robot morphology bridges task intent and robot-native action for embodied intelligence](https://arxiv.org/abs/2612.07456v1)
+
+- **arXiv**: `2612.07456v1`  |  **提交日期**: 2026-12-04
+- **作者**: Yunpeng Wang, Yichao Cao, Zhongze Wu, Yi Chen, Ming Zeng, Keke Huang et al.
+
+A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representation pretraining. We also develop EmbodiVerse-110K, the first large-scale robot-morphology dataset purpose-built for cross-embodiment generalization, comprising 110,602 traceable configurations. EmbodiX converts standard robot descriptions into reusable representations, translating shared task intent into body-feasible, robot-native actions without…
+
+---
+
+### [M$^3$-Bench: Can Vision-Language Models Read Assembly Manuals Like Humans?](https://arxiv.org/abs/2612.07229v1)
+
+- **arXiv**: `2612.07229v1`  |  **提交日期**: 2026-12-04
+- **作者**: Qi Zheng, Chaoran Zhang, Xingran Sun, Qinghongbing Xie, Yihan Sun, Long Zeng
+
+Reading an assembly manual is a distinctly human skill, along a cognitive progression from perception to comparison to reasoning. It demands integrating what each part is (semantic), where it goes (spatial), and in what order the steps proceed (temporal) to understand the entire assembly process. Beyond its difficulty, reading a manual matters because it connects what a model sees to what will be built in the physical world, making manual reading a natural step toward Physical AI. It is a novel challenge for MLLMs to read manuals like humans. Thus, we introduce M$^3$-Bench, a Multimodal…
+
+---
+
+### [Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](https://arxiv.org/abs/2612.06775v1)
+
+- **arXiv**: `2612.06775v1`  |  **提交日期**: 2026-12-04
+- **作者**: Zhaoqing He, Hang Li, Xian Pu, Li Wang
+
+A robot can get better at a task while the procedure that teaches it remains fixed. Recursive self-improvement raises a further question. Can experience change how the robot conducts its next learning experiment, and does the change yield more learning for the same resources? This survey examines that question across robot policies, skill libraries, reward and curriculum design, agent-written training code, and hardware redesign. It traces each reported gain to the artifact that changed, the environment that supplied feedback, and the comparison used to evaluate it. Physical experiments show…
+
+---
+
 ## 📅 2026-12-05
 
 ### [QAPT: Question-Aware Path Tracing for Vision-Language Models](https://arxiv.org/abs/2612.06237v1)
