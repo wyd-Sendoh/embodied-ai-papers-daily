@@ -2,6 +2,80 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion](https://arxiv.org/abs/2612.11540v1)
+
+- **arXiv**: `2612.11540v1`  |  **提交日期**: 2026-12-07
+- **作者**: Hangjun Liu, Xiyuan Wang, Grigoriy Blekherman, Baxi Chong
+
+Snake robots can access confined, cluttered environments, but typically at the cost of reduced locomotion performance. To date, sidewinding remains one of the most reliable gaits for snake robot self-propulsion. However, sidewinding faces two challenges. First, sidewinding robots are still slow compared with other mobile robots (e.g., wheeled or legged robots). Second, sidewinding is energetically inefficient and cannot be scaled up for longer or heavier robots. These limitations largely restrict snake robots to inspection and make tasks such as load carrying difficult. We address these…
+
+---
+
+### [FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery](https://arxiv.org/abs/2612.11369v1)
+
+- **arXiv**: `2612.11369v1`  |  **提交日期**: 2026-12-07
+- **作者**: Ti Wang, Xiaohang Yu, Mackenzie Weygandt Mathis
+
+Online, world-grounded human mesh recovery (HMR) from monocular video needs a metric camera trajectory, yet the online state of the art, OnlineHMR, fixes the SLAM scale at initialization, so early errors persist. We observe that gait provides a scale reference such that during stance, the heel and forefoot are briefly stationary, so the foot's predicted metric motion relative to the camera must cancel the camera's displacement. We introduce FootAnchor, a training-free module that turns this constraint into closed-form scale estimates over short causal windows and fuses them online, without…
+
+---
+
+### [Input-Output Identification of Rhythmic Hybrid Dynamical Systems via Discrete-Time Harmonic Transfer Functions and Lifting](https://arxiv.org/abs/2612.11291v1)
+
+- **arXiv**: `2612.11291v1`  |  **提交日期**: 2026-12-07
+- **作者**: M. Mert Ankarali
+
+Legged locomotion and other rhythmic behaviours are well described as hybrid dynamical systems with stable limit cycles. Near such a cycle, the response to small inputs is governed by a linear time-periodic system whose state dimension may change along the cycle, for example between flight and stance. This report shows how to identify that system from input-output data in the frequency domain. Sampling the motion on a set of Poincaré sections gives a discrete-time periodic system, which is described in two equivalent ways: by its harmonic transfer functions, which can be measured directly…
+
+---
+
+### [C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation](https://arxiv.org/abs/2612.11178v1)
+
+- **arXiv**: `2612.11178v1`  |  **提交日期**: 2026-12-07
+- **作者**: Xing He, Jiatao Ding, Liang Hu
+
+Achieving unified multi-skill locomotion for a wheellegged robot via a single policy is challenging because wheel rolling, bipedal walking, jumping, base-height regulation, and terrain traversal involve distinct contact patterns and conflicting objectives. We propose Contrastive Command-Conditioned LowRank Modulation (C3-LoRM), a parameter-efficient architecture that represents skill-specific behaviors as command-conditioned low-rank residuals of a shared locomotion backbone. Unlike Mixture-of-Experts policies, C3-LoRM jointly learns the shared backbone and command-modulated low-rank…
+
+---
+
+### [Empowerment in Hybrid Dynamical Systems](https://arxiv.org/abs/2612.09137v1)
+
+- **arXiv**: `2612.09137v1`  |  **提交日期**: 2026-12-05
+- **作者**: Noam Smilovich, Daniel Polani, Stas Tiomkin
+
+Empowerment is an information-theoretic, reward-free objective for intrinsically motivated behavior. It measures how much an agent's actions can change its future state. In continuous systems, estimating it reduces to a sensitivity analysis of the future state with respect to the control actions, which is straightforward when the dynamics are smooth. In contact-rich settings such as legged locomotion, however, the sensitivity must be propagated through hybrid events, where a control perturbation also shifts the time of each contact. Even soft-contact simulators suffer from this timing effect.…
+
+---
+
+### [ReLimb: Recovering Locomotion After Limb Loss with One Policy on a Wheel-Legged Robot](https://arxiv.org/abs/2612.08960v1)
+
+- **arXiv**: `2612.08960v1`  |  **提交日期**: 2026-12-05
+- **作者**: Zong Chen, Fei Pan, Xuebin Li, Xiang Zou, Yifei Jiang, Zhifei Teng et al.
+
+When a wheel-legged robot loses a wheel, a calf, or an entire leg, its dynamics, ground contacts, and motor feedback change abruptly. We test the hypothesis that when the motor bus flags the motors that have gone silent, recovery needs no long-context adaptation: a single policy observing only the last 0.1 s of proprioception keeps the robot moving on command through such damage, switching from rolling to stepping when necessary. To build this policy, ReLimb, we enforce exact left-right equivariance by averaging the policy output with its reflection under mirrored inputs, which transfers…
+
+---
+
+### [SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation](https://arxiv.org/abs/2612.08660v1)
+
+- **arXiv**: `2612.08660v1`  |  **提交日期**: 2026-12-05
+- **作者**: Jingzhi Huang, Junkai Huang, Yuhang Peng, Keyu Mu, Hailong Huang, Haoyang Yang et al.
+
+Zero-shot Object Navigation (ZSON) requires an agent to locate target objects in unseen environments without task-specific training. Recent advances in vision-language model (VLM) and large language model (LLM) have enabled open-vocabulary perception and semantic reasoning, motivating a growing body of work on hierarchical semantic memory maps and semantics-driven exploration. Despite their progress, existing approaches exhibit two common limitations: First, their exploration decisions depend heavily on semantic scores that can be misleading. Second, waypoint-centric navigation often treats…
+
+---
+
+### [LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion](https://arxiv.org/abs/2612.08572v1)
+
+- **arXiv**: `2612.08572v1`  |  **提交日期**: 2026-12-05
+- **作者**: Leihong Xu, Kun Zhang, Zhaoyang Cai, Lei Zhang
+
+Quadruped robots adjust stride, frequency, and posture across speeds, heights, and terrains while preserving natural gaits, yet sparse demonstrations cover only fixed speeds and nominal heights on flat ground. Model-free reinforcement learning discovers initial multi-gait behaviors, but high-variance returns limit foot-impact, symmetry, and crouch refinement. Reference-tracking backpropagation through time (BPTT) follows time-aligned trajectories that penalize stride and height extrapolation. We present LuBan, a world-model BPTT framework that refines a multi-gait policy initialized from…
+
+---
+
 ## 📅 2026-12-07
 
 ### [Annealed Particle Consensus for Multimodal Motion Planning](https://arxiv.org/abs/2612.07001v1)

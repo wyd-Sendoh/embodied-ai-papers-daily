@@ -2,6 +2,305 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)
+
+- **arXiv**: `2612.11706v1`  |  **提交日期**: 2026-12-07
+- **作者**: Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler
+
+Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge…
+
+---
+
+### [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705v1)
+
+- **arXiv**: `2612.11705v1`  |  **提交日期**: 2026-12-07
+- **作者**: Lifang Liang, Leiyao Cui, Lecheng Ruan, Zihang Zhao
+
+Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable…
+
+---
+
+### [WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling](https://arxiv.org/abs/2612.11702v1)
+
+- **arXiv**: `2612.11702v1`  |  **提交日期**: 2026-12-07
+- **作者**: Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li, Yiran Wang et al.
+
+Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To…
+
+---
+
+### [UniWAVE: Unifying World as Video for Embodied Intelligence](https://arxiv.org/abs/2612.11656v1)
+
+- **arXiv**: `2612.11656v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang, Quanxin Shou et al.
+
+World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics models (IDMs) or action experts to translate generated videos into executable actions, leaving visual prediction and robot control loosely coupled. Recent approaches seek to bridge this gap by rendering actions directly in pixel space, enabling a shared representation for video generation and robot control. However,…
+
+---
+
+### [Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models](https://arxiv.org/abs/2612.11606v1)
+
+- **arXiv**: `2612.11606v1`  |  **提交日期**: 2026-12-07
+- **作者**: Tal Oved, Lior Wolf
+
+JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the…
+
+---
+
+### [Placing the Bottleneck: Spatial Latent Scene Representations for World Models](https://arxiv.org/abs/2612.11483v1)
+
+- **arXiv**: `2612.11483v1`  |  **提交日期**: 2026-12-07
+- **作者**: Maciej Lewandowski, Michael Pearce, Tsun-Yi Yang, Thomas J. Cashman
+
+Reliable models of the physical world must preserve geometric structure as they predict scenes across viewpoints. In novel view synthesis, highway architectures preserve observation-derived features and their camera provenance, achieving strong reconstruction quality at the cost of decoder-visible context that grows with the number of observations. Fixed bottlenecks compress observations into a bounded, reusable scene memory, often at the cost of reconstruction quality. We investigate how much of this gap arises from limited capacity and how much from losing the geometric relation between…
+
+---
+
+### [Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors](https://arxiv.org/abs/2612.11367v1)
+
+- **arXiv**: `2612.11367v1`  |  **提交日期**: 2026-12-07
+- **作者**: John Donaghy
+
+We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise sequence. Comparing a planned action with a null action gives its total effect. Repeating the plan with other actors' decisions fixed at their null values gives the direct effect relative to the null run. The remaining effect is the reaction. Across 1107 models from seven families, the association between realism rank and reaction NMSE (squared total-effect error divided by reaction energy) varies by domain (Kendall rank correlations…
+
+---
+
+### [VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures](https://arxiv.org/abs/2612.11319v1)
+
+- **arXiv**: `2612.11319v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yihan Su, Yuhao Quan, Xiaoyu Xiao, Haoran Zhang, Xubo Yang, Tao Huang et al.
+
+Recent video generation and world models can synthesize visually compelling futures, yet their ability to capture real-world physics remains unclear. Existing physics evaluations largely rely on hand-crafted rules or learned judges, requiring the evaluator to infer what should physically happen. We introduce VidPhysOracle, a benchmark and physically grounded video dataset that evaluates generated futures against oracle trajectories produced by physical simulation. Rather than asking whether a video merely looks physically plausible, VidPhysOracle measures how closely its dynamics match a…
+
+---
+
+### [Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking](https://arxiv.org/abs/2612.11224v1)
+
+- **arXiv**: `2612.11224v1`  |  **提交日期**: 2026-12-07
+- **作者**: Zile Guo, Enze Zhu, Zhan Chen, Kan Wei, Chang Tian, Xiaoxuan Liu et al.
+
+Unmanned aerial vehicle (UAV) active tracking has shown promise in applications such as public security, search and rescue, and wildlife conservation. However, occlusions encountered during tracking degrade target observations, requiring the UAV to exploit reliable temporal cues to infer target motion and perform corrective maneuvers to restore tracking. Existing UAV tracking benchmarks rarely combine expert demonstrations of proactive visibility maintenance and occlusion recovery with systematic closed-loop evaluation, making it difficult for models to learn visibility-adaptive prediction…
+
+---
+
+### [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222v1)
+
+- **arXiv**: `2612.11222v1`  |  **提交日期**: 2026-12-07
+- **作者**: Hyunwook Choi, Jungho Lee, Hyunsung Kim, Dahyun Chung, Geon Yeong Park, Seungryong Kim et al.
+
+For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic…
+
+---
+
+### [Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy](https://arxiv.org/abs/2612.11204v1)
+
+- **arXiv**: `2612.11204v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yuhang Zhang, Shiyu Fang, Chengkai Xu, Yiming Cui, Jiaqi Liu, Peng Hang et al.
+
+Learning-based driving policies are commonly trained offline on expert demonstrations. Yet in closed-loop deployment, small action errors at each step will accumulate and eventually lead to states outside the expert data distribution. As such offline demonstrations cannot provide the policy with corrective labels in learner-induced states, a direct remedy is training the final policy online. However, training under sparse, delayed feedback and distinct reward structures is costly in practice. We therefore separate exploration from deployment, proposing Wander, a train-distill-adapt framework.…
+
+---
+
+### [RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069v1)
+
+- **arXiv**: `2612.11069v1`  |  **提交日期**: 2026-12-07
+- **作者**: Haowen Gong, Qiming Qiu, Mazeyu Ji, Zhongyuan Bao, Zijian Wu, Kaiyan Xiao et al.
+
+Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and benchmark integrating human-play data collection with world-model training and evaluation. It covers ten categories of manipulation and physical interaction and over 100…
+
+---
+
+### [NFL-World: A Multimodal World Model for Understanding American Football Plays](https://arxiv.org/abs/2612.10827v1)
+
+- **arXiv**: `2612.10827v1`  |  **提交日期**: 2026-12-07
+- **作者**: Haisen Kang, Chen Xu, Michael J. Lopez, Ronald Yurko, Chenyan Xiong
+
+We introduce NFL-World, a multimodal world model for American football that learns compact, predictive game-state representations from synchronized video and player tracking. NFL-World first learns modality-specific representations through temporal prediction and compresses them into latent tokens. It then interleaves these tokens in a causal transformer trained to predict successive modality representations, integrating player interactions and visual context into a shared predictive state. Experiments show that NFL-World achieves the best overall performance among the evaluated methods in…
+
+---
+
+### [What Does a Model Learn from a Changing World?](https://arxiv.org/abs/2612.10737v1)
+
+- **arXiv**: `2612.10737v1`  |  **提交日期**: 2026-12-07
+- **作者**: Gaurav R. Ghosal, Aditi Raghunathan
+
+Many of the facts that a model memorizes change over time, and how they change often has predictable regularities: some facts stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We refer to the set of regularities a model preserves under future updates as its factual world model and study how observing facts change during training influences it. Through controlled experiments, we find that all models that observe facts change learn persistence, preserving more of their constant facts through an update than a model that sees no…
+
+---
+
+### [SemWM: Data-Efficient Streaming World Models with Semantic Action Priors](https://arxiv.org/abs/2612.10366v1)
+
+- **arXiv**: `2612.10366v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yuyao Li, Ziyang Zhang, Yubin Jing, Haofan Wang, Yichen Gong
+
+Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model performance. We present SemWM, which builds first-person and third-person four-step streaming world models on the frozen MiniMax-H3 backbone with roughly 10K labeled clips each. To better use the pretrained text-following prior, we initialize a learnable semantic action bank from motion-descriptive sentences and optimize it…
+
+---
+
+### [From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model](https://arxiv.org/abs/2612.10326v1)
+
+- **arXiv**: `2612.10326v1`  |  **提交日期**: 2026-12-07
+- **作者**: Zezhi Liu, Hongjin Chen, Jingwen Sun, Shaojie Ren, Peiyan Tu, Chen Gao et al.
+
+Robots must satisfy coupled spatial and temporal requirements as they navigate indoor spaces and manipulate objects. Code world models render simulated robot actions into realistic videos for policy learning and evaluation, yet a physically valid trajectory can still produce a misleading demonstration if rendering alters the event that called for an action. We introduce the Spatiotemporal Code World Model (ST-CWM), which uses one bounded task specification to select robot controls, condition video generation, and audit the finished video. ST-CWM binds predicates to scene entities, checks…
+
+---
+
+### [Source Motion Forcing for Trajectory-Consistent Causal Video Generation](https://arxiv.org/abs/2612.10325v1)
+
+- **arXiv**: `2612.10325v1`  |  **提交日期**: 2026-12-07
+- **作者**: Kai Wu, Lesi Wei, Xinji Tan, Shuning Jia, Jiabo Zhan, Hao Yu et al.
+
+Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference. However, FM supervises denoising only at noisy future destinations, propagating gradients to clean historical object tokens solely through cross-chunk attention and leaving the source states that write the KV cache without direct motion supervision. Analyzing cached representations shows that future displacement emerges in intermediate clean-history states upstream…
+
+---
+
+### [Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions](https://arxiv.org/abs/2612.10187v1)
+
+- **arXiv**: `2612.10187v1`  |  **提交日期**: 2026-12-07
+- **作者**: Eunice Yiu, Shiry Ginosar, Alison Gopnik, Kevin Murphy, Kelsey Allen
+
+Evaluations of large multimodal models (LMMs) often conflate behavioral task success with true physical understanding. However, classical accounts of "world models" motivate evaluating three interconnected capacities: planning, prediction, and transfer to novel actions. Because current benchmarks typically test these three abilities in isolation, they can obscure how these capacities relate within the same models and tasks. In this paper, we propose a joint evaluation protocol to test whether LMMs acquire a more complete and consistent understanding of the physical world. Using a suite of…
+
+---
+
+### [Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification](https://arxiv.org/abs/2612.10183v1)
+
+- **arXiv**: `2612.10183v1`  |  **提交日期**: 2026-12-07
+- **作者**: Liming Wan, Lisheng Wen, Lei Zhang
+
+Recent advances in world models have significantly improved their ability to model physical state evolution. Predictive models forecast future physical states from historical observations, and generative models depict evolving states through video generation conditioned on prompts. However, these models often produce physically implausible results with incoherent object states and unrealistic interaction responses, and existing benchmarks are unable to effectively identify these two failure modes. To mitigate this limitation, we introduce PhyEvo-Bench, a Physical State Evolution Benchmark…
+
+---
+
+### [SealWM: Structured Visual World Model for Reinforcement Learning](https://arxiv.org/abs/2612.10177v1)
+
+- **arXiv**: `2612.10177v1`  |  **提交日期**: 2026-12-07
+- **作者**: Rui Yang, Yiren Lu, Yiran Qiao, Yunlai Zhou, Jing Ma
+
+Many model-based reinforcement learning (MBRL) methods improve sample efficiency by training policies on trajectories imagined by a learned world model rather than relying solely on real environment interactions. Effective imagination requires capturing how the environment evolves in response to actions. Most existing methods rely on RGB reconstruction to learn world-model representations. However, accurate visual reconstruction does not guarantee that the model captures the underlying mechanisms governing how the world evolves. Inspired by the functional specialization and interaction of…
+
+---
+
+### [The Object Is the State: A Configuration World Model for Procedural Video Understanding](https://arxiv.org/abs/2612.10137v1)
+
+- **arXiv**: `2612.10137v1`  |  **提交日期**: 2026-12-07
+- **作者**: Di Wen, Wenhao Guo, Kailun Yang, Yufan Chen, Junwei Zheng, Ruiping Liu et al.
+
+A central question in procedural video understanding, for tasks such as assembling a machine or cooking a dish, is where the procedure stands: which steps are complete, what state the object is in, and whether a mistake has occurred. We argue that progress in such procedures is better represented by the state of the manipulated object than by frame-wise action or step labels. The procedure advances when the object changes, whereas many actions leave it unchanged. Recognizing this state well does not mean timing its changes well. On the standard split of the IMPACT assembly benchmark, the…
+
+---
+
+### [Adaptive Residual Transport for Counterfactual World Models](https://arxiv.org/abs/2612.09871v1)
+
+- **arXiv**: `2612.09871v1`  |  **提交日期**: 2026-12-06
+- **作者**: Ning Ning
+
+Counterfactual World Models (CWMs) extend world models from predicting outcomes under chosen actions to inferring what would have happened under an alternative action in the same observed event, holding the underlying disturbance realization fixed. When actions change the magnitude or orientation of that disturbance's effect, accurate counterfactual prediction requires adapting the observed factual residual to the alternative action. We introduce Adaptive Residual Transport (ART), which separates covariance scale and shape to select constant, gain, rotation, or combined disturbance geometry…
+
+---
+
+### [Decoupling Spatial Memory in Navigation World Models](https://arxiv.org/abs/2612.09794v1)
+
+- **arXiv**: `2612.09794v1`  |  **提交日期**: 2026-12-06
+- **作者**: Wangtian Shen, Mingkun Zhang, Zihao Pei, Haijian Qin, Ziyang Meng, Wei Min
+
+Navigation world models predict future observations from the current observation and action, enabling agents to anticipate visual consequences before acting. Although they often perform well in familiar environments, they generalize poorly to unseen scenes. We trace this failure to spatial memory shortcut learning: instead of acquiring transferable predictive knowledge about action-conditioned dynamics, a model may localize the current observation and retrieve future views from scene-specific spatial-memory knowledge memorized during training. We substantiate this shortcut through a…
+
+---
+
+### [QCG: Calibrated Directed Geometry for Planning with Visual World Models](https://arxiv.org/abs/2612.09709v1)
+
+- **arXiv**: `2612.09709v1`  |  **提交日期**: 2026-12-06
+- **作者**: Yuanpeng He, Pengqi Wang, Fangjing Li, Lijian Li, Qingsong Wen, Wenpin Jiao et al.
+
+Visual world models support goal-image planning by predicting the consequences of candidate actions. A short predicted trajectory may cover only the initial stage of a necessary detour, so endpoint similarity can undervalue a useful route. Evaluating this progress calls for an estimate of the remaining cost to reach the goal. We introduce Quasimetric Cost-to-Go (QCG), which learns a directed estimate of remaining steps from recorded trajectories and predicted states to evaluate this progress. QCG uses step-count targets from training trajectories to learn nonnegative weights for visual…
+
+---
+
+### [Zero-Shot Control from Latent World Models via Compiled Transition Memory](https://arxiv.org/abs/2612.09657v1)
+
+- **arXiv**: `2612.09657v1`  |  **提交日期**: 2026-12-06
+- **作者**: Yong Zhao, Wen Sun, Jianhua He, Yueyue Dai, Qubeijian Wang
+
+Control with JEPA-style world models typically relies on test-time planning that rolls out a frozen predictor for each task, compounding prediction error and leaving supported reachability unknown. We propose JEPA-CTS, a compile-then-solve control interface in which latent geometry defines state equivalences and recorded transitions alone define connectivity. JEPA-CTS merges observations within a calibrated latent radius into abstract states and admits only recorded action-labeled transitions as edges, producing a support-restricted empirical Markov decision process. Its attainable occupancy…
+
+---
+
+### [DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation](https://arxiv.org/abs/2612.09639v1)
+
+- **arXiv**: `2612.09639v1`  |  **提交日期**: 2026-12-06
+- **作者**: Ke Luo, Wei Zhai, Yang Cao
+
+Event cameras capture fast robot contact at microsecond speed without the motion blur of frame cameras. Yet event counts depend just as much on camera sensitivity as on object speed: changing room light, surface glare, or the camera contrast threshold C turns the exact same robot push into either a faint outline or a dense cloud of events. Existing event world models break in two opposite ways. Models that predict raw event counts from one hidden state mistake camera changes for faster or slower motion, drifting on unseen thresholds and misjudging actions, while models that drop…
+
+---
+
+### [Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors](https://arxiv.org/abs/2612.09618v1)
+
+- **arXiv**: `2612.09618v1`  |  **提交日期**: 2026-12-06
+- **作者**: Woonho Ko, Minjun Kim, Hyun-kyu Ko, Younghyun Kim, Woojeong Baek, Eunbyung Park
+
+Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames. Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit. We propose a multi-agent video world model with 3D Anchor Attention, which uses shared 3D anchors to guide information exchange across agents according to scene geometry. These anchors gather features from video tokens…
+
+---
+
+### [Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation](https://arxiv.org/abs/2612.09464v1)
+
+- **arXiv**: `2612.09464v1`  |  **提交日期**: 2026-12-06
+- **作者**: Abhiroop Ajith, Constantinos Chamzas
+
+First-order symbolic world models enable robots to plan over long horizons and generalize to scenes with more objects, but existing methods typically assume predefined object states or skills with explicit object arguments. We present a framework that learns first-order STRIPS world models directly from RGB-D transitions and opaque skill IDs, without ground-truth object masks, poses, or skill-to-object bindings. From interaction data, our method discovers object masks, encodes each object into discrete codes that separate what changes under a skill from what stays fixed, and uses CP-SAT to…
+
+---
+
+### [HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling](https://arxiv.org/abs/2612.09456v1)
+
+- **arXiv**: `2612.09456v1`  |  **提交日期**: 2026-12-06
+- **作者**: Guanglin Zhou, Shaoan Xie, Salman Khan, Sebastiano Barbieri
+
+World models are emerging as a direction for electronic health record (EHR) modeling because they naturally align with the dynamic and interventional nature of clinical care, where clinicians infer patient states and anticipate how treatments may shape future trajectories. Despite this promise, developing EHR world models faces a fundamental representation bottleneck. Unlike vision and language domains, which benefit from mature pretrained encoders, EHRs are highly heterogeneous and inherently structured. Existing methods often serialize these records into text and rely on pretrained language…
+
+---
+
+### [Recover, Then Reinforce: Post-Training Distilled World Models for Long-Horizon Interaction](https://arxiv.org/abs/2612.09450v1)
+
+- **arXiv**: `2612.09450v1`  |  **提交日期**: 2026-12-06
+- **作者**: Chuyang Ke, Nikhil Vemuri, Kuangxiao Gu, Gabriele Serussi, Kfir Aberman, Noam Malali et al.
+
+World models enable interactive generation by evolving virtual environments in response to user actions. While traditionally driven by discrete controls, real-time video-to-video world models support richer interactions by continuously responding to visual inputs. Such interactions can span long horizons, requiring the generated world to remain consistent with the input. However, these behaviors are often sparsely represented in training data and fragile in aggressively distilled autoregressive generators. Mode-seeking distillation can suppress rare interaction trajectories, leaving…
+
+---
+
+### [SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model](https://arxiv.org/abs/2612.09444v1)
+
+- **arXiv**: `2612.09444v1`  |  **提交日期**: 2026-12-06
+- **作者**: Ruochen Hou, Dennis W. Hong
+
+Most manipulation skills are judged by where objects end up. Some are judged by what is heard: in ASMR-style tapping, knocking and scratching the object stays in place, and the outcome is the sound of the hand on it. A robot hand that only follows the human hand's motion gets such contacts wrong, and the object does not move, so its motion gives no correction. The recorded sound carries the missing contact information: every contact makes the object vibrate, and one inexpensive microphone records it from anywhere on the hand, including the nails and the finger joints, which tactile sensors do…
+
+---
+
+### [Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model](https://arxiv.org/abs/2612.09437v1)
+
+- **arXiv**: `2612.09437v1`  |  **提交日期**: 2026-12-06
+- **作者**: Ruochen Hou, Dennis W. Hong
+
+Manipulation research asks robots to move objects. In skills such as the tapping, knocking and scratching of ASMR, the object stays in place and the outcome is the sound the hand makes on it. Retargeting such a skill to a robot hand by motion alone fails: a robot hand of different size moves like the human hand but touches with the wrong part, at the wrong time, or not at all, and the stationary object reveals none of it. The missing contact information is in the sound. Every contact makes the object vibrate, so one microphone captures contact information from anywhere on the hand, including…
+
+---
+
+### [Upshot: Measuring and Repairing Action Consequences in Game World Models](https://arxiv.org/abs/2612.09260v1)
+
+- **arXiv**: `2612.09260v1`  |  **提交日期**: 2026-12-06
+- **作者**: Xi He, Feiyu Du, Yapeng Tian
+
+Game world models can draw a punch that lands while the opponent's health bar barely moves. We show that this consequence gap appears in every game we measure, that current evaluators miss it, and that in different games it can be repaired. Our measure lets the game be the ruler. From one image and shared sampling noise, we generate videos under a strike stream and under control streams, and read the opponent's state with a readout checked against game memory. We then express the strike-minus-control change in units of the change the game records for the same streams. Released models deal…
+
+---
+
 ## 📅 2026-12-07
 
 ### [Re-Aim: Correcting Trajectory Drift in Frozen Video World Models](https://arxiv.org/abs/2612.07976v1)

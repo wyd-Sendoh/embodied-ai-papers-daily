@@ -2,6 +2,143 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception](https://arxiv.org/abs/2612.11084v1)
+
+- **arXiv**: `2612.11084v1`  |  **提交日期**: 2026-12-07
+- **作者**: Aditya Bhatt, Ansh Prakash, João Carvalho, Puze Liu, Jan Peters
+
+Skateboarding combines dynamic whole-body control with manipulation of an underactuated object. We present, to our knowledge, the first humanoid system to execute skateboard tricks, with a diverse skill library comprising mounting, pushing, dismounting, manuals, ollies, shove-its, kickflips, and walk-the-dog. Crucially, these skills are \textit{blind}: they rely on the robot's onboard proprioception alone, without any access to board pose, vision, tracking markers, tactile sensors, or force/torque feedback. To make narrow reference-imitation policies usable from diverse initial states, we…
+
+---
+
+### [OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940v1)
+
+- **arXiv**: `2612.10940v1`  |  **提交日期**: 2026-12-07
+- **作者**: Xuhang Chen, Yinghao Li, Zhizhao Liang, Yuanxiao Liu, Tianyu Li, Dan Niu et al.
+
+Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, struggle to acquire data efficiently and fail to handle body-aware spatial reasoning. This paper proposes OneExo, a real-to-sim-to-real framework that enables scalable humanoid whole-body trajectory synthesis and body-anchored exocentric representation learning through a shared digital twin, using…
+
+---
+
+### [AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation](https://arxiv.org/abs/2612.10836v1)
+
+- **arXiv**: `2612.10836v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yuhan Gao, Shuhan Jiang, Zhi Jing, Jicong Ao, Peng Liu, Chenjia Bai
+
+Interaction-ready articulated 3D assets require accurate geometry, kinematic structures, and localized affordances for robotic manipulation. Existing articulated asset generation methods primarily focus on geometry and kinematics, with only a few providing part-level affordances that offer limited guidance for identifying local contact regions. To address this limitation, we propose AffordArt, an affordance-aware framework that takes a single image, its 2D part masks, and the total number of parts as input to jointly generate geometry, part segmentation, joint parameters, and voxel-level…
+
+---
+
+### [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741v1)
+
+- **arXiv**: `2612.10741v1`  |  **提交日期**: 2026-12-07
+- **作者**: Liang Heng, Boqian Li, Weiduo Yuan, Hongyi Jing, Songlin Wei, Jionghao Wang et al.
+
+We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining. We equip WE-Dream with routed attention to enable efficient action-only inference without generating future video. To evaluate both task acquisition and generalization, we introduce a room-scale real-robot benchmark built around nine long-horizon household tasks. We jointly post-train WE-Dream on these tasks to obtain a single generalist policy for Unitree G1, and evaluate its…
+
+---
+
+### [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation](https://arxiv.org/abs/2612.10615v1)
+
+- **arXiv**: `2612.10615v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yihang Li, Tianyu Sun, Zhicheng Song, Sicheng Xuan, Shuo Jiang, Bin He
+
+Dexterous manipulation requires tactile feedback to perceive and regulate physical contact. However, tactile sim-to-real reinforcement learning (RL) faces a clear trade-off: binary contact signals transfer easily yet discard directional force capability and slip boundaries, whereas high-fidelity force simulations preserve richer physics yet are costly to compute and sensitive to modeling and calibration errors. To bridge this gap, we introduce a physics-based tactile representation that shifts tactile modeling from exact instantaneous contact forces to object-centric task-relevant wrench…
+
+---
+
+### [LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559v1)
+
+- **arXiv**: `2612.10559v1`  |  **提交日期**: 2026-12-07
+- **作者**: Hongyu Yan, Jiahang Cao, Hang Lai, Hangjun Ye, Tao Kong, Xinghang Li et al.
+
+Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate…
+
+---
+
+### [TCSC: Time-Consistent Synchronization and Completion for Bridging the Temporal Sim-to-Real Gap in Embodied Intelligence](https://arxiv.org/abs/2612.10438v1)
+
+- **arXiv**: `2612.10438v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yizhe Chen, Zhibo Pang, Jia Wang, Yu Liu, Dapeng Lan, Chuanfen Feng
+
+Temporal misalignment arising from heterogeneous hardware sampling rates and network jitter poses a critical challenge in embodied intelligence, especially for consumer-grade domestic robots, creating a fundamental mismatch between the policy's perceived state and the physical world. Standard approaches typically rely on implicit alignment or rigid synchronization, which fail to balance temporal fidelity with information completeness. In this work, we introduce Time-Consistent Synchronization and Completion (TCSC), a unified protocol designed to mitigate this mismatch without altering policy…
+
+---
+
+### [MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects](https://arxiv.org/abs/2612.10181v1)
+
+- **arXiv**: `2612.10181v1`  |  **提交日期**: 2026-12-07
+- **作者**: Haoyang He, Jay Karhade, Karan Khanna, Jinyao Zhou, Abhishek Iyer, Ali-akbar Agha-mohammadi et al.
+
+Recent advances in humanoid whole-body control have enabled robots to reproduce diverse human motions, yet dexterously manipulating heavy objects remains a significant challenge. Heavy loads push a humanoid against its hardware limits in two ways: joint torques can exceed their limits, and even below them, sustained load heats the motors until they shut down mid-task. To enable humanoids to manipulate heavy objects, we present MuscleMan, a general constraint-aware framework for whole-body dexterous loco-manipulation, which we apply to torque and thermal limits. MuscleMan fuses separately…
+
+---
+
+### [ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis](https://arxiv.org/abs/2612.10060v1)
+
+- **arXiv**: `2612.10060v1`  |  **提交日期**: 2026-12-06
+- **作者**: Chun Yuan, Zhiyong He, Zixuan Lu, Yanjia Huang, Dewen Guo, Yumeng He et al.
+
+Accurate actuator dynamics are essential for sim-to-real manipulation, yet standard simulators rarely capture joint nonlinearities, stiction, and directional asymmetry. Recovering these effects without external sensors is difficult because gravity, rotor inertia, and friction are tightly coupled in noisy motion. We present ActuatorTwin, a physics-guided, task-agnostic framework that identifies reusable joint dynamics from generic motions using commands and encoders. Mapping torque- and position-controlled arms into a unified torque domain, we isolate gravity via bidirectional quasi-static…
+
+---
+
+### [Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation](https://arxiv.org/abs/2612.09771v1)
+
+- **arXiv**: `2612.09771v1`  |  **提交日期**: 2026-12-06
+- **作者**: Lihao Wang, Jienan Chen, Yunze Xiao, Zihan Wang, Tianmin Shu, Renjie Zhao
+
+Robots that search for an object with a camera can explore where it is likely to be, but they find the target only once it comes into view and cannot tell it from other objects of its kind. Many target devices already emit wireless signals (such as Wi-Fi and BLE), which pass through walls and could tell the robot where to search and which object is the target. However, existing wireless navigation methods rely on policies trained in simulation, which face a sim-to-real gap, are tied to one kind of robot and its sensors, and stop near the signal's source without identifying the target.…
+
+---
+
+### [SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control](https://arxiv.org/abs/2612.09664v1)
+
+- **arXiv**: `2612.09664v1`  |  **提交日期**: 2026-12-06
+- **作者**: Chongyang Xu, Zipeng Ye, Yuchen Xie, Ziliang Feng
+
+Generating humanoid loco-manipulation traditionally requires high-dimensional control, demonstrations, video priors, or contact-breaking shortcuts like arm inverse kinematics (IK) and sticky grasps. Yet most tasks depend little on internal joint posture and succeed whenever six semantic keypoints (two hands, pelvis, torso orientation, and two feet) follow feasible 3D curves with articulated five-finger contact. Exploiting this structure, we present SparseToBody, an agentic sparse whole-body control (WBC) harness in MuJoCo 4.0 that delegates bipedal balance to frozen 50 Hz sparse WBCs…
+
+---
+
+### [SpikeWAM: Spike-Based World Action Model](https://arxiv.org/abs/2612.09558v1)
+
+- **arXiv**: `2612.09558v1`  |  **提交日期**: 2026-12-06
+- **作者**: Xiaoli Liu, Malu Zhang
+
+World action models (WAMs) connect future prediction with action generation, but dense computation limits their deployment on resource-constrained platforms. Spiking Neural Networks (SNNs) offer an energy-efficient alternative through sparse, spike-driven computation. To support embodied intelligence on edge devices, we propose SpikeWAM, the first SNN-based WAM, to our knowledge. Its shared Spiking Diffusion Transformer (SpikingDiT) combines bidirectional spiking attention and continuous readouts to jointly generate continuous actions and predict future visual latents. We introduce…
+
+---
+
+### [Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller](https://arxiv.org/abs/2612.09232v1)
+
+- **arXiv**: `2612.09232v1`  |  **提交日期**: 2026-12-05
+- **作者**: Juhyun Jung, Hao Li, Max Du, Jaden Clark, Keunjae Kwak, Joshua Citron et al.
+
+Precise manipulation with a free-floating underwater vehicle needs a policy that decides where the end-effector should go and a controller that moves the vehicle there against currents and drag; prior work provides one or the other. We combine a UMI-style policy trained only on land demonstrations with an RL controller trained only in simulation, which tracks the policy's end-effector trajectories on a real ROV; neither uses in-water data. The simulator's drag model is a neural surrogate fitted to CFD simulations of our vehicle. We hypothesize that hydrodynamics can be confined to the…
+
+---
+
+### [From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072v1)
+
+- **arXiv**: `2612.09072v1`  |  **提交日期**: 2026-12-05
+- **作者**: Zican Hu, Jinmei Liu, Xuyang Hu, Xinyi Xie, Zhimin Gao, Linjie Li et al.
+
+World Action Models (WAMs) learn to act by predicting how scenes evolve, yet what this prediction contributes to action learning remains unclear. Our diagnosis shows that removing future modeling barely affects in-domain performance but substantially degrades out-of-domain generalization. This motivates revisiting what prediction teaches the policy, as standard onboard-view targets leave manipulation-relevant structure implicit. **GRIP** (**G**rounding **R**obotic **I**pulation in **P**hysical Dynamics) is a general framework that turns visual **foresight** into physical **insight** through…
+
+---
+
+### [Who Moved the Robot? Humanoid Datasets Remember Their Operators](https://arxiv.org/abs/2612.08583v1)
+
+- **arXiv**: `2612.08583v1`  |  **提交日期**: 2026-12-05
+- **作者**: Sihat Afnan, Unnat Jain, Habiba Farrukh
+
+Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data for whole-body controllers and foundation models. We report a surprising property of this transform: operator movement dynamics survive retargeting. On BONES-SEED (522 operators, 142K sequences), retargeted Unitree G1 trajectories support gender classification at 96.0% and operator re-identification at 97.2% Top-1; on operators never seen during training, gender holds at…
+
+---
+
 ## 📅 2026-12-07
 
 ### [SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](https://arxiv.org/abs/2612.07034v1)

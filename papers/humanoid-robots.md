@@ -2,6 +2,80 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498v1)
+
+- **arXiv**: `2612.11498v1`  |  **提交日期**: 2026-12-07
+- **作者**: Kuangji Zuo, Jiaqi Bai, Zhuoyuan Yu, Wenqi Liang, Chuhao Zhou, Bofan Lyu et al.
+
+Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body…
+
+---
+
+### [Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal](https://arxiv.org/abs/2612.11355v1)
+
+- **arXiv**: `2612.11355v1`  |  **提交日期**: 2026-12-07
+- **作者**: Duarte Santos, Rita Cunha, Pedro U. Lima
+
+Natural humanoid locomotion requires more than stable velocity tracking: upper-body coordination, energetic efficiency and gait characteristics depend on the robot's morphology, while uneven terrain introduces additional constraints on foot placement. We investigate these aspects through a reinforcement learning framework centered on the Booster T1 manipulation variant, whose long, heavy arms differ substantially in proportion from those of humans. A whole-body policy deployed on the T1 reduces mean absolute mechanical power by 41.2% and torque-rate RMS by 29.5% relative to the official…
+
+---
+
+### [RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks](https://arxiv.org/abs/2612.10561v1)
+
+- **arXiv**: `2612.10561v1`  |  **提交日期**: 2026-12-07
+- **作者**: Yuanshuai Li, Yuping Yan, Jiaqi Gu, Yujing Lou, Lubin Fan, Yaochu Jin
+
+In embodied tasks, agents must link what they observe, what they remember, how they act, and when they verify. Yet overall task success alone cannot show whether a failure comes from basic interaction, one weak capability, or poor coordination across steps. We introduce RoboDeliberator, a benchmark of 240 interactive tasks for a humanoid robot in BEHAVIOR-based simulation that tests both individual capabilities and their coordination. It evaluates four agentic cognitive capabilities: active information acquisition, memory, physical reasoning, and verification and recovery. Its three-level…
+
+---
+
+### [What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records](https://arxiv.org/abs/2612.10029v1)
+
+- **arXiv**: `2612.10029v1`  |  **提交日期**: 2026-12-06
+- **作者**: Ashraf Abdul-Muumin, Himanshu Tripathi, Aniruddha Chattopadhyay, Md Erfan, Ahmed Ryan, Yuxin Zi et al.
+
+Researchers evaluating temporal reasoning in language models build benchmarks from simulations, system logs, and reports - process records, yet often lack clarity on what insights can be derived from such data. Specifically, there is lack of clarity on the types of questions that the underlying records can verify or contain enough context to answer. We introduce TraceForge, a python library and web application for building and auditing verifiable question-answer sets anchored around events in process record data. TraceForge drafts a compact plan for reading a variety of data files.…
+
+---
+
+### [Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot](https://arxiv.org/abs/2612.09601v1)
+
+- **arXiv**: `2612.09601v1`  |  **提交日期**: 2026-12-06
+- **作者**: Huy Quang Dao, Le Chuong Nguyen
+
+We show that a whole-body motion tracking policy trained in 15 minutes on one GPU can run on a real humanoid robot when two things match the hardware: the reference motions and the training robot. The reference motions come from physics-aware retargeting performed on a model of the target robot, with its joint friction and self-collisions; the tracking policy is trained with InstantTrack, a minute-scale world-model trainer, on a training robot with the same physical effects and domain randomization. We verify the approach on a Unitree G1. Retargeting on the robot model removes nearly all…
+
+---
+
+### [PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations](https://arxiv.org/abs/2612.09076v1)
+
+- **arXiv**: `2612.09076v1`  |  **提交日期**: 2026-12-05
+- **作者**: Guowei Wang, Congjia Su, Ran Zhao, Zhen Zhao, Xu Hao, Zhengping Che et al.
+
+Live working and switching operations in power distribution networks require precise manipulation and reliable execution under strict grid safety codes and procedural constraints. Existing Vision-Language-Action (VLA) models lack explicit modeling of arm-hand coordination and task progress in complex electrical maintenance scenarios. Moreover, conventional imitation learning underutilizes historical trajectories of varying quality, while high-voltage safety risks limit further policy improvement through online reinforcement learning (RL). To address these limitations, this work proposes…
+
+---
+
+### [PhysBridge: Learning Humanoid Skill Transitions to Target Motion States](https://arxiv.org/abs/2612.09024v1)
+
+- **arXiv**: `2612.09024v1`  |  **提交日期**: 2026-12-05
+- **作者**: Jeong tae Lee, Seokju Lee, Jeonghyeok Lim, Doo-Yeol Koh, Kyung-Soo Kim
+
+To execute multiple skills seamlessly, humanoid robots must be able to enter the next skill not only at its initial frame but also at arbitrary phases, such as the flight phase of a jump. This requires a bridge, a transition motion connecting two skills. However, existing motion in-betweening methods generate kinematically plausible motions without considering whether the robot can actually execute them. We propose PhysBridge, which learns a bridge generator from simulated execution outcomes without inter-skill transition data. PhysBridge combines a flow-matching bridge generator with a…
+
+---
+
+### [Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports](https://arxiv.org/abs/2612.08939v1)
+
+- **arXiv**: `2612.08939v1`  |  **提交日期**: 2026-12-05
+- **作者**: Kaiyan Zhang, Yumin Guo, Jinrui Han, Kai Han
+
+Humanoid robots commonly learn motor skills from human motion data and adapt them to specific tasks through reinforcement learning (RL). In racket sports, robots must decide which stroke to use, when to swing, and where to position themselves based on the incoming ball. However, a motion prior that takes only the body state as input cannot use ball information to guide motion selection. Rewards for successful returns do not fully determine stroke execution, so a policy can succeed with a limited repertoire of motions that depart from human demonstrations. We therefore propose…
+
+---
+
 ## 📅 2026-12-07
 
 ### [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450v1)

@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [Pair2Scene: Training-Free Composition of Diffusion Priors for Multi-Person Motion Synthesis](https://arxiv.org/abs/2612.08901v1)
+
+- **arXiv**: `2612.08901v1`  |  **提交日期**: 2026-12-05
+- **作者**: Hyunsoo Lee, Jonghyun Choi
+
+Generating coordinated multi-person motion is challenging since data are scarce and each person may interact with several partners. A pretrained two-person motion diffusion model provides a strong coupled prior, but applying it independently across interaction pairs yields incompatible motions for shared people. We introduce Pair2Scene, a training-free framework for multi-person motion synthesis from pairwise interaction descriptions. Our method combines each person's motion predictions across interacting pairs and then re-evaluates each pair with the same model using the combined motions and…
+
+---
+
 ## 📅 2026-12-07
 
 ### [MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders](https://arxiv.org/abs/2612.07664v1)

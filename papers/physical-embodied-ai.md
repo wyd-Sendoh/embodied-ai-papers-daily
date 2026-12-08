@@ -2,6 +2,98 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-08
+
+### [R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents](https://arxiv.org/abs/2612.11024v1)
+
+- **arXiv**: `2612.11024v1`  |  **提交日期**: 2026-12-07
+- **作者**: Honglin Zhang, Xvyuan Liu, Zhaolu Wang, Wentao Jiang, Zhiheng Zheng, Yuwei Du et al.
+
+Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot Self-Improvement), which revises the shared instructions, Python tools, and execution settings used by one robot agent across tasks. The reasoning and policy model weights remain fixed. The Robot Agent uses a retrieved demonstration as a task example and shared Skills as instructions for operation, verification, and recovery. A Recursion Agent reviews records from completed episodes, proposes edits to…
+
+---
+
+### [NavRelay: Knowing When to Switch Skills in Compositional Navigation](https://arxiv.org/abs/2612.10984v1)
+
+- **arXiv**: `2612.10984v1`  |  **提交日期**: 2026-12-07
+- **作者**: Liang Zhou, Zhihao Ding, Jinming Li, Ziyi Meng, Cuican Shen, Wenkai Zhao et al.
+
+Despite advances in human following, route navigation, and object search, reliably composing these skills remains challenging. The key challenge is not merely selecting appropriate navigation skills, but determining when to switch between them and how to preserve task state across handoffs. Low-level execution feedback alone cannot establish whether language-specified completion conditions have been satisfied, potentially leading to premature or delayed skill transitions. To address this challenge, we propose \textbf{NavRelay}, an embodied agent framework for compositional navigation centered…
+
+---
+
+### [Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure](https://arxiv.org/abs/2612.10445v1)
+
+- **arXiv**: `2612.10445v1`  |  **提交日期**: 2026-12-07
+- **作者**: Liang Su, David Chen, Jason Li, Kevin Guo, Teresa Lv
+
+Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on the open-source FlashRT engine. A stateful Verifier checks evidence, restores experimental context after compaction and controls task exit. Across runs, a cognitive RSI agent diagnoses guidance gaps, writes general Verifier rules…
+
+---
+
+### [CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](https://arxiv.org/abs/2612.10305v1)
+
+- **arXiv**: `2612.10305v1`  |  **提交日期**: 2026-12-07
+- **作者**: Enze Zhu, Kan Wei, Yongkang Zou, Xuyang Li, Luxiao Xu, Yunfeng Wan et al.
+
+Online 3D instance segmentation equips embodied agents with incremental object-level understanding of 3D scenes, yet existing methods remain tailored to indoor scenarios. Across diverse embodiments deployed in confined indoor and open outdoor environments, sensing heterogeneity induces spatial scale variation in current instance measurements, while object motion misaligns memory states with these measurements, jointly compromising persistent instance modeling. To address these spatiotemporal challenges, we propose CrossSeg3D, the first unified framework for cross-embodied online 3D instance…
+
+---
+
+### [CityLoop: Sandbox for Tool-Grounded Urban Navigation](https://arxiv.org/abs/2612.09755v1)
+
+- **arXiv**: `2612.09755v1`  |  **提交日期**: 2026-12-06
+- **作者**: Gang Yang, Zhiqi Ge, Ziyang Pan, Juncheng Li, Qizhou Wang, Siliang Tang
+
+Urban navigation requires an embodied agent to connect a user request with global navigation guidance, local visual perception, continuous action, and eventual arrival. Existing research, however, typically studies these components in isolation, making it difficult to evaluate how they work together over complete routes. We introduce CityLoop, a unified request-to-arrival sandbox for tool-grounded urban navigation. CityLoop connects online navigation, 2D Gaussian Splatting (2DGS) simulation, and physical robots through a shared policy interface, while providing controllable localization…
+
+---
+
+### [Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry](https://arxiv.org/abs/2612.09691v1)
+
+- **arXiv**: `2612.09691v1`  |  **提交日期**: 2026-12-06
+- **作者**: Yujing Lou, Pingyi Chen, Shen Cao, Lubin Fan, Yue Wu, Lizhuang Ma et al.
+
+Vision-Language Models (VLMs) excel at open-world 2D perception but struggle with precise metric spatial reasoning, a key requirement for applications like autonomous driving, navigation, and embodied intelligence. We identify this as a structural limitation: images are 2D projections of the 3D world, inherently suffering from projective ambiguity, while VLM components favor semantic understanding and rely on 2D positional bias, leading to Spatial Collapse. To address this, we propose Despa, a Depth-grounded spatial VLMs that injects depth-based geometric information via Geometric Positional…
+
+---
+
+### [PAI-Router: A MaaS Platform for Universal Physical AI](https://arxiv.org/abs/2612.09630v1)
+
+- **arXiv**: `2612.09630v1`  |  **提交日期**: 2026-12-06
+- **作者**: Hanye Zhao, Feng Jiang, Yang Tang, Zhe Cao, Zhengbang Zhu, Zicai Cui et al.
+
+Recent advances in robot learning are enabling providers to offer robotic capabilities through APIs. As these services become available, using them in robot applications requires a connection between provider interfaces and the robot's observations, actions, and execution loop. We present PAI-Router, to our knowledge the first provider-agnostic Model-as-a-Service routing platform that connects third-party physical AI APIs and self-hosted backends to robot execution through a unified interface. By describing each service's capabilities and robot configuration, the platform brings service…
+
+---
+
+### [PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting](https://arxiv.org/abs/2612.08790v1)
+
+- **arXiv**: `2612.08790v1`  |  **提交日期**: 2026-12-05
+- **作者**: Ke Luo, Wei Zhai, Yang Cao
+
+To plan safely or manipulate moving objects, robots and embodied agents must anticipate how a 3D scene will evolve over the next few moments---predicting both where objects move and how they look from new viewpoints before those moments occur. Yet most dynamic 3D Gaussian Splatting (3DGS) models only interpolate between known frames; once forced to forecast unseen future motion without future images, existing predictors fail in opposite ways. Local neural ODEs amplify handheld camera jitter until objects tear apart, while linear extrapolators smooth away sharp limb turns or blow up under…
+
+---
+
+### [Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV](https://arxiv.org/abs/2612.08574v1)
+
+- **arXiv**: `2612.08574v1`  |  **提交日期**: 2026-12-05
+- **作者**: Wenli Nong, Mingkang Zhou, Wenzhuo Zhou, Yixin Zhang, Lei Wang, Tianyu Wang et al.
+
+World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks the inherently 3D nature of UAV motion. Unlike ground agents, UAVs move freely in 3D space, and their future prediction should therefore capture 3D dynamic airspace, particularly changes in altitude along the vertical axis. Thus, in this paper, we present UAVX, a platform collecting large-scale data of dynamic 3D…
+
+---
+
+### [World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation](https://arxiv.org/abs/2612.08479v1)
+
+- **arXiv**: `2612.08479v1`  |  **提交日期**: 2026-12-05
+- **作者**: Zaiwang Gu, Yingzhi Xia, Yanyu Xu, Jun Cheng
+
+World model video generation has become increasingly important for embodied AI and interactive simulation, yet maintaining scene consistency when the camera moves away and later returns remains challenging. Recent methods address this by using an off-screen monitor to continuously generate 3D object motions outside the camera view. However, upon camera revisit, these methods still suffer from unreached target locations, object duplication, and appearance drift. We find that these failures happen because existing methods rely entirely on unconstrained generative models to decide where an…
+
+---
+
 ## 📅 2026-12-07
 
 ### [Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning](https://arxiv.org/abs/2612.07823v1)
