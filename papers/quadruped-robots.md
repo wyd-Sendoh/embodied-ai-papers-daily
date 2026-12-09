@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-09
+
+### [Operator-Algebraic Equivalence of Hybrid Hamilton--Jacobi--Isaacs Reachability and Pontryagin Attainable Spaces via Connes Spectral Triples](https://arxiv.org/abs/2612.13435v1)
+
+- **arXiv**: `2612.13435v1`  |  **提交日期**: 2026-12-08
+- **作者**: Richard H. Sherman
+
+We prove that for nonlinear hybrid dynamical games---including systems with bang--bang control switches realized as discrete automata---the backward reachable set governed by the Hamilton--Jacobi--Isaacs (HJI) viscosity equation is identically the Pontryagin Maximum Principle (PMP) attainable space. Classical control theory separates Pontryagin's ODE characteristic flow on the cotangent bundle $T^*S$ from Bellman--Isaacs PDE dynamic programming on the state space $S$: PMP yields smooth local bicharacteristics but suffers from shooting sensitivity and caustic breakdown, whereas HJI dynamic…
+
+---
+
+### [Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation](https://arxiv.org/abs/2612.13137v1)
+
+- **arXiv**: `2612.13137v1`  |  **提交日期**: 2026-12-08
+- **作者**: Yumu Wang
+
+Frozen quadruped locomotion stacks fail at localized contact phases under unmodeled terrain or payload mismatch. Adapting them on-site within 4-12 episodes via flat residual reinforcement learning (RL) perturbs Generation-0 behavior, triggers actuator slew limits, and breaks execution-attribution consistency and auditability under runtime safety filtering. We separate this problem into two layers. The shared EC-Chunk interface provides controller-specific event-aligned action topologies, semi-Markov elapsed-time discounting, zero-residual Generation-0 equivalence, physical-box and causal…
+
+---
+
+### [FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments](https://arxiv.org/abs/2612.12106v1)
+
+- **arXiv**: `2612.12106v1`  |  **提交日期**: 2026-12-07
+- **作者**: Shengding Liu, Bangguo Yu, Jie Ma, Ming Cao, Yi Zhu, Qiben Yan
+
+Multi-agent robotic systems offer a promising approach to search and rescue in indoor fires, yet their systematic design and evaluation remain challenging. Real-fire experiments are dangerous, expensive, and difficult to reproduce, while existing embodied navigation benchmarks primarily target single-agent tasks in static, hazard-free environments. To address this gap, we present FireNav, the first physics-grounded benchmark for cooperative multi-agent navigation in dynamic indoor fire environments. Its underlying infrastructure, FireWorld, automatically transforms static 3D scenes into…
+
+---
+
+### [Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots](https://arxiv.org/abs/2612.11864v1)
+
+- **arXiv**: `2612.11864v1`  |  **提交日期**: 2026-12-07
+- **作者**: Shichao Zhou, Yulin Wang
+
+Agile motion control for wheeled-quadruped robots remains challenging in both trajectory generation and closed-loop tracking. Existing trajectory optimization (TO) methods often rely on simplified single rigid-body dynamics (SRBD) or require per-skill weight retuning, while imitation learning policies mostly replay fixed trajectories or incur high storage or runtime costs for continuous command coverage. We present a framework linking SE(3) whole-body TO with online differentiable world-model imitation learning. For motion generation, SE(3) Lie-group and tangent-space parameterizations are…
+
+---
+
 ## 📅 2026-12-08
 
 ### [Spinning Sidewinding: Gravity-Assisted Rolling for Rapid Snake Robot Locomotion](https://arxiv.org/abs/2612.11540v1)
