@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-10
+
+### [Large Language Models Can Edit Robot Policies in Weight Space](https://arxiv.org/abs/2612.14417v1)
+
+- **arXiv**: `2612.14417v1`  |  **提交日期**: 2026-12-09
+- **作者**: Sungmin Cho, Jangwon Kim, Soohee Han
+
+Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policies must operate through continuous physical interaction. Here, we introduce EDIT (Editing Deployed Policies at Inference Time), a framework in which a large language model directly modifies the weights of a deployed locomotion policy without retraining. EDIT builds on the dual-system architecture common in robot foundation models, which pairs high-level reasoning (System 2) with low-level control…
+
+---
+
+### [Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference](https://arxiv.org/abs/2612.14390v1)
+
+- **arXiv**: `2612.14390v1`  |  **提交日期**: 2026-12-09
+- **作者**: Sheng Lyu, Yuemin Yu, Chenshu Wu
+
+Accurate indoor floorplans are foundational for emerging smart home applications. Yet, acquiring this geometry typically relies on intrusive dedicated hardware or active crowdsourced scanning, rendering widespread adoption impractical. In this paper, we present Loom, the first neural floorplan inference system that recovers room geometry using in-situ, commodity smart speakers without any active user intervention. However, translating sparse, stationary acoustic signals into geometric boundaries is a highly ambiguous, ill-posed inverse problem. Loom breaks this physical barrier through three…
+
+---
+
+### [Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2612.14359v1)
+
+- **arXiv**: `2612.14359v1`  |  **提交日期**: 2026-12-09
+- **作者**: Sehyeok Kang, Se-Young Yun
+
+In many reinforcement learning settings, observations are treated as fixed inputs provided by the environment. However, embodied agents can often control how they acquire information, requiring them to determine both how to act and what to observe. This challenge becomes more pronounced in multi-agent systems, where agents must adapt their sensing decisions to local situations and roles while coordinating toward a shared objective. To formalize active sensing in such cooperative settings, we introduce Sensing Control for Optimized Perception and Execution in MARL (SCOPE), a cooperative…
+
+---
+
+### [WiMLoGeR: Spatially Resolved Multi-Person Gesture Recognition with Distributed Radar](https://arxiv.org/abs/2612.14047v1)
+
+- **arXiv**: `2612.14047v1`  |  **提交日期**: 2026-12-08
+- **作者**: Aritrik Ghosh, Vijay Kumar Singh, Mukulika Maity, Nirupam Roy
+
+Jointly recognizing the gestures of multiple people and where each occurs enables a range of applications in shared spaces, including location-specific device control, behavior monitoring, and anomaly detection. Achieving this with wireless signals raises three intertwined challenges: which regions can be told apart depends on the collective geometry of the transceivers, the reflections of people gesturing at the same time overlap and the same gesture looks different from each sensing viewpoint, and training a model for every deployment is prohibitively labor-intensive. We propose WiMLoGeR, a…
+
+---
+
+### [RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021v1)
+
+- **arXiv**: `2612.14021v1`  |  **提交日期**: 2026-12-08
+- **作者**: Xinyu Zhang, Tobias Jülg, Naman Shah, Max Argus, Jason Lee, Winson Han et al.
+
+Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes…
+
+---
+
 ## 📅 2026-12-09
 
 ### [LOD-Grasp: Language-Aligned Diffusion with Part-Orientation Conditioning for Task-Oriented Grasping](https://arxiv.org/abs/2612.13117v1)

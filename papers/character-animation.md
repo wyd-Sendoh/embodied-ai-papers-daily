@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-10
+
+### [Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464v1)
+
+- **arXiv**: `2612.15464v1`  |  **提交日期**: 2026-12-09
+- **作者**: Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi, Rushikesh Zawar et al.
+
+Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits…
+
+---
+
 ## 📅 2026-12-08
 
 ### [Pair2Scene: Training-Free Composition of Diffusion Priors for Multi-Person Motion Synthesis](https://arxiv.org/abs/2612.08901v1)

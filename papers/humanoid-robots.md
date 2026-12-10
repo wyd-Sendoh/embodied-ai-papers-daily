@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-10
+
+### [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247v1)
+
+- **arXiv**: `2612.15247v1`  |  **提交日期**: 2026-12-09
+- **作者**: Fan Yang, David Hoeller, Mitja Alge, Dylan Vogel, Julian Nubert, Nikita Rudin et al.
+
+Humanoid navigation on rough terrain often uses perception, planning, and locomotion modules with fixed interfaces, or multi-stage teacher-student training. We present LoNG, which learns locomotion, navigation, and gaze in one policy and one training stage, without human motion references, a teacher policy, or pretrained modules. Learning them at once is hard: decisions range from subsecond balance corrections to route choices rewarded seconds later, and no label says where to look. LoNG separates these time scales in the objective: a dense stability channel and a sparse navigation channel…
+
+---
+
+### [AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots](https://arxiv.org/abs/2612.15111v1)
+
+- **arXiv**: `2612.15111v1`  |  **提交日期**: 2026-12-09
+- **作者**: Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson, Nikolaos Iakovidis et al.
+
+Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, however, demands expertise in both computational physics and robotics. AGX Cave is a framework that connects physics-based simulation with configurable robot-learning environments. Built on AGX Dynamics and OpenPLX, it separates reusable physical models and robot assets from scene composition, task definitions, and learning workflows. The framework supports articulated machines interacting with…
+
+---
+
+### [Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation](https://arxiv.org/abs/2612.14487v1)
+
+- **arXiv**: `2612.14487v1`  |  **提交日期**: 2026-12-09
+- **作者**: Jinghao Huang, Haozhe Li, Mary Lin, Jiyao Wang, Dengbo He
+
+Heart-rate (HR) feedback is widely used to regulate running intensity, yet runners may still exceed prescribed intensity during low-intensity training. Conventional wearables present physiological and pacing information but leave runners to interpret it and execute pace changes, creating an experience-dependent feedback-to-action gap. We present a closed-loop, HR-adaptive humanoid pacing system that converts physiological feedback into a physical pace reference that runners can directly follow. The system measures ECG, estimates HR relative to an individualized target zone, and uses a…
+
+---
+
+### [Social touch from a humanoid robot can modulate medial frontal negativity](https://arxiv.org/abs/2612.14267v1)
+
+- **arXiv**: `2612.14267v1`  |  **提交日期**: 2026-12-09
+- **作者**: Haruaki Fukuda, Masahiro Shiomi, Kayako Nakagawa, Kazuhiro Ueda
+
+This study explored the emotional effects of social touch in human-robot interaction (HRI) by examining participants' responses to the Ultimatum Game (UG). Social touch can be used to reduce stress, convey affection and build trust; however, its emotional effect in HRIs remains underexplored. We hypothesized that a robot's touch could modulate emotional responses to unfairness in the UG. To investigate this, brain activity in response to unfair proposals in the social game was measured, comparing participants who were touched by a humanoid robot (gentle stroking of the back of the hand; the…
+
+---
+
+### [Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies](https://arxiv.org/abs/2612.13867v1)
+
+- **arXiv**: `2612.13867v1`  |  **提交日期**: 2026-12-08
+- **作者**: William Thibault, William Melek, Katja Mombaur
+
+Whole-body loco-manipulation for humanoid robots is becoming more complex with the advancement of the technical skills that can be produced. Performing skateboard tricks is one case where the robot must manipulate a skateboard, which is articulated and unactuated, with the feet through a series of unilateral contacts while maintaining balance. However, complex trick like those performed by human skateboarders on humanoid robots remains an active area of study, particularly for continuous, chained trick sequences. This work develops a pipeline for performing airborne and ground-based…
+
+---
+
 ## 📅 2026-12-09
 
 ### [Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control](https://arxiv.org/abs/2612.12764v1)
