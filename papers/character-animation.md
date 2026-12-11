@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-11
+
+### [HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis](https://arxiv.org/abs/2612.16585v1)
+
+- **arXiv**: `2612.16585v1`  |  **提交日期**: 2026-12-10
+- **作者**: Omar Ikne, Hazem Wannous, Benjamin Allaert
+
+Synthesizing expressive and anatomically plausible hand motion from natural language remains challenging due to limited hand-centric motion data and the lack of anatomical priors in generative models. We present HandsInMotion, a motion capture dataset for text- and body-conditioned bimanual gesture synthesis, comprising 6,610 sequences from 30 subjects captured at 120 Hz across 84 everyday gestures. It provides whole-body context, sequence-level descriptions, and fine-grained frame-level annotations of finger articulation and hand configuration. Building on this resource, we introduce an…
+
+---
+
 ## 📅 2026-12-10
 
 ### [Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464v1)

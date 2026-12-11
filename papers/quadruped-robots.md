@@ -2,6 +2,71 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-11
+
+### [Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195v1)
+
+- **arXiv**: `2612.17195v1`  |  **提交日期**: 2026-12-10
+- **作者**: Noam Smilovich, Daniel Polani, Stas Tiomkin
+
+First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition.…
+
+---
+
+### [Learning When to Stiffen: Online Spine Impedance Scheduling for Quadrupedal Bounding](https://arxiv.org/abs/2612.16946v1)
+
+- **arXiv**: `2612.16946v1`  |  **提交日期**: 2026-12-10
+- **作者**: Yue Wang, Yanran Xu, Wenbo Wu, Zhaoxing Li, Klaus-Peter Zauner
+
+A galloping cheetah arches its back as its legs gather under its body, then straightens it as they stretch out. The back acts as a spring and adds length to every stride. Some legged robots mimic this motion with a flexible spine, but its stiffness is not adjusted in real time. Here we show that adjusting spinal stiffness and damping within the stride makes a bounding quadruped robot faster. A learned policy sets the gains of a three-degree-of-freedom spine and leaves the gait generator and leg controller unchanged. The robot is about 10% faster in simulation than with the best fixed gains,…
+
+---
+
+### [Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation](https://arxiv.org/abs/2612.16279v1)
+
+- **arXiv**: `2612.16279v1`  |  **提交日期**: 2026-12-10
+- **作者**: Siyuan Li, Qinqin Xiao, Zhiyong Lu, Xingyu Dai, Peng Liu
+
+Loco-manipulation policy learning for quadrupedal manipulators is an important yet challenging problem that requires whole-body coordination. A common learning-based paradigm is hierarchical: a base policy is trained for locomotion and paired with an arm controller, on top of which a higher-level policy generates base and manipulator commands. Such a base policy tracks only its own motion command and has limited awareness of the manipulator state, which limits whole-body coordination. We propose to inform the base policy with the manipulator state from two complementary perspectives: (i) a…
+
+---
+
+### [Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video](https://arxiv.org/abs/2612.16265v1)
+
+- **arXiv**: `2612.16265v1`  |  **提交日期**: 2026-12-10
+- **作者**: Maxim Mednikov, Oren Gal
+
+Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial…
+
+---
+
+### [Adaptive Arbitration in Command Space for Target Following Under Passability Mismatch](https://arxiv.org/abs/2612.16210v1)
+
+- **arXiv**: `2612.16210v1`  |  **提交日期**: 2026-12-10
+- **作者**: Xiaoyi Hu, Guoan Liu, Wenbo Ma, Yufei Li, Li Fan
+
+A legged robot following a person through clutter may encounter passages that the person can traverse but the robot cannot safely negotiate. This passability mismatch creates conflicts between target recovery and obstacle clearance. We propose an adaptive arbitration framework in command space that coordinates analytic forward-yaw following and pretrained lateral avoidance proposals. A learned arbitration gate adjusts their relative authority based on risk while keeping both experts and the locomotion policy fixed, concentrating learning on behavioral coordination. On the held-out evaluation,…
+
+---
+
+### [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](https://arxiv.org/abs/2612.14607v2)
+
+- **arXiv**: `2612.14607v2`  |  **提交日期**: 2026-12-09
+- **作者**: Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu et al.
+
+Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting…
+
+---
+
+### [Operator-Algebraic Equivalence of Hybrid Hamilton--Jacobi--Isaacs Reachability and Pontryagin Attainable Spaces via Connes Spectral Triples](https://arxiv.org/abs/2612.13435v2)
+
+- **arXiv**: `2612.13435v2`  |  **提交日期**: 2026-12-08
+- **作者**: Richard H. Sherman
+
+We prove that for nonlinear hybrid dynamical games---including systems with bang--bang control switches realized as discrete automata---the backward reachable set governed by the Hamilton--Jacobi--Isaacs (HJI) viscosity equation is identically the Pontryagin Maximum Principle (PMP) attainable space. Classical control theory separates Pontryagin's ODE characteristic flow on the cotangent bundle $T^*S$ from Bellman--Isaacs PDE dynamic programming on the state space $S$: PMP yields smooth local bicharacteristics but suffers from shooting sensitivity and caustic breakdown, whereas HJI dynamic…
+
+---
+
 ## 📅 2026-12-10
 
 ### [Contact Mechanics of Highly Deformable and Dynamic Robots via Strain-Based Modeling](https://arxiv.org/abs/2612.15202v1)
