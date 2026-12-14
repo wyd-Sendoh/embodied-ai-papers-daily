@@ -2,6 +2,89 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-14
+
+### [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://arxiv.org/abs/2612.18985v1)
+
+- **arXiv**: `2612.18985v1`  |  **提交日期**: 2026-12-11
+- **作者**: Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang, Yaowei Li, Zihan Su et al.
+
+A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines…
+
+---
+
+### [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](https://arxiv.org/abs/2612.18975v1)
+
+- **arXiv**: `2612.18975v1`  |  **提交日期**: 2026-12-11
+- **作者**: Vishal Das, Vivek Khetan
+
+Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie…
+
+---
+
+### [Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization](https://arxiv.org/abs/2612.18971v1)
+
+- **arXiv**: `2612.18971v1`  |  **提交日期**: 2026-12-11
+- **作者**: Ayan Kumar Dutta, Ketan Rajawat
+
+We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To address this issue, we put forth two surrogate-based stochastic subspace descent algorithms, SSD-STORM and SSD-AdaSTORM, that combine local…
+
+---
+
+### [Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry](https://arxiv.org/abs/2612.18840v1)
+
+- **arXiv**: `2612.18840v1`  |  **提交日期**: 2026-12-11
+- **作者**: Pujith Kachana, Samuel Li, Juan Jose Tarrio, Zhengqing Wang, Flavian Pegado, Jiezhi Yang et al.
+
+We present Dash3R and Dash3R-Bench, a training and evaluation recipe and benchmark to extend visual odometry to in-the-wild dashcam video, where neither training labels nor evaluation ground truth exist. The Dash3R model is a feed-forward metric visual odometry model trained jointly on pose-labeled driving data and 24M unlabeled dashcam clips. Dash3R performs latent-action world modeling over DINOv3 features, so self-supervision shapes the pose representation without pose labels. Dash3R-Bench is a public benchmark for ego-motion beyond instrumented capture. It pairs RTK/INS ground truth for…
+
+---
+
+### [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](https://arxiv.org/abs/2612.18615v1)
+
+- **arXiv**: `2612.18615v1`  |  **提交日期**: 2026-12-11
+- **作者**: Xiaoxi Liang, Yishan Huang, Jiasheng Zhang, Renlong Chen
+
+Autoregressive (AR) video generation, with its streaming and interactive nature, has become a key building block for world models, game engines, and virtual companions, but suffers from severe drift as errors accumulate over long rollouts. Recently, methods based on on-policy self-distillation (OPSD) have been introduced to address this problem, as they provide denser supervision over longer windows than Forcing-based methods. However, existing OPSD-based methods either suffer from severe degradation or achieve only limited gains. In this work, we first find that the drift co-occurs with…
+
+---
+
+### [WorldTriage: Typed Evidence Repair for Multimodal World Models](https://arxiv.org/abs/2612.18338v1)
+
+- **arXiv**: `2612.18338v1`  |  **提交日期**: 2026-12-11
+- **作者**: Yupeng Tang
+
+A corrupted multimodal observation can distort a world model's belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head…
+
+---
+
+### [ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](https://arxiv.org/abs/2612.18259v1)
+
+- **arXiv**: `2612.18259v1`  |  **提交日期**: 2026-12-11
+- **作者**: Jeongchan Kim, Hongeun Kim, Jong Chul Ye
+
+Protein function often relies on transitions between long-lived conformations, known as metastable states, which are costly to capture with molecular dynamics (MD) simulations that advance in femtosecond steps. Existing generative approaches sample equilibrium conformations or emulate MD, but steering them toward a chosen state relies on a specified target structure or on external guidance. We introduce ProtWorld, an action-conditioned protein dynamics world model that predicts future structures at a specified physical time lag. Trained solely on unlabeled MD trajectories, an action lens maps…
+
+---
+
+### [Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models](https://arxiv.org/abs/2612.18243v1)
+
+- **arXiv**: `2612.18243v1`  |  **提交日期**: 2026-12-11
+- **作者**: Zichen Ai, Shaobo Yang, Yuhao Sun, Hongtong Li, Ziyang Ma, Jiatong Du et al.
+
+Latent world models support visual planning by predicting action consequences in compact representation spaces. In long-horizon tasks, longer action-conditioned rollouts accumulate model error, while matching a distant goal over a short horizon provides insufficient guidance for intermediate behavior. To guide planning with latent world models toward long-horizon task completion, we propose Future Context Planning (FCP), which uses predicted future context to generate locally executable subgoals consistent with subsequent task progress. A Future Context Generator jointly predicts sparse later…
+
+---
+
+### [DashWorld: Benchmarking Visual World Modeling on Dashboards](https://arxiv.org/abs/2612.17885v1)
+
+- **arXiv**: `2612.17885v1`  |  **提交日期**: 2026-12-11
+- **作者**: Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang, Giuseppe Carenini
+
+Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filtering, selection, or navigation, before observing its outcome. In essence, it needs a reliable world model of the dashboard, allowing it to plan and evaluate candidate interactions without executing them. Yet whether recent vision-language models (VLMs) and instruction-based image editing (IIE) models…
+
+---
+
 ## 📅 2026-12-11
 
 ### [CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317v1)

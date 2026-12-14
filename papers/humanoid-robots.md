@@ -2,6 +2,62 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-14
+
+### [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951v1)
+
+- **arXiv**: `2612.18951v1`  |  **提交日期**: 2026-12-11
+- **作者**: Seokju Lee, Jeongtae Lee, Jeonghyeok Lim, Dongil Park, Kyung-Soo Kim
+
+Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed Neural Estimation), a humanoid state estimation framework trained from physical constraints without motion trajectories. PINE generates independent collocation points from a robot model and learns state corrections…
+
+---
+
+### [Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems](https://arxiv.org/abs/2612.18815v1)
+
+- **arXiv**: `2612.18815v1`  |  **提交日期**: 2026-12-11
+- **作者**: Harsha Karunanayaka, Mohammad H. Mahoor, Matt H. Gordon
+
+Achieving stable bipedal locomotion in the frontal plane at low stride frequencies remains challenging, particularly as the complexity of the model increases. We introduce a reinforcement learning (RL) framework for shaping swing leg length trajectories in actuated spring loaded inverted pendulum (ASLIP) models without reference gaits, while lateral foot placement remains governed by a Raibert style controller. At the evaluated stride duration of T = 0.5 s, the learned policies achieved fall free locomotion in all model configurations and reduced the impact forces associated with leg mass.…
+
+---
+
+### [Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting](https://arxiv.org/abs/2612.18778v1)
+
+- **arXiv**: `2612.18778v1`  |  **提交日期**: 2026-12-11
+- **作者**: Nicholas Adrian, Charles Khazoom, Shubham Singh, Steven Jens Jorgensen, Patrick M Wensing
+
+Dynamic manipulation of heavy payloads presents a significant challenge for humanoid robots. The large inertia of the object can substantially affect the robot's dynamics and makes it difficult to ensure stability while simultaneously satisfying physical constraints. Using a whole-body model rather than a reduced model during motion planning can greatly improve the solution, but this is difficult because of its high computational demands. In this work, we present a payload-aware extension to a whole-body model predictive control (MPC) pipeline that represents the manipulated object explicitly…
+
+---
+
+### [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](https://arxiv.org/abs/2612.18668v1)
+
+- **arXiv**: `2612.18668v1`  |  **提交日期**: 2026-12-11
+- **作者**:  Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li, Chen Liao, Daqin Luo et al.
+
+Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned…
+
+---
+
+### [SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients](https://arxiv.org/abs/2612.18505v1)
+
+- **arXiv**: `2612.18505v1`  |  **提交日期**: 2026-12-11
+- **作者**: Haitong He, Hairuo Wei, Xinrong Yang, Zikang Zhu, Yangsheng Ye, Qun Wang et al.
+
+Imitating human motion helps humanoid robots learn diverse whole-body skills. Most reference motions are recorded on flat ground, but uneven terrain requires adjustments to foot placement and timing. We hypothesize that terrain- and contact-related gradients help the robot make these adjustments. We present SHADOW, a single controller trained through a terrain-grounded differentiable world model using flat-ground references on independently sampled terrains. A planar foothold gradient guides the feet away from stair edges. At each rollout step, forward kinematics computes terrain geometry…
+
+---
+
+### [RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation](https://arxiv.org/abs/2612.18229v1)
+
+- **arXiv**: `2612.18229v1`  |  **提交日期**: 2026-12-11
+- **作者**: Jiankun Peng, Yuechuan Ma, Minjing Dong, Jing Han, Jufeng Yang, Ming Gao et al.
+
+Online topological Vision-Language Navigation (VLN) enables long-horizon planning through structured spatial memory, yet its training largely relies on step-wise expert-action supervision. While effective for learning navigation decisions, such supervision underutilizes the rich sequential structure embedded in reference trajectories, which provides valuable cues about the relative stages of different locations along a route. To better exploit this information, we propose RPGNav, a reference-route progress-guided framework that enriches online topological planning with node-level route-stage…
+
+---
+
 ## 📅 2026-12-11
 
 ### [BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion](https://arxiv.org/abs/2612.16671v1)

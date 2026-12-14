@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-14
+
+### [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v1)
+
+- **arXiv**: `2612.18550v1`  |  **提交日期**: 2026-12-11
+- **作者**: Yueci Deng, Junhui Chen, Yulong Wu, Menghong Xie, Yang Ju, Tao Wang et al.
+
+Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Real2Sim and Gen2Sim to construct simulation-ready worlds and expand the range of simulated interactions through structured variations in assets, scenes, and robot motions. DexSim…
+
+---
+
+### [ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes](https://arxiv.org/abs/2612.18211v1)
+
+- **arXiv**: `2612.18211v1`  |  **提交日期**: 2026-12-11
+- **作者**: Yanheng Wen, Jing Yang, Yuehai Chen, Yuewen Liu, Badong Chen, Shaoyi Du
+
+Semantic occupancy prediction enables embodied agents to build 3D scene representations by integrating single-frame predictions into a streaming map. Existing ray-based Gaussian methods use rays for candidate sampling before independent regression, overlooking the relationships among candidates originating from the same pixel. For streaming mapping, dense Gaussian memory represents unknown space at high cost, while sparse variants leave primitive-free regions ambiguous between empty and unknown. We present ObsOcc, which preserves the projective structure of observations from decoding to…
+
+---
+
+### [MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction](https://arxiv.org/abs/2612.18207v1)
+
+- **arXiv**: `2612.18207v1`  |  **提交日期**: 2026-12-11
+- **作者**: Yifan Wu, Boran Wang, Zijing Yang, Yuyang Yang, Jianibieke Adalibieke, Jiaxi Jiang et al.
+
+To enable scalable embodied AI and human-centric learning, recent methods increasingly use 3D hands recovered from Internet videos and egocentric capture devices. Since these sources span heterogeneous cameras and sensors, a unified model that can handle all of them is essential. We present MiroHand, a unified multimodal framework for world-space, metric-scale, egocentric hand reconstruction. MiroHand uses a Mixture-of-Transformers to jointly reason over RGB images, depth, camera intrinsics, and extrinsics, and predicts each hand in a ray-aligned virtual camera, handling diverse camera models…
+
+---
+
+### [VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory](https://arxiv.org/abs/2612.18131v1)
+
+- **arXiv**: `2612.18131v1`  |  **提交日期**: 2026-12-11
+- **作者**: Yeyi Guan, Jihong Wang, Jiawei Tian, Ran Chen, Cheng Zhang, Wei Fang et al.
+
+Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations should guide decisions without being treated as current facts. We present VENOM, a persistent embodied agent built on a multi-brain runtime that coordinates continuous perception, full-duplex dialogue,…
+
+---
+
+### [BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework](https://arxiv.org/abs/2612.17981v1)
+
+- **arXiv**: `2612.17981v1`  |  **提交日期**: 2026-12-11
+- **作者**: Meilin Suo, Huanxu Lin, Jun Xie, Xiaoguang Ma, Fuhai Chen
+
+Despite its success in embodied intelligence (EI), existing teleoperation frameworks are limited by strong platform-specific design and high cost, which severely hinder their application in EI research, especially for large-scale deployment. To address these issues, this paper proposes BoCon, an extremely low-cost universal robot teleoperation framework, wherein commercial gaming controllers are integrated with systematic robotic kinematic modeling to achieve high-precision control of multi-degree-of-freedom manipulators and an angle alignment-speed approximation control paradigm is proposed…
+
+---
+
 ## 📅 2026-12-11
 
 ### [Weight Space Misfolding](https://arxiv.org/abs/2612.17230v1)
