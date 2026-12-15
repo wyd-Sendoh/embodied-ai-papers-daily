@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [Target-Sensitive Interpersonal Animation Generation](https://arxiv.org/abs/2612.22384v1)
+
+- **arXiv**: `2612.22384v1`  |  **提交日期**: 2026-12-14
+- **作者**: Sinan Sonlu, Uğur Güdükbay
+
+Expressing personality is crucial in human animation to achieve realism and enhance communication. We focus on interpersonal animations depicting target-sensitive actions, such as handshakes, to build a data-driven model for personality-based dyadic motion synthesis. However, since datasets with personality annotations are rare, we first introduce personality labels to a subset of animations from well-known datasets with high style variance. To this end, we conduct a user study in which participants rate the animation samples based on their perceived personality. We define a set of motion…
+
+---
+
+### [Neural Motion Path: A Path-Based Authoring System for Pre-Rendered Character Animation](https://arxiv.org/abs/2612.19929v1)
+
+- **arXiv**: `2612.19929v1`  |  **提交日期**: 2026-12-12
+- **作者**: Jiwon Yi, Yoonsang Lee
+
+Authoring high-quality character animation is essential in multimedia production, especially for pre-rendered formats such as films and TV series. These workflows are often iterative, requiring frequent adjustments and immediate visual feedback, and typically involve editing existing motion, such as mocap data. We present Neural Motion Path (NMP), a deep learning-based system designed to support this authoring process by enabling full-body motion editing through joint-level motion path manipulation. While joint rotations are essential for expressive human motion, explicitly specifying them…
+
+---
+
 ## 📅 2026-12-11
 
 ### [HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis](https://arxiv.org/abs/2612.16585v1)

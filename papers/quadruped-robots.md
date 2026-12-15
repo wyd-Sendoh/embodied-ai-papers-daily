@@ -2,6 +2,89 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks](https://arxiv.org/abs/2612.22822v1)
+
+- **arXiv**: `2612.22822v1`  |  **提交日期**: 2026-12-14
+- **作者**: Sai Sandeep Damera, Ryan Matheu, John S. Baras, Calin Belta
+
+Rewards for learned robot policies are generally designed for trainability and against reward hacking, not to state the semantic intent of the task. Signal Temporal Logic (STL) states the intent of complex behaviors directly, as requirements over bounded time windows, so a runtime monitor of an STL specification checks what the robot does against what the task demands. An exact online STL monitor decides a bounded specification once the observed prefix settles it, while learned monitors commit earlier with statistical guarantees that are not checked exactly against it. We build learned STL…
+
+---
+
+### [Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains](https://arxiv.org/abs/2612.21441v1)
+
+- **arXiv**: `2612.21441v1`  |  **提交日期**: 2026-12-14
+- **作者**: Yunpeng Wang, Zhuorui Yao, Zhongze Wu, Hongyan Xu, Yichao Cao, Keke Huang et al.
+
+Quadrupedal mobile manipulation on stairs and ramps requires coordinated body placement and arm motion. Traversable terrain can restrict the arm workspace, while arm motion changes support demands. Terrain must therefore inform joint task-action generation as well as locomotion command tracking. We present Cross-Terrain VLA for language-conditioned retrieval, transport, and object interaction, using terrain geometry as shared context for locomotion and manipulation. Adaptive terrain-clue extraction uses depth and proprioception to select height-map regions and aggregate their features.…
+
+---
+
+### [WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440v1)
+
+- **arXiv**: `2612.21440v1`  |  **提交日期**: 2026-12-14
+- **作者**: Jia Luo, Jiaqi Bai
+
+A control policy trained on one robot usually fails on a changed one. Two recent ideas repair such a policy from opposite ends: language-model agents that edit its weights, and gradient-based optimisation through a learned, differentiable world model. WorldEdit combines them. Agents write short edit programs for the source policy. A world model, relabelled from the source robot and fine-tuned on twenty seconds of target data, checks their hypotheses about the target's interface without a simulator step, ranks every program in imagination, and supplies gradients. We move a Unitree Go2 walking…
+
+---
+
+### [Contact-Aware Neural Reduced Dynamics for Robot Policy Learning](https://arxiv.org/abs/2612.21354v1)
+
+- **arXiv**: `2612.21354v1`  |  **提交日期**: 2026-12-14
+- **作者**: Harry Zhang, Hongyu Wang, Kyle Arron Sha, Hanwen Wang, Yourong Zang, Dan Negrut
+
+Robot policies can exploit errors in how learned simulators predict contact. We present a contact-aware neural reduced dynamics (NRD) model that follows the structure of a numerical contact solver. One network predicts each body's free motion, a second identifies pairs in contact, and a third predicts a velocity correction for each active pair. We distill a source simulator into this reduced-state model, freeze it for parallel policy training on one GPU, and evaluate policies in the source simulator or on real robots. Across six systems, we compare one- and three-network models with similar…
+
+---
+
+### [Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments](https://arxiv.org/abs/2612.20830v1)
+
+- **arXiv**: `2612.20830v1`  |  **提交日期**: 2026-12-13
+- **作者**: Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin
+
+Autonomous 3D exploration is a fundamental capability for robots performing search-and-rescue operations in unknown and complex environments. The superior terrain adaptability of quadruped robots makes them particularly promising for such applications. However, exploiting their locomotion capabilities for autonomous exploration requires identifying traversable and reachable terrain from incomplete observations and coordinating exploration across different elevations. In this work, we present Quad-Explorer, a voxel-centric autonomous 3Dexploration system for quadruped robots. We introduce a…
+
+---
+
+### [PolicyKF: Learning to Control a Kalman Filter](https://arxiv.org/abs/2612.20605v1)
+
+- **arXiv**: `2612.20605v1`  |  **提交日期**: 2026-12-13
+- **作者**: Taihong Yang, Junmiao Hu, Long Zhuang, Shede Liu, Bonan Jin, Liang Zhang et al.
+
+Kalman noted estimation-control duality; learned policies have since reshaped control by mapping sensory evidence to actions. Filtering has not followed: model-driven filters still infer noise under an assumed model family before updating, so reliability hinges on that family and mismatch often forces reselection or retuning. Inspired by legged locomotion, PolicyKF is an interpretable filter-control framework: a small recurrent policy uses dimensionless innovation statistics as sensors, bounded actions on an analytic Kalman filter as actuators, and filter error dynamics as the plant.…
+
+---
+
+### [TrickDog: Learning Quadrupedal Skateboarding Tricks via Interaction-Gated Reference Progress](https://arxiv.org/abs/2612.20170v1)
+
+- **arXiv**: `2612.20170v1`  |  **提交日期**: 2026-12-12
+- **作者**: Kyungeon Byeon, Jinhwan Huhr, Yoonsang Lee
+
+We aim to enable a quadrupedal robot to perform skateboarding tricks such as manuals, beyond basic maneuvers such as glide and push. Since tricks require poses and contacts in a prescribed order that is hard to specify through rewards alone, we imitate the pose and contact patterns of reference motions. In standard motion imitation, however, brief contact transitions can be diluted in a weighted sum of rewards, and the reference can advance even when contacts are wrong. We hypothesize that using whether each foot's contact target and the board state match the reference as an additional…
+
+---
+
+### [BENI Parkour: Depth-Based Obstacle Crossing for a Wheel-Legged Robot](https://arxiv.org/abs/2612.19655v1)
+
+- **arXiv**: `2612.19655v1`  |  **提交日期**: 2026-12-12
+- **作者**: Xuerui Wang, Bingyixuan Dong
+
+Parkour requires a robot to perceive each obstacle ahead and to select the right skill at the right time. We study this problem on BENI, a small wheel-legged robot that crosses simulated lanes of four to six mixed obstacles from an 80x60 depth image and its body state. Two low-level skills stay frozen, the OpenBeni jump policy and a crawl policy that we fine-tune from it, and a high-level controller decides how fast to drive, how low to carry the body, and when to jump. We build this controller in two ways. A recurrent RL policy, trained with PPO through a single-obstacle curriculum and then…
+
+---
+
+### [Multi-agent Quadruped Cooperation: How Contact Choice and Team Size Affect Delivery](https://arxiv.org/abs/2612.19599v1)
+
+- **arXiv**: `2612.19599v1`  |  **提交日期**: 2026-12-12
+- **作者**: Shrish Choudhary
+
+When a single robot struggles to push an object, an additional robot can help complete the task. While an additional robot can help, the way it is trained and the size of the team heavily influence the task performance. We explore this coordination through a quadruped manipulation task using ANYmal in simulation across twelve object shapes with position and heading targets. We test multi-agent learning methods and planning to evaluate the benefit of various coordination attempts. We find that at 20 kg, one quadruped delivered 89% of objects and a jointly trained pair delivered 90%, while when…
+
+---
+
 ## 📅 2026-12-11
 
 ### [Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195v1)

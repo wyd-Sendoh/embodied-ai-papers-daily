@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962v1)
+
+- **arXiv**: `2612.22962v1`  |  **提交日期**: 2026-12-14
+- **作者**: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath
+
+General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget…
+
+---
+
+### [LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution](https://arxiv.org/abs/2612.22771v1)
+
+- **arXiv**: `2612.22771v1`  |  **提交日期**: 2026-12-14
+- **作者**: Fan Bai, Zhe Wang, Yu Gu, Wuyang Li, Junqi Yang, Shuailin Li et al.
+
+As robots are deployed at scale in real-world services, they must track evolving requirements from multiple users across interleaved topics and execute long-horizon tasks from environmental feedback. However, speaker switching and interruptions often cause requirements to be misattributed and unfinished topics to be lost, while long-horizon execution demands tracking step dependencies, adapting to mid-task changes, and verifying goal completion. To bridge this gap, we propose LinkAgent 1.0, an embodied multi-agent framework that closes the loop between user interaction and physical execution.…
+
+---
+
+### [SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection](https://arxiv.org/abs/2612.21978v1)
+
+- **arXiv**: `2612.21978v1`  |  **提交日期**: 2026-12-14
+- **作者**: Matteo Calabria, Marvin Lichtsteiner, Hao Zhu, Jorge Peña Queralta
+
+Extended reality (XR) headsets offer a reusable interface for teleoperating high-DoF bimanual and humanoid robots, yet turning live teleoperation into scalable real-world data collection remains a workflow bottleneck. Existing XR setups often need a second operator at a keyboard to start and save episodes and to reset the scene, while the operator wearing the headset must teleoperate the arms back inside every episode, which lengthens episodes and risks collisions with the workspace. We present SoloXR, an open-source, onboard XR data-collection pipeline that combines headset-native episode…
+
+---
+
+### [SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots](https://arxiv.org/abs/2612.21790v1)
+
+- **arXiv**: `2612.21790v1`  |  **提交日期**: 2026-12-14
+- **作者**: Chengqun Yang, Fulong Liu, Liang Xu, Tengjie Zhu, Xuefeng Lu, Fei Shi et al.
+
+Generating expressive humanoid motion from speech is essential for natural human-robot interaction. While recent methods have begun to generate motion directly for robot embodiments, achieving coherent and responsive motion during continuous speech remains challenging. Existing approaches typically rely on window-based generation, which is fundamentally ill-suited for causal streaming. To bridge this gap, we present SpeechForcing, a causal speech-to-humanoid motion generation framework that models executable motion directly in the target robot space. We first convert human co-speech motion…
+
+---
+
+### [Learning Contact-Guided Blind Navigation for Humanoid Robots](https://arxiv.org/abs/2612.20769v1)
+
+- **arXiv**: `2612.20769v1`  |  **提交日期**: 2026-12-13
+- **作者**: Shaohang Xu, Shing Ming Wong, Chung Yui Yeung, Wai Nam Tung, Gabriel Lai, Chin Pang Ho
+
+Humanoid navigation typically relies on cameras, depth sensors or LiDARs to avoid obstacles before physical interaction. These sensing modalities, however, may become unreliable in darkness, smoke, or environments containing transparent and reflective objects. This work studies contact-guided blind navigation, where a humanoid robot must reach a local target without remote obstacle sensing and receives only two binary hand-contact signals as obstacle-specific observations. To this end, we propose a hierarchical teacher-student framework to train a navigation policy built upon a locomotion…
+
+---
+
 ## 📅 2026-12-14
 
 ### [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951v1)

@@ -2,6 +2,251 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](https://arxiv.org/abs/2612.22953v1)
+
+- **arXiv**: `2612.22953v1`  |  **提交日期**: 2026-12-14
+- **作者**: Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic
+
+World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given…
+
+---
+
+### [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951v1)
+
+- **arXiv**: `2612.22951v1`  |  **提交日期**: 2026-12-14
+- **作者**: Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen et al.
+
+We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet…
+
+---
+
+### [Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806v1)
+
+- **arXiv**: `2612.22806v1`  |  **提交日期**: 2026-12-14
+- **作者**: Juan Diego Toscano, Qile Jiang, George Em Karniadakis
+
+Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA),…
+
+---
+
+### [Direct Text-Driven Humanoid Control as Motion Diffusion](https://arxiv.org/abs/2612.22772v1)
+
+- **arXiv**: `2612.22772v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zichong Meng, Zeyu Han, Huaizu Jiang
+
+Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate the separate tracking policy with DIRECT, training a direct text-driven humanoid controller in motion space as a motion diffusion model. Combining a denoising Transformer, a closed-loop proprioceptive…
+
+---
+
+### [ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746v1)
+
+- **arXiv**: `2612.22746v1`  |  **提交日期**: 2026-12-14
+- **作者**: Dongxu Wei, Minqing Huang, Tingguang Zhou, Hangning Zhou, Feiyang Tan, Mu Yang et al.
+
+World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VAE latents, visual foundation features, and driving-specific BEV features, while making even implicit foundation latents visually inspectable as videos. We evaluate these models progressively through…
+
+---
+
+### [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](https://arxiv.org/abs/2612.22564v1)
+
+- **arXiv**: `2612.22564v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li et al.
+
+Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. Visually grounded 4D world modeling, however, demands more than matching a single view or scripting a detached motion: an agent must reconstruct an observed 3D scene and then evolve that same world toward a new goal. A scene that looks right from the opening camera can fall apart once motion begins, and an animation that reaches its target can still contradict the observed structure or its own history. Existing benchmarks largely test static procedural modeling, replay of motion already…
+
+---
+
+### [I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529v1)
+
+- **arXiv**: `2612.22529v1`  |  **提交日期**: 2026-12-14
+- **作者**: Boyao Yang, Jin Li, Sen Cui, Changshui Zhang
+
+World models learn latent coordinates for prediction and control, whereas canonical Hamiltonian dynamics require position and momentum coordinates. Rotations, mixtures, and rescalings can preserve predictions while changing the Hamiltonian operator in the learned coordinates. Chart contraction and unobserved dynamics can also lower geometric losses without improving the physical vector field. We introduce an identifiable Hamiltonian world model (I-HWM) that anchors an exact-dimensional phase chart to observed configuration and velocity. It defines momentum through a positive-definite metric,…
+
+---
+
+### [MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection](https://arxiv.org/abs/2612.22378v1)
+
+- **arXiv**: `2612.22378v1`  |  **提交日期**: 2026-12-14
+- **作者**: Taiyo Shimada, Takahiro Nozaki
+
+World models (WMs) predict the effects of actions. In predictive action selection, as in generative predictive control (GPC), a WM ranks a frozen policy's action candidates by predicted outcomes, and the best is executed. Predictions err under a physics shift (changed friction or mass distribution) and through model mismatch even under the training physics. Both differ across candidates, so the ranking flips. We propose MRAS-WM, a test-time adaptation correcting WM predictions from executed action chunks alone, without retraining, exploration, or calibration. As in model reference adaptive…
+
+---
+
+### [Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331v1)
+
+- **arXiv**: `2612.22331v1`  |  **提交日期**: 2026-12-14
+- **作者**: Menghao Yin, Jiaju Yin, Ke Zhang, Kangye Ji, Zhenhui Zhang, Taoguang Dai et al.
+
+Action-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference. The predictor is trained on clean encoder features and must then consume its own increasingly drifted predictions during planning. This mismatch causes errors to accumulate throughout autoregressive rollouts, preventing accurate prediction of distant future states. To address this problem, we present Drift-JEPA, a drift-aware latent world model for robust long-horizon prediction. Drift-JEPA combines…
+
+---
+
+### [Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models](https://arxiv.org/abs/2612.22322v1)
+
+- **arXiv**: `2612.22322v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zihao Ren, Shuyuan Zhu, Feiyu Chen, Yajun Qiu, Jinyu Qiu, Jiamu Hu et al.
+
+Joint-embedding predictive architecture (JEPA) world models learn latent dynamics from offline trajectories without reconstruction, and reach a goal by searching for actions whose predicted embedding approaches the goal embedding. However, the same trajectories can also train a goal-conditioned imitation policy without search, and the standard protocol does not show in which cases planning outperforms such a policy. In experiments with LeWM on four tasks, we observe that imitation can outperform the planner by a wide margin under this protocol, in which the start and the goal lie on one…
+
+---
+
+### [When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials](https://arxiv.org/abs/2612.22219v1)
+
+- **arXiv**: `2612.22219v1`  |  **提交日期**: 2026-12-14
+- **作者**: Yunlong Wang, David Ka-Wai Yung, Jay Nanavati, Xinyan Li, Raja Shankar, Arpit Rajauria et al.
+
+Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy. We propose a patient world model that simulates monthly laboratory values, progression and death. We combine it with a hybrid design in which a few real controls correct the risk level of the model. We test both on public oncology trials from Project Data Sphere. The data cover 72 trials (43,793…
+
+---
+
+### [A World-modelling Account of Long-term Theory of Mind in Humans and Machines](https://arxiv.org/abs/2612.22006v1)
+
+- **arXiv**: `2612.22006v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zhengqi Wang, Hao Liu, Shanshan You, Jinghang Ai, Jiaxuan Zhao, Yixi Chen et al.
+
+Social coordination depends on tracking what others learn about the world and about one another. How accumulated social experience supports accurate and efficient judgements about other minds remains unclear. Here we investigate long-term theory of mind in people and language models across evolving social interactions. Even at a fixed order of attribution, language models are less accurate when they must combine more perspectives, and competing information further disrupts their judgements. By formulating world modelling and mental-state inference as sequential state estimation, we derive a…
+
+---
+
+### [Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472v1)
+
+- **arXiv**: `2612.21472v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zhiyi Cheng, Shun Cheng
+
+Industrial roller kilns exhibit strong multi-zone coupling, large thermal inertia, and unobservable internal product states, so conventional zone-wise PID controllers tracking fixed gas setpoints cannot directly optimize product firing quality. We propose a closed-loop framework combining a lightweight physics-aware spatio-temporal world model with grouped Model Predictive Path Integral (MPPI) control, evaluated on a 20-zone mechanistic kiln physics twin. The world model (617,417 trainable parameters) integrates a structured physical transport attention bias, a multi-scale 800 s horizon…
+
+---
+
+### [From Pixels to Structure: Compact State-Space Memory for Video World Models](https://arxiv.org/abs/2612.21326v1)
+
+- **arXiv**: `2612.21326v1`  |  **提交日期**: 2026-12-14
+- **作者**: Qinwei Ma, Meiqi Gu, Jingzhe Shi, Yinqi Lai, Hazel Yim-Hei Chan, Alex Lamb
+
+Video world models predicting agent views should have effective memory of the space. Past image views offer abundant visual evidence for the world but each capturing only a partial view, requiring the world model to extract the underlying shared environment: its layout, appearance, and geometry: these are naturally compacted. However, existing DiT-based world models might be limited by transformer algorithm capacity, with no prior designed for such compact nature. A question comes: can these models be augmented with light and compressed representations that offer extracted and useful…
+
+---
+
+### [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](https://arxiv.org/abs/2612.21260v1)
+
+- **arXiv**: `2612.21260v1`  |  **提交日期**: 2026-12-14
+- **作者**: Zihan Jin, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao
+
+Pretrained JEPA world models predict latent dynamics accurately, yet planning with them fails on long-horizon tasks that require a detour. The cause lies in how planning is posed: existing planners fix only the current state and push the predicted future toward the goal, but latent distance does not measure reachability, so paths that must first move away from the goal lose to staying stuck at the obstacle. Fixing both the current state and the goal removes this bias but raises a harder question: in a frozen, unlabeled latent space, which transitions can actually be executed? We introduce…
+
+---
+
+### [ReGen: Agentic Video World Modeling with Synergized Reasoning and Generation](https://arxiv.org/abs/2612.21024v1)
+
+- **arXiv**: `2612.21024v1`  |  **提交日期**: 2026-12-13
+- **作者**: Chenguo Lin, Yu Tang, Weiqiao Zheng, Enhua Jiang, Zhiguang Liu, Maomao Li et al.
+
+Video world models aim to simulate environmental dynamics under interaction. However, most existing approaches entangle transition reasoning with pixel-level generation within a single model, thereby limiting narrative continuity and long-horizon coherence. We reformulate video world modeling as an agentic process that synergizes reasoning and generation, and present ReGen, which couples a streaming vision-language planner with a causal diffusion generator. At each step, the planner infers a structured action-state specification from history, while the generator realizes it as the next video…
+
+---
+
+### [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000v1)
+
+- **arXiv**: `2612.21000v1`  |  **提交日期**: 2026-12-13
+- **作者**: Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang, Yanrui Liu et al.
+
+In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the…
+
+---
+
+### [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875v1)
+
+- **arXiv**: `2612.20875v1`  |  **提交日期**: 2026-12-13
+- **作者**: Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue, Ziming Zhao
+
+Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits arise at separate stages that require different inductive biases. Perception on continuous images needs local spatial precision and multi-scale detail to…
+
+---
+
+### [EvolveWM: Sustaining Continuous World State Evolution in World Models](https://arxiv.org/abs/2612.20739v1)
+
+- **arXiv**: `2612.20739v1`  |  **提交日期**: 2026-12-13
+- **作者**: Junjie Yang, Yixuan Ding, Ruijie Quan, Yi Yang
+
+Generative world models should sustain continuous world state evolution even when the world is unobserved. However, existing video world models often produce stalled or inconsistent states after observation interruptions. We propose EvolveWM, a world model that separates explicit world state evolution from visual appearance generation to address this problem. EvolveWM identifies relevant entities, state variables, and evolution rules from the initial scene and task conditions, then implements them as an executable world program that advances states with world time independently of visibility.…
+
+---
+
+### [Can a Driving World Model Take Both Exits? Shortcut Certificates, Interaction Thresholds, and Observer Error](https://arxiv.org/abs/2612.20678v1)
+
+- **arXiv**: `2612.20678v1`  |  **提交日期**: 2026-12-13
+- **作者**: Tianyi Yang, Jiazhe Wang, Jianyun Xu
+
+If a driving model takes either exit on request, did it need to see the road? A camera-blind rule solves all 60 paired histories at every travel distance from 29.67 to 82.49 metres. We test which inputs a task requires, which interactions its scores imply, and how motion is measured. The same limit applies at both ends. Identical detections with opposite targets defeat every deterministic box-only predictor on all 70 public sites. At two night sites the fitted motion record is identical for a drive and its stationary replay, defeating every deterministic reader of that record. Between these…
+
+---
+
+### [Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models](https://arxiv.org/abs/2612.20272v1)
+
+- **arXiv**: `2612.20272v1`  |  **提交日期**: 2026-12-12
+- **作者**: Dan Haramati, Chandradithya S Jonnalagadda, Akhil Bagaria, George Konidaris
+
+World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Latent Action World Model (Te-LAWM) and present a hierarchical model-based framework for goal-conditioned reinforcement learning that leverages it to generate subgoals for a value-based model-free policy. Our temporally-extended latent action model learns a multi-step action abstraction, a multi-step…
+
+---
+
+### [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](https://arxiv.org/abs/2612.20225v1)
+
+- **arXiv**: `2612.20225v1`  |  **提交日期**: 2026-12-12
+- **作者**: Jonathan Gallagher
+
+Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fine-Tuning (FFT) and Low-Rank Adaptation (LoRA) leveraging direct perturbations to model weights, sometimes inadvertently corrupting physical priors valuable to source-domain task performance. We ask whether large world models truly lack the representations necessary to accomplish downstream tasks, or whether potentially reusable dynamics are merely obfuscated by interfering circuits. We apply…
+
+---
+
+### [Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models](https://arxiv.org/abs/2612.20149v1)
+
+- **arXiv**: `2612.20149v1`  |  **提交日期**: 2026-12-12
+- **作者**: Shilong Xiang, Kevin Zhang, Zirui Zhang, Yibin Wang, Ruoshi Liu, Chengzhi Mao
+
+We introduce Trajectory Prior World Model (TP-WM), a framework that learns which intermediate visual goals to pursue. Long-horizon planning with world models is expensive and error-prone, while short-horizon planning can miss the steps needed to reach distant goals. Instead of predicting an entire trajectory, our approach learns a denoising prior that imagines an intermediate subgoal and future keyframes from the current observation and goal image. The same prior serves two purposes. During training, it improves the visual representations learned by an action-conditioned world model. During…
+
+---
+
+### [RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation](https://arxiv.org/abs/2612.20098v1)
+
+- **arXiv**: `2612.20098v1`  |  **提交日期**: 2026-12-12
+- **作者**: Yingyan Hou, Yi Jiang, Wanxuan Lu, Liangyu Xu, Yilong Zhang, Chao Ren et al.
+
+Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these tasks, leaving the cross-task spatiotemporal regularities that connect them largely unmodeled. Moreover, world models developed for natural scenes cannot be directly transferred to RS due to its densely co-existing targets, tightly coupled spatiotemporal interactions, and broad scales ranging from sub-meter to kilometers…
+
+---
+
+### [LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning](https://arxiv.org/abs/2612.19749v1)
+
+- **arXiv**: `2612.19749v1`  |  **提交日期**: 2026-12-12
+- **作者**: Miaomiao Dai, Yijie Liao, Siyuan Li, Ziyu Xu
+
+Searches with image world models are expensive, so many planners execute several actions between searches without visual feedback. We present latent real-time iteration (LRTI), an execution layer for frozen image world models that predict in action blocks. At every step between two searches, LRTI encodes the newest image and updates the remaining plan with one Gauss-Newton iteration, so later actions collect several corrections before they are executed. It uses only forward rollouts, without backpropagation or retraining, and attaches to existing planners. On LeWM's evaluation tasks in four…
+
+---
+
+### [ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization](https://arxiv.org/abs/2612.19747v1)
+
+- **arXiv**: `2612.19747v1`  |  **提交日期**: 2026-12-12
+- **作者**: Abhineet Kumar Pandey
+
+Image manipulation localizers generalize poorly beyond the editors, generators and postprocessing seen in training. We argue that what they lack is an explicit model of authentic imaging: an edited region is one whose low-level traces cannot be explained by the rest of the image. ForensicWorld makes this model concrete. A masked-state predictor regenerates the forensic trace state of any region from its visible context; its targets are exclusively authentic trace states, including those of the true pre-edit image whenever one can be recovered, and it includes a learned prior over authentic…
+
+---
+
+### [KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees](https://arxiv.org/abs/2612.19717v1)
+
+- **arXiv**: `2612.19717v1`  |  **提交日期**: 2026-12-12
+- **作者**: Wenqi Jia, Sian Jin, Sheng Di, Miao Yin
+
+Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet cost as much as the rest. We present KeyTree, which organizes each clip's rollouts as a physics-aware prefix tree: rooted at a key moment, it generates its shared prefix once and branches only where…
+
+---
+
 ## 📅 2026-12-14
 
 ### [Action-Conditioned Video World Model as a Generalist Robotic Data Platform](https://arxiv.org/abs/2612.18985v1)

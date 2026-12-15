@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching](https://arxiv.org/abs/2612.22298v1)
+
+- **arXiv**: `2612.22298v1`  |  **提交日期**: 2026-12-14
+- **作者**: Dongyun Kang, Sowoo Lee, Ahmed Hamza Dahioui, Seungbin Oh, Sehoon Ha, Hae-Won Park
+
+While motion tracking has advanced humanoid whole-body control, versatile control further requires generative capabilities to produce behaviors from sparse or even absent specifications. Existing methods build these capabilities through fragmented, multi-stage designs, such as hierarchical planner-tracker pipelines or expert-student distillation, which introduce planning-execution or expert-student gaps that require additional alignment stages to mitigate. Our key insight is that embedding differentiable dynamics into flow matching allows motion tracking and generation to be learned jointly…
+
+---
+
+### [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930v1)
+
+- **arXiv**: `2612.21930v1`  |  **提交日期**: 2026-12-14
+- **作者**:  InSpatio Team, Bo Xu, Buqing Nie, Chupeng Liu, Guofeng Zhang, Haomin Liu et al.
+
+Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in parallel without per-trajectory teleoperation. We introduce InSpatio-R2S2R, an open-source real-to-sim-to-real system for developing manipulation policies in simulation and deploying them zero-shot on physical robots. The system automatically estimates arm base poses and camera extrinsics to build calibrated workcell twins, and converts real objects into physics-checked simulation assets from a few photos. It also offers…
+
+---
+
+### [Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732v1)
+
+- **arXiv**: `2612.20732v1`  |  **提交日期**: 2026-12-13
+- **作者**: Jiahang Liu, Tianyu Xu, Wenbo Cui, Renshuo Chi, Zhiyong Wang, Lu Yue et al.
+
+General-purpose household robots are expected to follow language instructions across rooms, integrating long-horizon navigation with precise object interaction. However, the separation of navigation and manipulation introduces brittle execution handoffs, hindering reliable mobile manipulation and scalable learning from heterogeneous embodied data. We introduce Nav2Manip, to our knowledge the first unified model for Vision-Language Navigation and Manipulation (VLNM) that continuously follows route-level language instructions from long-horizon navigation across rooms through physical grasping,…
+
+---
+
+### [SeeBFM: Behavior Foundation Model That Sees](https://arxiv.org/abs/2612.20633v1)
+
+- **arXiv**: `2612.20633v1`  |  **提交日期**: 2026-12-13
+- **作者**: Thanh Ly, Truong-Duy Dang, Hung Nguyen, Duy M. H. Nguyen, Vien Ngo, An T. Le
+
+Can a humanoid climb stairs with the same prompt it uses to walk on flat ground? We introduce SeeBFM, a behavior foundation model for humanoid whole-body control. We fine-tune BFM-Zero on motions paired with terrain. A local height scan lets the policy adjust its gait, while the task encoder uses only body states. We test both controllers on a simulated Unitree G1 with six reward prompts computed before fine-tuning. With training perturbations enabled, SeeBFM completes 48.1% of stair ascents, and BFM-Zero completes none. In a separate test with recomputed prompts, we estimate the scan from…
+
+---
+
+### [LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting](https://arxiv.org/abs/2612.19636v1)
+
+- **arXiv**: `2612.19636v1`  |  **提交日期**: 2026-12-12
+- **作者**: Xuanwei Chang, Fangjie Li, Ayberk Acar, Jie Ying Wu
+
+Generating training data through surgical simulation provides an alternative to collecting data from real laparoscopic procedures. However, the visual domain gap between simulated and real surgical scenes limits the use of synthetic data for robotic learning. Existing image and video translation methods can improve visual realism, but maintaining temporal and geometric consistency while enabling real-time interaction remains challenging. We propose a sim-to-real framework that uses video diffusion for appearance initialization and Gaussian Splatting for real-time laparoscopic rendering. We…
+
+---
+
 ## 📅 2026-12-14
 
 ### [Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing](https://arxiv.org/abs/2612.19001v1)

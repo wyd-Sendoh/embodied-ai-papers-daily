@@ -2,6 +2,116 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-15
+
+### [FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](https://arxiv.org/abs/2612.22655v1)
+
+- **arXiv**: `2612.22655v1`  |  **提交日期**: 2026-12-14
+- **作者**: Yaxuan Wang, Zeming Li, Ruizi Yu, Yaoming Li, Yangyujia Wang, BoWen Ye et al.
+
+Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action. However, when these systems are deployed on resource-constrained edge devices, small vision-language models (VLMs) must reason over growing interaction histories while handling inter-agent task dependencies and resource conflicts. We propose FRAME, a semi-centralized coordination framework designed for small VLMs. FRAME couples context management with execution scheduling through a shared coordination memory grounded in observations and execution feedback. This design provides compact,…
+
+---
+
+### [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936v1)
+
+- **arXiv**: `2612.21936v1`  |  **提交日期**: 2026-12-14
+- **作者**: Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu, You Wu et al.
+
+As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize \textbf{machine-centric safety}, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward \textbf{human-centric safety}, which focuses on whether robotic behaviors cause real-world harm to humans…
+
+---
+
+### [Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation](https://arxiv.org/abs/2612.21894v1)
+
+- **arXiv**: `2612.21894v1`  |  **提交日期**: 2026-12-14
+- **作者**: Ruoyu Zhang
+
+What should be the computational architecture of embodied intelligence? We introduce Antaedon, a sensorimotor architecture inspired by how people adjust a reach and how GPT generates a sequence one token at a time. Antaedon combines pretrained vision, language and detection models with a randomly initialized 16-layer transformer trained on robot demonstrations and corrections. It predicts eight commands, executes one and observes the outcome before deciding again. At every layer, control tokens can use vision, language, recent motion, fingertip forces and estimated task progress. A…
+
+---
+
+### [Built for the Long Run: Sustained Mobile Manipulation under Incomplete Knowledge and Execution Uncertainty](https://arxiv.org/abs/2612.21816v1)
+
+- **arXiv**: `2612.21816v1`  |  **提交日期**: 2026-12-14
+- **作者**: Yizhi Zhou, Taimeng Fu, Charles Lambert, Shuvam Mukherjee, Steven Kan, Steven Flygare et al.
+
+Long-horizon mobile manipulation requires coherent behavior across multi-step decisions, actions, outcomes, and environmental changes. As execution unfolds, the information supporting an action can become outdated, action outcomes can diverge from intent, and unrecognized errors can persist into later decisions. Existing embodied-agent systems have made substantial progress in planning, skill execution, and feedbackdriven replanning, yet a new decision can still be grounded in stale knowledge or an incorrect assumption about what prior execution actually achieved. Reliable long-horizon…
+
+---
+
+### [VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors](https://arxiv.org/abs/2612.21599v1)
+
+- **arXiv**: `2612.21599v1`  |  **提交日期**: 2026-12-14
+- **作者**: Liang Li, Qing-Hao Meng, Xu-Yang Dai, Ming Zeng
+
+Visual-tactile perception is essential for intelligent robotic manipulation, providing complementary information about object appearance and physical properties. However, existing methods mainly rely on convolutional or Transformer-based architectures, which provide limited explicit modeling of patch-level relational dependencies and high-level semantic information. To address these limitations, this paper proposes a Visual-Tactile-Language Graph Network (VTL-GraphNet), a graph-based multimodal representation learning framework for object recognition. Specifically, a Patch-to-Graph (P2G)…
+
+---
+
+### [A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning](https://arxiv.org/abs/2612.21549v1)
+
+- **arXiv**: `2612.21549v1`  |  **提交日期**: 2026-12-14
+- **作者**: Raphael Schwalb, Duleesha Gunaratne, Lucas Cooper, Jeremia Yovinus, Leimin Tian, Dana Kulić et al.
+
+Memory lets an embodied agent that plans with a language model reuse what it learned in earlier tasks. Many memory designs exist, but each has been evaluated with its own agent, model, prompts and tasks, so the effect of the memory itself is hard to isolate. We present an evaluation framework in which only the memory architecture varies, and use it to compare a knowledge graph, a procedural memory and HomeWiki, a structured LLM wiki memory that we propose, on household tasks in text-based ALFWorld. In each of three replicates, a fresh memory learns from 500 training tasks, is frozen, and is…
+
+---
+
+### [Q-HOP: Query-Conditioned 3D Hand-Object Pose Estimation in Multi-Object Egocentric Scenes](https://arxiv.org/abs/2612.21414v1)
+
+- **arXiv**: `2612.21414v1`  |  **提交日期**: 2026-12-14
+- **作者**: Siddhant Bansal, Jiahe Zhao, Dima Damen
+
+Estimating 3D poses of hands and objects in egocentric scenes is crucial for embodied agents. Egocentric views capture two hands and multiple objects: a few held, and others resting on surfaces until they are used. However, existing hand-object methods estimate the hands and only one manipulated object (even if multiple objects are held). We propose Q-HOP, a Query-conditioned Hand-Object Pose estimator that, given an egocentric image and a query that selects an object, estimates the 3D pose of both hands and of the queried object, whether it is held or not-held. Q-HOP is a transformer…
+
+---
+
+### [MAGIA: An Open-Source Mesh-of-Tiles Platform for Edge Physical AI](https://arxiv.org/abs/2612.21166v1)
+
+- **arXiv**: `2612.21166v1`  |  **提交日期**: 2026-12-13
+- **作者**: Francesco Conti, Lorenzo Zuolo, Alberto Dequino, Samuele Colmi, Yvan Tortorella, Angelo Garofalo et al.
+
+Emerging physical Artificial Intelligence (AI) workloads, such as vision-based robotics, require orders-of-magnitude higher performance than previous-generation Convolutional Neural Networks. Mesh-of-tiles architectures with many clusters connected by a Network-on-Chip (NoC) have recently been popularised as an architectural paradigm to enable scale-out of existing architectures tailored for high energy efficiency. Understanding the trade-offs in designing such systems is therefore necessary to enable sound choices from an early stage. However, many existing mesh-of-tiles templates are…
+
+---
+
+### [StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos](https://arxiv.org/abs/2612.21135v1)
+
+- **arXiv**: `2612.21135v1`  |  **提交日期**: 2026-12-13
+- **作者**: Qiwei Wang, Xiangting Meng, Xingxing Zuo, Yujiao Shi
+
+Reconstructing 3D hand-object interaction (HOI) in physical metric space is important for skill learning in embodied AI and robotic manipulation. Existing HOI recovery approaches mostly rely on RGB observations from monocular images or video streams, where the lack of binocular metric scale makes physical hand-object alignment challenging, often necessitating expensive test-time optimization. While stereo cameras provide binocular disparity cues to resolve metric scale, most existing stereo networks focus primarily on dense surface depth estimation, which cannot directly predict hand…
+
+---
+
+### [Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](https://arxiv.org/abs/2612.20734v1)
+
+- **arXiv**: `2612.20734v1`  |  **提交日期**: 2026-12-13
+- **作者**: Saptarshi Pani, Jotiraditya Banerjee, Rajdeep Pal
+
+Many ways of aligning an embodied agent with human input, including behavior cloning, inverse reinforcement learning, preference fine-tuning, and fixed-blend shared autonomy, reduce the question of how much to trust a person to a single global weight. A human teacher is not uniformly reliable. Guidance can be clear in one state and ambiguous or unsafe to extrapolate in another, and across several users genuine preferences conflict. We present Trust-Region Residual Alignment (TRRA), a meta-alignment architecture that picks an alignment strategy per state. A conformal calibration over human…
+
+---
+
+### [LiteScenePhys: Fine-Grained Material Recognition from a Real Indoor Image with a Lightweight Vision-Language Model](https://arxiv.org/abs/2612.20656v1)
+
+- **arXiv**: `2612.20656v1`  |  **提交日期**: 2026-12-13
+- **作者**: Yuling Huang, Chen Yang, Tanglong Feng, Jinbao Wang
+
+Object material prediction is a key task in visual scene understanding and embodied intelligence, underpinning downstream applications such as robotic manipulation and physical interaction. However, real-world objects are typically composed of multi-material parts; existing single-view methods are not only confined to coarse-grained classification without fine-grained object-part hierarchical representations, but also rely on large-scale or proprietary models that hinder lightweight local deployment. To address these issues, we propose LiteScenePhys, a lightweight framework, and construct…
+
+---
+
+### [ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic](https://arxiv.org/abs/2612.20635v1)
+
+- **arXiv**: `2612.20635v1`  |  **提交日期**: 2026-12-13
+- **作者**: Jinze Wu, Yurun Chen, Minchao Jiang, Xun Zhang, Chengtai Li, Wentao Zhu
+
+Existing 3D generation methods model geometry, articulation, and physical properties to provide interactive assets for training and evaluating embodied agents in simulation. However, correctly executing device functions also requires control logic that specifies operating modes and dependencies on assembly states. Such logic is typically programmed manually for each device, making functional assets costly to generate at scale. To address this problem, we present ArtiLogic, which automatically generates 3D appliance assets with executable control logic from user manuals and product images.…
+
+---
+
 ## 📅 2026-12-14
 
 ### [EmbodiChain: Generative Simulation and Model Learning for Physical AI](https://arxiv.org/abs/2612.18550v1)
