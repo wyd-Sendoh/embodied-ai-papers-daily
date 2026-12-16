@@ -2,6 +2,206 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-16
+
+### [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140v1)
+
+- **arXiv**: `2612.25140v1`  |  **提交日期**: 2026-12-15
+- **作者**: Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang
+
+Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated…
+
+---
+
+### [World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration](https://arxiv.org/abs/2612.25117v1)
+
+- **arXiv**: `2612.25117v1`  |  **提交日期**: 2026-12-15
+- **作者**: Taoyuan Yu, Kui Wang, Jian Zhong, Zongdian Li, Tao Yu, Chen Chen
+
+Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples…
+
+---
+
+### [BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011v1)
+
+- **arXiv**: `2612.25011v1`  |  **提交日期**: 2026-12-15
+- **作者**: Roni Goldshmidt, Yossi Kindi, Hamish Scott, Lorenzo Niccolini
+
+Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The…
+
+---
+
+### [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933v1)
+
+- **arXiv**: `2612.24933v1`  |  **提交日期**: 2026-12-15
+- **作者**: Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao et al.
+
+Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and…
+
+---
+
+### [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874v1)
+
+- **arXiv**: `2612.24874v1`  |  **提交日期**: 2026-12-15
+- **作者**: Carmen Wang, Xin Gao
+
+Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales.…
+
+---
+
+### [Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video](https://arxiv.org/abs/2612.24835v1)
+
+- **arXiv**: `2612.24835v1`  |  **提交日期**: 2026-12-15
+- **作者**: Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang, Irvine Lu, Xinlei Yi
+
+Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict…
+
+---
+
+### [World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation](https://arxiv.org/abs/2612.24587v1)
+
+- **arXiv**: `2612.24587v1`  |  **提交日期**: 2026-12-15
+- **作者**: Xilai Li, Lei Zhu
+
+Visual fusion seeks to recover a coherent physical scene from complementary sensors for dependable open-world perception. Existing methods fuse raw observations directly, causing dynamic degradations and multi-frame blackouts to entangle transient sensor faults with scene structure. Because physical scenes evolve under continuous causal dynamics while corruptions fluctuate locally, modeling the underlying world state offers a natural way to decouple reliability from scene representation. From this perspective, we present OmniSpec-World, a visual fusion world model that reframes registered…
+
+---
+
+### [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488v1)
+
+- **arXiv**: `2612.24488v1`  |  **提交日期**: 2026-12-15
+- **作者**: Jialong Zuo, Haotong Zuo, Yongtai Deng, Akide Liu, Ziyun Dai, Chen Li et al.
+
+Existing novel-to-film generation methods coordinate per-shot synthesis via descriptions and references. Lacking an explicit shared world, they reconstruct rather than inherit scene states across cuts. We instead reformulate this task as coupled world execution and observation, evolving a persistent story world and deriving every shot as a camera observation. To realize this paradigm, we propose Film World Model, which grounds film generation in explicit world simulation. From the input novel, our model constructs a dynamic world graph of evolving entity states and relations, and compiles it…
+
+---
+
+### [CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](https://arxiv.org/abs/2612.24422v1)
+
+- **arXiv**: `2612.24422v1`  |  **提交日期**: 2026-12-15
+- **作者**: Yilun Wu, Yunjian Zhang, Aobo Li, Mu-Jiang-Shan Wang, Mikael Gidlund, Hong-Yu An
+
+Visual goal-conditioned planning depends on the state used for subsequent prediction and action construction. We present CoFa-Plan, a factorized world model and generative planner that carries physical corrections and predicted action consequences into subsequent computation. Training uses physical labels for configuration, dynamics, and relations. At deployment,the planner uses RGB observations, a goal image, and executed actions. Correction writeback retains jointly adjusted configuration, relations, and dynamics offsets in the recurrent state. Predicted-state decoding constructs each…
+
+---
+
+### [Action as anchor: Constructing global structure through closed loops from the inside-out](https://arxiv.org/abs/2612.24276v1)
+
+- **arXiv**: `2612.24276v1`  |  **提交日期**: 2026-12-15
+- **作者**: Siyi Lyu, Feng Yan
+
+Without an external reference frame, an individual receives only local sensations and its own movements, yet has to form a consistent account of the world while bringing internal modules into agreement. Rather than inferring preset external variables from sensory features, we propose an inside-out paradigm that anchors sensation onto self-generated action. When sensory change conforms to the composition law of action, action can explain sensation, and meeting this condition rests on loop matching: a recurring sensation forms a sensory loop; if the accumulated actions also return to their…
+
+---
+
+### [Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing](https://arxiv.org/abs/2612.24269v1)
+
+- **arXiv**: `2612.24269v1`  |  **提交日期**: 2026-12-15
+- **作者**: Arpit Khandelwal
+
+A controller trained entirely inside a learned world model (a "dream") can exploit the model's errors and then fail in the real environment. We measure this on CarRacing, where we are not aware of a published baseline for dream-only controller training: the original World Models work trained its CarRacing controller in the real environment and used dream training only for VizDoom. We build a reproducible pipeline (a convolutional VAE, an LSTM mixture-density memory, a calibrated tile-reward head and a CMA-ES controller trained fully in the dream) and evaluate every controller in the real…
+
+---
+
+### [Redescription of Spatial Representations for Reinforcement Learning](https://arxiv.org/abs/2612.24115v1)
+
+- **arXiv**: `2612.24115v1`  |  **提交日期**: 2026-12-15
+- **作者**: Oriane Demandolx, Augustin Chartouny, Beno{î}t Girard
+
+In discrete reinforcement learning with continuous state spaces, coarse representations can hide important local differences, while fine representations increase learning and planning costs. This article studies adaptive state-space redescription for discrete model-based reinforcement learning in continuous, spatially structured tasks. The agent maintains a multiscale quadtree and uses reward-rate evidence to split cells where more detail is useful and merge them where it is not. When the partition changes, uniform transfer redistributes learned nonterminal transition counts over the new…
+
+---
+
+### [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913v1)
+
+- **arXiv**: `2612.23913v1`  |  **提交日期**: 2026-12-15
+- **作者**: Ziyu Shan, Xiao Ma, Gaoyuan Wu, Dikai Liu, Yatian Pang, Lu Shi et al.
+
+World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving…
+
+---
+
+### [A trainable world-model environment platform for embodied animal simulation](https://arxiv.org/abs/2612.23869v1)
+
+- **arXiv**: `2612.23869v1`  |  **提交日期**: 2026-12-15
+- **作者**: Chenxi He
+
+Current animal simulators lock environmental interactions and sensory physics inside simulator-specific, prewritten modules that do not scale with empirical data or transfer across simulators and physical media. Here we present a trainable world-model environment platform across six worm, fly and fish simulation systems with each simulator's neural circuits and motor controllers held fixed. The platform operates either as a live solver-stage feedback module coupled to a host body integrator or as a solver-free dynamics engine. Broader platform training coverage cuts 60-s held-out worm rollout…
+
+---
+
+### [Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](https://arxiv.org/abs/2612.23828v1)
+
+- **arXiv**: `2612.23828v1`  |  **提交日期**: 2026-12-15
+- **作者**: Yajie Li, Bozhou Zhang, Chun Gu, Xiaofei Wei, Nan Song, Xiatian Zhu et al.
+
+World action models improve robot control by learning to predict future scenes alongside robot actions. However, running a large video model during control is costly. Recent methods reduce or skip video generation, but still need to run the video backbone at deployment. We introduce DAWN (Decoupled Action from World kNowledge), which uses a world model only as a training-time teacher and deploys a standalone action model. However, the teacher's future-scene features encode both object and gripper motion and visual appearance, such as background textures. Direct feature matching can therefore…
+
+---
+
+### [Physics Dogma: Fast and High-Fidelity Multiphysics Simulation for Robotic Applications](https://arxiv.org/abs/2612.23728v1)
+
+- **arXiv**: `2612.23728v1`  |  **提交日期**: 2026-12-15
+- **作者**: Jinu Jeong, Mingyo Seo
+
+We developed a multiphysics simulation framework for robotic applications spanning design, evaluation, planning, and learning. Simulation enables these activities when physical experiments or representative data are unavailable, but these applications require accurate predictions of interaction dynamics. Computational approximations can distort material responses and interaction forces, while detailed physical models remain costly. We present Physics Dogma, a physics engine that couples deformable robots with different objects and environments. The framework supports deformable solids,…
+
+---
+
+### [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](https://arxiv.org/abs/2612.23627v1)
+
+- **arXiv**: `2612.23627v1`  |  **提交日期**: 2026-12-15
+- **作者**: Wenqi Wang, Runze Li, Sergio Arnaud, Yuwen Tan, Yunhan Zhao, Yilin Wang et al.
+
+Despite strong manipulation performance, generative robot policies remain vulnerable at test time to subtle sampling deviations that compound into task failure. Test-time steering mitigates these errors without retraining by rolling out candidate actions in a simulator or world model and scoring predicted futures with a progress model. However, we identify a fundamental granularity mismatch: most existing progress models estimate global trajectory advancement, yet struggle to discriminate among local candidate rollouts branching from a shared history. To bridge this gap, we introduce Robotics…
+
+---
+
+### [Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation](https://arxiv.org/abs/2612.23371v1)
+
+- **arXiv**: `2612.23371v1`  |  **提交日期**: 2026-12-14
+- **作者**: Luis Gerardo Rodriguez Garcia, Sebastian Morelli Moreno, Marien Escobar Gomez, Justyna Krzywdziak, Anna-Mariia Vitkovska, Kamil Kwarciak et al.
+
+Latent world models such as V-JEPA pair a video encoder with a predictor trained to fill in masked regions in representation space. We ask whether the frozen predictor of a general-purpose video model carries information about how a surgical procedure will unfold, beyond the encoder and beyond the procedure's own script. On GraSP (13 robot-assisted radical prostatectomies, 21 steps), we anticipate the step under way 30 s, 2, 5 and 10 min ahead. Attentive probes with one shared recipe read four frozen feature sets: V-JEPA 2.1 encoder tokens, encoder plus predicted future tokens, a…
+
+---
+
+### [RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation](https://arxiv.org/abs/2612.23210v1)
+
+- **arXiv**: `2612.23210v1`  |  **提交日期**: 2026-12-14
+- **作者**: Penglin Li, Weihang Li, Wanli Ma, Qizhen Ying, Yuan Feng, Brian Sheil et al.
+
+Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses…
+
+---
+
+### [AstroWM: Recursive World Modeling for Astronomical Transient Forecasting](https://arxiv.org/abs/2612.24370v1)
+
+- **arXiv**: `2612.24370v1`  |  **提交日期**: 2026-12-14
+- **作者**: Jingyi Liu, Ge-Peng Ji, Yulian Wu, Chong-Chong He, Salman Khan, Fahad Shahbaz Khan et al.
+
+We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to measure). To sustain this loop as the observation history grows, we continually reconfigure an updatable, bounded memory layer. This memory operates at two timescales: short-term buffering keeps recent contents, while long-term consolidation preserves a summary of the past. The reconfigured memory corrects the predicted state for subsequent forecasts. To explicitly regularize latent dynamics within…
+
+---
+
+### [I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529v2)
+
+- **arXiv**: `2612.22529v2`  |  **提交日期**: 2026-12-14
+- **作者**: Boyao Yang, Jin Li, Sen Cui, Changshui Zhang
+
+World models learn latent coordinates for prediction and control, whereas canonical Hamiltonian dynamics require position and momentum coordinates. Rotations, mixtures, and rescalings can preserve predictions while changing the Hamiltonian operator in the learned coordinates. Chart contraction and unobserved dynamics can also lower geometric losses without improving the physical vector field. We introduce an identifiable Hamiltonian world model (I-HWM) that anchors an exact-dimensional phase chart to observed configuration and velocity. It defines momentum through a positive-definite metric,…
+
+---
+
+### [Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472v2)
+
+- **arXiv**: `2612.21472v2`  |  **提交日期**: 2026-12-14
+- **作者**: Zhiyi Cheng, Shun Cheng
+
+Industrial roller kilns exhibit strong multi-zone coupling, large thermal inertia, and unobservable internal product states, so conventional zone-wise PID controllers tracking fixed gas setpoints cannot directly optimize product firing quality. We propose a closed-loop framework combining a lightweight physics-aware spatio-temporal world model with grouped Model Predictive Path Integral (MPPI) control, evaluated on a 20-zone mechanistic kiln physics twin. The world model (617,417 trainable parameters) integrates a structured physical transport attention bias, a multi-scale 800 s horizon…
+
+---
+
 ## 📅 2026-12-15
 
 ### [Provenance Tracing for World Models: Was This Agent Trained in My World Model?](https://arxiv.org/abs/2612.22953v1)

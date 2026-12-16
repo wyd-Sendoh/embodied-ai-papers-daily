@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-16
+
+### [Controllable Fluid Motion Synthesis with Video Diffusion Model](https://arxiv.org/abs/2612.24213v1)
+
+- **arXiv**: `2612.24213v1`  |  **提交日期**: 2026-12-15
+- **作者**: Hao Jin, Hengyuan Chang, Zhengyang Wang, Shaojun Hu, Haoran Xie
+
+Animating fluid elements in landscape images can break the boundaries of static art, bringing scenes to life and immersing viewers in a dynamically evolving natural environment. However, fluid motions are complex and exhibit diverse flow patterns, which present significant challenges for fluid video generation and editing. To address these challenges, we propose SketchFluid, a novel framework that generates naturally flowing fluid motions from motion sketches and text prompts that explicitly control fluid motions through intuitive sketch control. The proposed framework begins with a…
+
+---
+
+### [Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation](https://arxiv.org/abs/2612.23561v1)
+
+- **arXiv**: `2612.23561v1`  |  **提交日期**: 2026-12-15
+- **作者**: Haohan Zhang, Xingyu Dai, Chenghao Xu, Yukuan Min, Xu Yang, Cheng Deng
+
+Human-scene interaction (HSI) synthesis aims to generate natural human motion that accomplishes intended actions while respecting scene geometry. However, motions that resemble reference trajectories may still miss target surfaces, intersect surrounding objects, or accumulate errors during long-term generation. We propose SceneIFO, a scene-aware continuous motion generation framework that learns from the interaction outcomes of its own trajectories. SceneIFO combines a masked autoregressive motion prior with conditional diffusion and residual scene control to relate general motion dynamics to…
+
+---
+
 ## 📅 2026-12-15
 
 ### [Target-Sensitive Interpersonal Animation Generation](https://arxiv.org/abs/2612.22384v1)

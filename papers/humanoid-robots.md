@@ -2,6 +2,62 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-16
+
+### [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999v1)
+
+- **arXiv**: `2612.24999v1`  |  **提交日期**: 2026-12-15
+- **作者**: Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang, Hangxu Liu, Chaojian Shi et al.
+
+Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and…
+
+---
+
+### [Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control](https://arxiv.org/abs/2612.24638v1)
+
+- **arXiv**: `2612.24638v1`  |  **提交日期**: 2026-12-15
+- **作者**: Hang Zhou, Zhenqi Wei, Peiwen Lin, Chuang Wang
+
+Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can degrade motion priors learned from human demonstrations. We propose a three-stage framework that transfers human locomotion priors to path-conditioned whole-body control. First, a state-conditioned motion encoder and an auxiliary reconstruction objective learn a control-oriented representation that retains whole-body motion information. Second, cross-condition latent distillation transfers this representation to a path…
+
+---
+
+### [Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality](https://arxiv.org/abs/2612.24210v1)
+
+- **arXiv**: `2612.24210v1`  |  **提交日期**: 2026-12-15
+- **作者**: Gabriele Bleser-Taetz, Florian Simroth, Janki Dodiya, Armin Grasnick, Bertram Taetz
+
+Embodied agents in extended reality (XR) should be able to understand and generate movement, respond to complex requests, and acquire new skills from demonstrations. We propose (1) a modular target architecture connecting multimodal capture, an XR application with a reasoning-enabled motion-language AI core, and embodied output, and (2) a demonstration-based personalization workflow for extending the AI core with new motion skills. Building on Motion-Agent, the AI core combines a reasoning model with a motion-language model for motion-to-text and text-to-motion. An initial offline…
+
+---
+
+### [XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing](https://arxiv.org/abs/2612.23821v1)
+
+- **arXiv**: `2612.23821v1`  |  **提交日期**: 2026-12-15
+- **作者**: Yu Du, Huaijin Pi, Peng Zhang, Renjiao Yi, Ruizhen Hu, Shanshan Li et al.
+
+Robot-to-robot motion retargeting adapts existing humanoid motions to robots with different body proportions and kinematic structures. Existing methods typically scale source keypoint positions by the relative robot sizes and fit the target pose to them through inverse kinematics. However, these positions depend on the source robot's link lengths and proportions, so fitting them can conflict with the target's geometric constraints, causing ground penetration and self-collision. Our key insight is that link orientations provide posture references, while geometric constraints guide how these…
+
+---
+
+### [Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped](https://arxiv.org/abs/2612.23809v1)
+
+- **arXiv**: `2612.23809v1`  |  **提交日期**: 2026-12-15
+- **作者**: Dr Gaurav Bhardwaj
+
+We present a pipeline that turns a mechanical CAD assembly of a 1.32m bipedal robot directly into a learned walking controller. The single-file STL of the PaiByTwo biped is segmented into rigid links, and the servo pivot axes are located from the U-bracket geometry. The result is a MuJoCo model with five actuated joints per leg: hip yaw, hip pitch, knee, ankle pitch and ankle roll. A velocity-commandconditioned walking policy is then trained with Proximal Policy Optimization (PPO) in MuJoCo MJX, which simulates 8192 robots in parallel on one NVIDIA H100 GPU. The policy runs at 50 Hz and…
+
+---
+
+### [Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos](https://arxiv.org/abs/2612.23185v1)
+
+- **arXiv**: `2612.23185v1`  |  **提交日期**: 2026-12-14
+- **作者**: Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan et al.
+
+Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people coordinate their hands, shift their weight, and navigate obstacles as they manipulate objects. What would it take to turn these everyday observations into physically executable humanoid demonstrations? We present Human, Meta-Human, Humanoid, a three-stage framework for monocular video. First, Agent-Guided 4D Reconstruction (A4R) fits human and object motion using contact intervals identified by multimodal agents. Within each stable hold, a…
+
+---
+
 ## 📅 2026-12-15
 
 ### [SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962v1)
