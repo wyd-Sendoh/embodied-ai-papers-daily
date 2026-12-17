@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-17
+
+### [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777v1)
+
+- **arXiv**: `2612.26777v1`  |  **提交日期**: 2026-12-16
+- **作者**: Yiji Chen, Yuchen Xi, Youhan Xie, Zhengjie Shu, Lai Jiang, Xincheng Tang et al.
+
+A central challenge in embodied AI is generating connected spaces for navigation and objects that respond to physical contact. We present CommunityWeaver, a hierarchical framework that turns a road-layout reference and building requirements into furnished residential communities. It connects pedestrian paths to apartments through interactive doors, corridors, stairs, and elevators, with pedestrians moving indoors and outdoors. CommunityWeaver provides over 30,000 simulation-ready assets and generates more on demand. Each asset combines a metrically scaled mesh, collision geometry, and…
+
+---
+
+### [RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents](https://arxiv.org/abs/2612.25795v1)
+
+- **arXiv**: `2612.25795v1`  |  **提交日期**: 2026-12-16
+- **作者**: Ziyang Sun, Rundong Jia, Yuhang Wang, Yaxuan Wang, Bowen Ye, Yifan Xiang et al.
+
+Embodied agents operating under partial observability must decide when to act, acquire information, or stop. Past experience can inform these decisions only when its applicability is established and its evidence is connected to execution constraints. We present RAMP, a risk-aware memory-guided planning framework for embodied navigation. RAMP organizes source records, risk memory cards, and cross-case rules into a traceable hierarchy that preserves applicability conditions, action outcomes, and mitigation measures. Under a fixed context budget, role-conditioned retrieval supplies complementary…
+
+---
+
 ## 📅 2026-12-16
 
 ### [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122v1)

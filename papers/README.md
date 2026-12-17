@@ -1,19 +1,19 @@
 # 📚 arXiv 每日论文索引
 
-_最后更新：2026-12-16（UTC）。每日由 GitHub Actions 自动运行。_
+_最后更新：2026-12-17（UTC）。每日由 GitHub Actions 自动运行。_
 
-当前共收录 **4687** 篇论文，分为 7 个主题。
+当前共收录 **4731** 篇论文，分为 7 个主题。
 
 ## 主题分类
 
 | 主题 | 累计 | 本次新增 | 文件 |
 | --- | --- | --- | --- |
-| 人形机器人 (Humanoid Robots) | 350 | +6 | [humanoid-robots.md](humanoid-robots.md) |
-| 四足机器人 (Quadruped Robots) | 329 | +5 | [quadruped-robots.md](quadruped-robots.md) |
-| 强化学习运动控制 (RL Locomotion & Control) | 417 | +4 | [rl-locomotion-control.md](rl-locomotion-control.md) |
-| VLA 视觉-语言-动作 (Vision-Language-Action) | 1377 | +21 | [vla.md](vla.md) |
-| 世界模型 (World Models) | 1613 | +22 | [world-models.md](world-models.md) |
-| 物理AI / 具身智能 (Physical & Embodied AI) | 528 | +7 | [physical-embodied-ai.md](physical-embodied-ai.md) |
-| 角色动画 (Character Animation) | 73 | +2 | [character-animation.md](character-animation.md) |
+| 人形机器人 (Humanoid Robots) | 352 | +2 | [humanoid-robots.md](humanoid-robots.md) |
+| 四足机器人 (Quadruped Robots) | 332 | +3 | [quadruped-robots.md](quadruped-robots.md) |
+| 强化学习运动控制 (RL Locomotion & Control) | 419 | +2 | [rl-locomotion-control.md](rl-locomotion-control.md) |
+| VLA 视觉-语言-动作 (Vision-Language-Action) | 1390 | +13 | [vla.md](vla.md) |
+| 世界模型 (World Models) | 1633 | +20 | [world-models.md](world-models.md) |
+| 物理AI / 具身智能 (Physical & Embodied AI) | 530 | +2 | [physical-embodied-ai.md](physical-embodied-ai.md) |
+| 角色动画 (Character Animation) | 75 | +2 | [character-animation.md](character-animation.md) |
 
-> 本次运行新增 **67** 篇。
+> 本次运行新增 **44** 篇。

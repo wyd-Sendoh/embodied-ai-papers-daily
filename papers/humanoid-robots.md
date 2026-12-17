@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-17
+
+### [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114v1)
+
+- **arXiv**: `2612.26114v1`  |  **提交日期**: 2026-12-16
+- **作者**: Jin Cao, Wenkun He, Shixun Huang, Haonan Ge, Yunze Liu, Jing Wang et al.
+
+A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera…
+
+---
+
+### [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656v1)
+
+- **arXiv**: `2612.25656v1`  |  **提交日期**: 2026-12-16
+- **作者**: Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye, Kevin Xie, Ehsan Adeli et al.
+
+Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion…
+
+---
+
 ## 📅 2026-12-16
 
 ### [Hierarchical Policy Learning for Dexterous Manipulation: Status and Future](https://arxiv.org/abs/2612.24999v1)

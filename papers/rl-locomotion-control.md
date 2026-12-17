@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-17
+
+### [Hearing the Vehicle's Shadow: Vehicle-Related Transfer Functions for Acoustic Digital Twins](https://arxiv.org/abs/2612.26433v1)
+
+- **arXiv**: `2612.26433v1`  |  **提交日期**: 2026-12-16
+- **作者**: Marvin Seegert, Johannes Betz
+
+Microphones on autonomous vehicles can detect sirens and occluded road users, and road-acoustics simulators increasingly supply training and test data for these functions. Yet these acoustic digital twins model microphones as points above ground, whereas sound from the far side reaches body-mounted microphones only around the vehicle, weaker and later. We introduce the Vehicle-Related Transfer Function (VRTF), which describes this change in level and arrival time per microphone and direction, and estimate it between 315 Hz and 8 kHz from balloon bursts around the vehicle. Referencing each…
+
+---
+
+### [Extending Behavior Foundation Models for Interaction-Aware Humanoid Control](https://arxiv.org/abs/2612.26057v1)
+
+- **arXiv**: `2612.26057v1`  |  **提交日期**: 2026-12-16
+- **作者**: Kangning Yin, Weishuai Zeng, Xiang Zhuo, Qiang Zhang, Yang Li, Kailin Li et al.
+
+Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities. By decoupling behavior learning from task specifications, BFMs enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. Despite their strong performance in locomotion, however, existing BFMs struggle to achieve comparable proficiency in interaction tasks. In this work, we…
+
+---
+
 ## 📅 2026-12-16
 
 ### [Plann3r: Predicting Planning Costs Grounded in 3D](https://arxiv.org/abs/2612.24826v1)

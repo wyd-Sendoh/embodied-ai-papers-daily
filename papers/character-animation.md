@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-17
+
+### [From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation](https://arxiv.org/abs/2612.26893v1)
+
+- **arXiv**: `2612.26893v1`  |  **提交日期**: 2026-12-16
+- **作者**: Xinhao Cai, Minghang Zheng, Xuanlin Ren, Qianqian Tang, Yang Liu
+
+Human motion generation aims to synthesize motions that are both physically natural and consistent with textual conditions. Although recent diffusion-based approaches achieve promising results, their objectives are mainly defined in the 3D motion space through reconstruction or distribution matching, providing only indirect supervision that may be misaligned with the perceptual quality of rendered motions. In this work, we propose a perception-guided post-training framework that optimizes motion generation through perceptual feedback from rendered videos. Given a generated motion sequence, we…
+
+---
+
+### [How Much Do Human Body Priors Inform 3D Gaze?](https://arxiv.org/abs/2612.26668v1)
+
+- **arXiv**: `2612.26668v1`  |  **提交日期**: 2026-12-16
+- **作者**: Chuhan Jiao, Xiaofu Jin, Yao Wang, Andreas Bulling
+
+Reconstructing both how a person moves and where they look from everyday monocular video is essential for virtual reality, character animation, and embodied robotics. While 3D human mesh recovery (HMR) models now predict accurate 3D pose and shape from a single image, 3D gaze estimation still relies on visible frontal faces, large-scale head-crop weak supervision, or complex multi-modal pipelines. We revisit 3D gaze estimation from a body-centric perspective: can a pretrained 3D HMR model also serve as a foundation for gaze estimation? Our key insight is that its reconstructed body geometry…
+
+---
+
 ## 📅 2026-12-16
 
 ### [Controllable Fluid Motion Synthesis with Video Diffusion Model](https://arxiv.org/abs/2612.24213v1)
