@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-18
+
+### [Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning](https://arxiv.org/abs/2612.28168v1)
+
+- **arXiv**: `2612.28168v1`  |  **提交日期**: 2026-12-17
+- **作者**: Zinan Liu, Soumyaratna Debnath, Zhaolin Men, Lin Wang
+
+Artificial intelligence has achieved remarkable progress in multimodal understanding through large Vision-Language Models (VLMs), which map visual and linguistic concepts into shared, continuous semantic spaces. However, the immense computational cost of the dense, synchronous matrix multiplications underlying these models fundamentally restricts their deployment in real-time, resource-constrained environments. By contrast, biological nervous systems process complex sensory streams with exceptional energy efficiency using sparse, event-driven temporal spikes. While Spiking Neural Networks…
+
+---
+
+### [Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation](https://arxiv.org/abs/2612.28129v1)
+
+- **arXiv**: `2612.28129v1`  |  **提交日期**: 2026-12-17
+- **作者**: Yuanfeng Hu, Zeyi Liu, Zixuan Chen, Jing Zhou, Keke Huang, Chunhua Yang
+
+Lifelong object navigation requires embodied agents to solve successive tasks in persistent environments while retaining and reusing knowledge acquired from experience. Existing methods build semantic and geometric memories from egocentric observations, then use VLMs to retrieve targets or select unexplored frontiers. Yet these local memories are fragmented and updated without global reconciliation or feedback from prior actions. Consequently, perceptual errors and short-sighted decisions can repeatedly redirect agents to visited regions, causing Decision Oscillation. We propose LoopNav, a…
+
+---
+
 ## 📅 2026-12-17
 
 ### [CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI](https://arxiv.org/abs/2612.26777v1)

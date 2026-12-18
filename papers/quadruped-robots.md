@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-18
+
+### [PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos](https://arxiv.org/abs/2612.29285v1)
+
+- **arXiv**: `2612.29285v1`  |  **提交日期**: 2026-12-17
+- **作者**: Yiming Huang, Siyu Li, Qiao Feng, Lingjie Liu
+
+Reconstructing quadruped motion from in-the-wild videos is vital for understanding animal behavior and advancing legged robot learning. However, this task remains highly challenging due to the inherent ambiguity of monocular visual cues. Existing methods primarily focus on per-frame pose recovery in camera space while neglecting global trajectory modeling, often resulting in limb ambiguity, inconsistent gait patterns, and physically implausible foot contacts. To this end, we present PhysPony, a framework that unifies global trajectory estimation, local articulation reasoning, and…
+
+---
+
+### [DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140v1)
+
+- **arXiv**: `2612.28140v1`  |  **提交日期**: 2026-12-17
+- **作者**: Manabu Endo, Yuta Koda, Norio Nagatsuka
+
+Reinforcement learning has significantly improved the locomotion capability of legged robots, but Sim2Real transfer remains challenging for robots equipped with low-stiffness series elastic actuators (SEAs), where large spring deformation causes substantial discrepancies between actuator- and joint-side motions. In this paper, we propose DAS-Sim2Real, a decoupled actuator--spring Sim2Real framework for low-stiffness SEAs that integrates high-gain actuator-space control, decoupled actuator--spring modeling, and corresponding policy action and observation design. In the decoupled…
+
+---
+
 ## 📅 2026-12-17
 
 ### [TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments](https://arxiv.org/abs/2612.26670v1)
