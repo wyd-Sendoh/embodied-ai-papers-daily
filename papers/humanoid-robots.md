@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-21
+
+### [From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids](https://arxiv.org/abs/2612.29852v1)
+
+- **arXiv**: `2612.29852v1`  |  **提交日期**: 2026-12-18
+- **作者**: Yuan Liu, Hongyan Chang, Haohan Li, Shiyu Chen, Brian Baetz, Zhen Gao
+
+Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety,…
+
+---
+
 ## 📅 2026-12-18
 
 ### [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267v1)

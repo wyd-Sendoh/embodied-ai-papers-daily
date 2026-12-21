@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-21
+
+### [WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215v1)
+
+- **arXiv**: `2612.30215v1`  |  **提交日期**: 2026-12-18
+- **作者**: Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng, Zhimin Yang, Zhengyang Cai et al.
+
+Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We…
+
+---
+
+### [D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes](https://arxiv.org/abs/2612.30171v1)
+
+- **arXiv**: `2612.30171v1`  |  **提交日期**: 2026-12-18
+- **作者**: Kaimin Mao, Haitian Zhang, Mohan Liu, Addison Lin Wang
+
+Audio-Visual Navigation (AVN) empowers embodied agents to use target-specific acoustic cues to complement visual perception, enabling them to locate sound sources that are visually occluded or outside their immediate field of view. Previous AVN methods predominantly derive directional guidance by estimating the geometric source direction, the direct spatial vector from the agent to the target. However, this paradigm struggles in authentic indoor environments, where multi-source interference obscures target cues and reverberation causes the perceived acoustic Direction of Arrival (DOA) to…
+
+---
+
+### [Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning](https://arxiv.org/abs/2612.30012v1)
+
+- **arXiv**: `2612.30012v1`  |  **提交日期**: 2026-12-18
+- **作者**: Zhijie Lin, Shimao Chen, Duanchu Wang, Di Wang
+
+Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpreting geometric quantities relative to the agent's pose and, where relevant, its physical attributes. Existing evaluations cover quantitative scene geometry and qualitative relations from a given pose, leaving quantitative judgments grounded in the agent's configuration insufficiently examined. We introduce Embodied Situated Question Answering (ESQA), a benchmark of 170,251 questions in ScanNet scenes, with eleven tasks spanning situated perception, metric reasoning, and…
+
+---
+
+### [Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection](https://arxiv.org/abs/2612.29963v1)
+
+- **arXiv**: `2612.29963v1`  |  **提交日期**: 2026-12-18
+- **作者**: Daichi Zhang, Tianyu Cui, Yong Xiao, Hang Su, Ke Xu, Qi Li
+
+Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional…
+
+---
+
+### [GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation](https://arxiv.org/abs/2612.29886v1)
+
+- **arXiv**: `2612.29886v1`  |  **提交日期**: 2026-12-18
+- **作者**: Hongxiao Yu, Tianyi Yan, Zhenxin Zhu, Bing Wang, Guang Chen, Hangjun Ye et al.
+
+World-action models (WAMs) have shown promise for embodied intelligence, but their core value lies in the latent representations learned through prediction rather than explicit future imagination. Existing WAMs rely on RGB video prediction, which lacks 3D geometric structure, while depth-based approaches treat depth as an auxiliary task from limited viewpoints---yielding representations that lack cross-view consistency and degrade under observation perturbations. We present \textbf{GC-WAM} (Geometry Consistent World-Action Model), which replaces RGB video prediction with metric depth…
+
+---
+
 ## 📅 2026-12-18
 
 ### [Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning](https://arxiv.org/abs/2612.28168v1)

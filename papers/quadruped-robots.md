@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-21
+
+### [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010v1)
+
+- **arXiv**: `2612.31010v1`  |  **提交日期**: 2026-12-18
+- **作者**: Anton Pollak, Fabio Hübel, Pascal Roth, Jonas Frey, Cesar Cadena, Marco Hutter
+
+Navigation through confined terrains, such as narrow corridors or cluttered environments, poses a significant challenge for trajectory planners. Both gradient- and sampling-based planners depend on carefully tuned, terrain-aware cost functions to avoid local minima. However, designing such terms manually is brittle, environment-specific, and hard to scale. In this work, we present a gradient-based planner that backpropagates through a learned, differentiable Forward Dynamics Model (FDM) to optimize finite-horizon action sequences for a legged robot. To reduce sensitivity to local minima…
+
+---
+
+### [AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation](https://arxiv.org/abs/2612.30018v1)
+
+- **arXiv**: `2612.30018v1`  |  **提交日期**: 2026-12-18
+- **作者**: Jimmy Chiun, Taowen Liu, Yujie Xie, Xiaoxu Zheng, Derek Ming Siang Tan, Yifeng Zhang et al.
+
+In zero-shot goal navigation, incomplete observations can leave an agent uncertain whether it has found the intended target, risking premature stopping or missed goals. Resolving this uncertainty requires active information gathering through approach and re-observation to obtain sufficient evidence for goal verification. To address this ambiguity, we present AnchorPoint, a training-free framework for multimodal goal navigation that separates approach, verification, and stopping across object, image, and text goals. Our agent actively gathers evidence for verification by approaching potential…
+
+---
+
 ## 📅 2026-12-18
 
 ### [PhysPony: Physics-Aware Global Horse Motion Reconstruction from In-the-Wild Videos](https://arxiv.org/abs/2612.29285v1)

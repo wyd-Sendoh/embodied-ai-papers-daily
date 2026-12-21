@@ -2,6 +2,170 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-21
+
+### [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://arxiv.org/abs/2612.31362v1)
+
+- **arXiv**: `2612.31362v1`  |  **提交日期**: 2026-12-18
+- **作者**: Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang et al.
+
+The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We…
+
+---
+
+### [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328v1)
+
+- **arXiv**: `2612.31328v1`  |  **提交日期**: 2026-12-18
+- **作者**: Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack
+
+Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward…
+
+---
+
+### [Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics](https://arxiv.org/abs/2612.31136v1)
+
+- **arXiv**: `2612.31136v1`  |  **提交日期**: 2026-12-18
+- **作者**: Avirup Das, Jaeyoung Lee, Samuel Kaski
+
+Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned representation. For an analytical VICReg formulation with soft anti-collapse regularization, we derive an eigengap-dependent bound characterizing the stability of the…
+
+---
+
+### [A scalable architecture for learning economic world models](https://arxiv.org/abs/2612.31123v1)
+
+- **arXiv**: `2612.31123v1`  |  **提交日期**: 2026-12-18
+- **作者**: Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond et al.
+
+The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the challenges in applying machine learning and inference to economic phenomena and then proposes a methodology for constructing economic world models that can potentially make…
+
+---
+
+### [Physiological world models need an explicit model of observation](https://arxiv.org/abs/2612.31082v1)
+
+- **arXiv**: `2612.31082v1`  |  **提交日期**: 2026-12-18
+- **作者**: Nicholas Konz, Geffen Cooper, Jie Peng, Tianlong Chen, Radu Marculescu
+
+Physiological world models (PWMs) represent a person's evolving internal physiological state from incomplete measurements. By predicting how variables such as blood pressure, heart rate, or glucose evolve between observations and respond to treatments, behavioral changes, or environmental exposures, PWMs could anticipate clinically significant physiological changes. Yet, clinical decisions, sensor conditions, and resource constraints also shape which measurements are obtained, when, and how reliably they reflect the underlying state. PWMs must therefore couple a transition model of…
+
+---
+
+### [ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback](https://arxiv.org/abs/2612.31059v1)
+
+- **arXiv**: `2612.31059v1`  |  **提交日期**: 2026-12-18
+- **作者**: Zikai Wang, Zhilu Zhang, Zhixiong Ma, Hongzhi Zhang, Hui Li, Wangmeng Zuo
+
+Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified…
+
+---
+
+### [Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction](https://arxiv.org/abs/2612.30937v1)
+
+- **arXiv**: `2612.30937v1`  |  **提交日期**: 2026-12-18
+- **作者**: Yunxuan Fang, Zeshan Ma, Yangyang Zuo
+
+World models support planning and decision-making by predicting the future consequences of actions, yet their reliability over extended horizons depends on how errors evolve under recursive prediction. We investigate this process by separating newly introduced prediction errors from the propagation of existing errors and distinguishing physical perturbations from model-generated deviations. This analysis motivates propagation-aware roll-in training (PAT), which augments multi-step dynamics training with offline predictions from a frozen reference model, paired with the time-aligned…
+
+---
+
+### [Res-JEPA: Residual Prediction for Latent World Modeling](https://arxiv.org/abs/2612.30832v1)
+
+- **arXiv**: `2612.30832v1`  |  **提交日期**: 2026-12-18
+- **作者**: Dongao Cai, Bohan Hou, Jiahua Dong, Jiuning Gu, Xianjing Han, Na Zheng et al.
+
+Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To…
+
+---
+
+### [Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630v1)
+
+- **arXiv**: `2612.30630v1`  |  **提交日期**: 2026-12-18
+- **作者**: Chenming Zhang, Wenzhao Zheng, Ruiqi Song, Ruilin Wang, Long Chen, Nanning Zheng
+
+Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of actions. We present Solis, a streaming unified world model that learns a joint distribution over observations, actions, and progress-derived values using a single video diffusion transformer. Using different inputs as conditions, the same model can be used for simulation, planning, or evaluation. For practical deployment, closed-loop feedback is important for…
+
+---
+
+### [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](https://arxiv.org/abs/2612.30622v1)
+
+- **arXiv**: `2612.30622v1`  |  **提交日期**: 2026-12-18
+- **作者**: Zhaoyang Liu, Shutong Ding, Panxin Tao, Yimiao Zhou, Jingya Wang, Ye Shi
+
+Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object motion to control inputs and potentially leading to unreliable gradients for policy optimization. To address this challenge, we propose TacMimic, an MBRL algorithm that learns…
+
+---
+
+### [ForceWorld: A Force World Simulator with Visual and Force Feedback](https://arxiv.org/abs/2612.30334v1)
+
+- **arXiv**: `2612.30334v1`  |  **提交日期**: 2026-12-18
+- **作者**: Yefei Chen, Yaxuan Li, Zhongyi Zhou, Junjie Wen, Jinming Li, Minjie Zhu et al.
+
+Many existing world models focus on predicting future visual observations conditioned on robot actions. In contact-rich manipulation, however, distinct physical outcomes can appear visually similar. In such cases, force signals can provide key information about how the robot interacts with its environment. Therefore, we present ForceWorld, an action-conditioned world simulator that provides visual and force feedback to support closed-loop rollouts and evaluation of force-aware policies. Built on a pretrained video diffusion transformer, ForceWorld jointly denoises video and force…
+
+---
+
+### [STANCE: Contact-Routed World Models for Differentiable Humanoid Control](https://arxiv.org/abs/2612.30257v1)
+
+- **arXiv**: `2612.30257v1`  |  **提交日期**: 2026-12-18
+- **作者**: Xiaolei Chu, Guanren Zhou, Ziqi Wang, Khalid Mosalam
+
+Differentiable world models promise sample-efficient humanoid control, yet stiff analytical contacts trigger stick-slip gradient spikes. Outside massive fixed-surface simulation, learned models, even grey-box rigid-body hybrids, instead suffer gradient exploitation: policies score high in imagination yet collapse in execution. A key structural cause is the unactuated floating base, whose momentum changes only via gravity and ground contacts. Because black-box networks and existing grey-box hybrids decouple base forces from supporting limbs, gradients outside visited states invent virtual…
+
+---
+
+### [LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning](https://arxiv.org/abs/2612.30223v1)
+
+- **arXiv**: `2612.30223v1`  |  **提交日期**: 2026-12-18
+- **作者**: Jiageng Liu, Nirav Savaliya, Faizan Siddiqui, Sahith Reddy Chada, Enna Sachdeva
+
+A video can show every object in a question yet omit the viewpoint needed to answer it. LSM-VLM combines a long-term scene graph with a short-term bird's-eye-view map for 3D spatial reasoning. A vision-language model selects a target node in the graph. If the video covers the target pose, the system retrieves a frame. Otherwise, a world model generates views along a path planned on the map. To limit the effect of hallucinations, we update map cells using geometric confidence and admit objects to the graph only when the map supports them. Reusing observed views reduces world-model calls from…
+
+---
+
+### [Dexterous In-Hand Reorientation via Proprioceptive World Action Model](https://arxiv.org/abs/2612.30207v1)
+
+- **arXiv**: `2612.30207v1`  |  **提交日期**: 2026-12-18
+- **作者**: Zitong Feng, Jiayi Chen, Jiangran Lyu, Li Yi, He Wang
+
+Dexterous in-hand reorientation requires coordinated manipulation under complex hand-object interactions and accurate estimation of object orientation. Reorientation about different commanded rotation axes further increases the complexity of dexterous manipulation. Meanwhile, obtaining reliable object poses remains challenging in real-world scenarios. Vision-based pose estimation approaches are vulnerable to variations in illumination, object occlusions, and ambiguities caused by highly symmetric objects, limiting their robustness for dexterous manipulation. To address these challenges, we…
+
+---
+
+### [Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction](https://arxiv.org/abs/2612.30000v1)
+
+- **arXiv**: `2612.30000v1`  |  **提交日期**: 2026-12-18
+- **作者**: Junyi Ma, Haoran Yang, Guanzhong Sun, Yuchen Xie, Erhang Zhang, Chenyang Xu et al.
+
+Predicting human hand trajectories in egocentric views is crucial for mixed reality and human-robot collaboration. It enables autonomous systems to anticipate human intent and support timely interaction. However, this task remains challenging in dynamic interaction scenes, where moving objects and flexible hand adjustments introduce complex interaction dynamics. World models offer a promising way to address this challenge by modeling and predicting future world states beyond hand positions. Nonetheless, pronounced motion blur from fast hand-object motion and rapid viewpoint changes disturbs…
+
+---
+
+### [Masked Video-Action Prediction](https://arxiv.org/abs/2612.29977v1)
+
+- **arXiv**: `2612.29977v1`  |  **提交日期**: 2026-12-18
+- **作者**: Zihan Jin, Dongze Ye, Shawn Li, Yuehan Qin, Defu Cao, Yue Zhao
+
+Actions are not merely conditions of a world model; they are part of the world being modeled. Today's latent world models learn a single mapping: given the current frame and an action, predict the next frame. Inferring the action behind a transition then needs a separate inverse dynamics model, and planning needs a policy head or thousands of sampled rollouts. We introduce the Video-Action Joint Predictor (VAJP), which writes a trajectory as one interleaved sequence of frames and actions and trains a single bidirectional Transformer to fill in whatever is masked. Masking the future gives…
+
+---
+
+### [CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting](https://arxiv.org/abs/2612.29959v1)
+
+- **arXiv**: `2612.29959v1`  |  **提交日期**: 2026-12-18
+- **作者**: Jingliang He, Xiongwei Zhao, Hanye Li, Jinwen Xie, Zihao Zhang, Baiyu Pan et al.
+
+Occupancy world models (OWMs) forecast future 3D semantic occupancy grids over time by propagating latent states from an ego vehicle's observation history. However, ego-only forecasting is fundamentally observation-bounded: occluded or out-of-range scene elements cannot be reliably predicted even when they are visible to neighboring connected automated vehicles (CAVs). To address this gap, we propose CoWM-Forecast, a collaborative occupancy world model for communication-constrained 4D occupancy forecasting. CoTokenizer compresses dense semantic occupancy grids into discrete bird's-eye-view…
+
+---
+
+### [ForgeLM: a solver-grounded language model for steel frame design](https://arxiv.org/abs/2612.29850v1)
+
+- **arXiv**: `2612.29850v1`  |  **提交日期**: 2026-12-18
+- **作者**: Mingyu Li, Ruda Zhang
+
+Language-model design agents can return a structural design that fails the code check with no sign that it does. Borrowing the world-model idea from model-based reinforcement learning, we fine-tune an 8B language model on finite-element results to predict, before any analysis, whether a planar steel frame under one load combination passes the code check, which provisions it fails and which member governs. We test this checker in two roles on a benchmark of 479 problems over four design tasks, which will be released with the finite-element engine. As a reviewer of a general-purpose language…
+
+---
+
 ## 📅 2026-12-18
 
 ### [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444v1)
