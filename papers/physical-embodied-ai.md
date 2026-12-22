@@ -2,6 +2,116 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-22
+
+### [FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation](https://arxiv.org/abs/2612.34800v1)
+
+- **arXiv**: `2612.34800v1`  |  **提交日期**: 2026-12-21
+- **作者**: Enze Zhu, Xiaoxuan Liu, Zhan Chen, Xuyang Li, Peirong Zhang, Yihao Zhao et al.
+
+Zero-Shot Object Navigation (ZSON) requires embodied agents to locate goal objects in unfamiliar environments without task-specific training. Existing Large-Model-based (LM-based) ZSON methods can incorporate high-level understanding through commonsense reasoning, but their accuracy gains and practical utility are often offset by high latency. To reconcile this long-standing conflict, we propose FS-Nav, a Fast-Slow dual-system Navigation framework inspired by the dual-process theory of human cognition. This framework decouples the ZSON process into two parallel systems: a fast System 1 for…
+
+---
+
+### [RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects](https://arxiv.org/abs/2612.34728v1)
+
+- **arXiv**: `2612.34728v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yuxin Yao, Ruining Li, Hirokatsu Kataoka, Joan Lasenby, Shangzhe Wu
+
+Reconstructing real-world articulated 3D objects is essential for robotics simulation, virtual reality, and embodied agents. Recent works generate articulated objects from single or multiple images with either 3D generative models or coding agents. However, faithful reconstruction requires recovering the observed object with its correct 3D extent together with its functional parts, and neither approach achieves both. To bridge this gap between generation and reconstruction, we introduce RealArt, a model that takes an image, a partial point cloud from the same view, and a target kinematic…
+
+---
+
+### [Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](https://arxiv.org/abs/2612.34431v1)
+
+- **arXiv**: `2612.34431v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yongzheng Lai, Tao Wang, Kaiyuan Liu, Hengyu Zhang, Daoguo Dong
+
+We present Unisis, an open-source platform for coding agents and robotics researchers working across simulation, rendering, scene synthesis, learning, validation, and deployment. A robotics pipeline can run to completion while recording actions that the environment never received or evaluating a scene whose movable objects were frozen during repair. Unisis makes these errors observable through a shared Python API, a JSON command line, and five domain skills. It checks scene repairs against physical constraints, separates visualization from physics observations, and records commands after…
+
+---
+
+### [ReSegMap: Online Zero-Shot 3D Instance Segmentation with Continual Correction in Evolving Scenes](https://arxiv.org/abs/2612.34265v1)
+
+- **arXiv**: `2612.34265v1`  |  **提交日期**: 2026-12-21
+- **作者**: Bo Feng, Xinyang Zhu, Yuanyang Zhang, Jianbo Mei, Li Yao
+
+Online zero-shot 3D instance segmentation enables embodied agents to build instance maps from RGB-D streams without category-specific 3D training. However, existing methods mainly accumulate observations, allowing errors from noisy or incomplete 2D masks to persist and propagate as incorrect instance associations and fragmented or mixed regions. They also leave outdated geometry when objects change outside the camera's field of view. Therefore, we present ReSegMap, an online zero-shot framework that continually corrects instance structures and scene geometry. ReSegMap combines an explicit…
+
+---
+
+### [Distilling World Understanding from Video Generators for Robot Control](https://arxiv.org/abs/2612.34092v1)
+
+- **arXiv**: `2612.34092v1`  |  **提交日期**: 2026-12-21
+- **作者**: Zhijing Cheng, Xuancheng Zhang, Jizhe Wang, Qianying Tang, Xuetao Liu, Yu Liu et al.
+
+Video generation models have shown promising results in robot control through future scene generation supported by their implicit understanding of the physical world. However, generating realistic textures does not guarantee an accurate representation of physical properties such as depth and motion, which are important for robot control. To leverage Knowledge for Robot control from the implicit Understanding in video Generators, we propose KRUG, a two-stage framework based on generation as understanding. To activate this implicit world understanding, we apply multimodal instruction tuning to…
+
+---
+
+### [EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004v1)
+
+- **arXiv**: `2612.34004v1`  |  **提交日期**: 2026-12-21
+- **作者**: Heqing Yang, Yang Yi, Zitong Bai, Xuanyu Yin, Fengjiao Chen, Zhe Tang et al.
+
+Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived…
+
+---
+
+### [Where Thought Meets the World: Anatomy of Embodied Agent Harnesses](https://arxiv.org/abs/2612.33998v1)
+
+- **arXiv**: `2612.33998v1`  |  **提交日期**: 2026-12-21
+- **作者**: Runyang Xia, Ziyi Zhang, Zihan Zhang, Linan Yue, Huirui Xu, Can Xie et al.
+
+Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the…
+
+---
+
+### [ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs](https://arxiv.org/abs/2612.33100v1)
+
+- **arXiv**: `2612.33100v1`  |  **提交日期**: 2026-12-20
+- **作者**: Yi-Hua Huang, Yuting He, Ziyi Yang, Mingxian Lin, Zi-Xin Zou, Yan-Pei Cao et al.
+
+Robot policies need varied indoor worlds for training and unfamiliar layouts for testing. For a kitchen retrieval task, each new layout must still have doors that open and shelves that hold graspable objects. The cost and time of building each world limit the range of settings a policy can encounter. To control scene-authoring costs, ScenePress supports lightweight language models through either low-cost APIs or self-hosted open-weight deployments. Both use the same harness to turn prompts into simulation-ready indoor scenes. The model chooses the furnishings and describes their appearance,…
+
+---
+
+### [NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents](https://arxiv.org/abs/2612.32773v1)
+
+- **arXiv**: `2612.32773v1`  |  **提交日期**: 2026-12-20
+- **作者**: Wonje Choi, Jooyoung Kim, Sera Choi, Younguk Song, Honguk Woo
+
+Lifelong learning in embodied agents requires continually building an understanding of the environment and turning that understanding into effective behavior, allowing experience from past tasks to improve future performance. We introduce Neurosymbolic Knowledge Compilation (NeSyKC), a lifelong learning framework for embodied agents in open-ended environments. NeSyKC maintains reusable knowledge in two forms: declarative knowledge that describes interactions with the environment and procedural knowledge that encodes learned ways of acting. It continually expands and refines declarative…
+
+---
+
+### [VibeArena: Self-Evolving Executable Worlds for Embodied Agents](https://arxiv.org/abs/2612.32424v1)
+
+- **arXiv**: `2612.32424v1`  |  **提交日期**: 2026-12-19
+- **作者**: Dongli Wu, Hongye Hou, Yi Rong, Tongyan Hua, Jing OU, Zhuoxiao Li et al.
+
+We present VibeArena, which builds executable 3D worlds in code and improves construction knowledge and agent harness policies using construction and execution experience. The challenge is to reuse successful builds and repairs while preserving relations between object mechanisms and spatial context. Therefore, VibeArena links scene layout, object geometry, articulation, physical properties, and tasks in a shared world program that coordinates multiple agents. Hierarchical intermediate representations carry interaction constraints into code-based object generation, while execution feedback…
+
+---
+
+### [MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.32280v1)
+
+- **arXiv**: `2612.32280v1`  |  **提交日期**: 2026-12-19
+- **作者**: Zhouyingcheng Liao, Kaiyang Ji, Boran Wang, Jiting Liu, Zhen Yuan, Jun Ma et al.
+
+Learning from human behavior is a scalable route toward dexterous, general-purpose embodied intelligence. However, turning human demonstrations into cross-embodiment robot policies requires capturing the full human-object-scene interaction in a unified metric frame and transferring it across morphologies, which remains challenging with a portable, marker-free setup. We present MiroHOI, a portable, low-cost human-to-robot system that closes this gap built from exocentric stereo cameras and one egocentric stereo camera. Our visual calibration ties the cameras into a single metric world frame…
+
+---
+
+### [Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities](https://arxiv.org/abs/2612.31897v1)
+
+- **arXiv**: `2612.31897v1`  |  **提交日期**: 2026-12-19
+- **作者**: Justin Baird, Jackie Tan, Richard Savery
+
+Brain-robot interfaces (BRIs) for persons with severe motor impairments have historically been constrained by the mismatch between the high-dimensional control requirements of robotic systems and the low-bandwidth signals obtainable from non-invasive electroencephalography (EEG). This paper introduces Synthaesthetic BCI, a framework unifying lightweight neural sensing, shared autonomy robotics, generative AI, and robotic artistic execution into a single expressive human-machine system. Building upon a multi-year embodied AI and robotic art research program, the proposed framework extends…
+
+---
+
 ## 📅 2026-12-21
 
 ### [WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215v1)

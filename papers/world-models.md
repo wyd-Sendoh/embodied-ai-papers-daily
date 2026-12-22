@@ -2,6 +2,242 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-22
+
+### [Formal Theorem Proving with Lean World Models](https://arxiv.org/abs/2612.34760v1)
+
+- **arXiv**: `2612.34760v1`  |  **提交日期**: 2026-12-21
+- **作者**: Lazar Milikic, Etienne Bamas, Vladyslav Shashkov, Rares-Darius Buhai, Radu Vintan, Ola Svensson et al.
+
+Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean proofs. We propose to train a \emph{Lean world model}, where the prover predicts Lean's goal states and error messages alongside its proof steps, learning explicit \emph{Lean-level reasoning} from Lean's feedback rather than from a large LLM teacher. Because it predicts errors, it can repair a proof…
+
+---
+
+### [Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model](https://arxiv.org/abs/2612.34746v1)
+
+- **arXiv**: `2612.34746v1`  |  **提交日期**: 2026-12-21
+- **作者**: Zihao Wang, Chuanyi Zhang, Wenxin Fang, Junming Zhang
+
+Recent third-person imitation methods for multi-stage robot manipulation often rely on paired demonstrator and robot data, which are costly to collect for each new demonstrator and camera. While a multimodal large language model (MLLM) can generate a language plan from the demonstration video without such data, the plan lacks the precise positions needed to distinguish similar objects and to determine where each object is placed. To address both of these limitations, we propose the Semantic-Stage Bridged World Model (SSB-WM), a framework that imitates a task from a single demonstration video…
+
+---
+
+### [Do World Models Help Vision Language Models Anticipate Driving Risks](https://arxiv.org/abs/2612.34715v1)
+
+- **arXiv**: `2612.34715v1`  |  **提交日期**: 2026-12-21
+- **作者**: Han Qi, Wenhao Ding, Shuhong Zheng, Chaowei Xiao, Xinshuo Weng, Boris Ivanovic et al.
+
+Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We investigate whether combining these capabilities improves driving safety assessment and which predictive representations are most useful. Our study covers a broad range of WMs, including generative, like Cosmos Predict and Vista, and representation-predictive models, such as VJEPA-2. In our…
+
+---
+
+### [Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation](https://arxiv.org/abs/2612.34622v1)
+
+- **arXiv**: `2612.34622v1`  |  **提交日期**: 2026-12-21
+- **作者**:  HyWorld Team
+
+We introduce \textbf{Hy-World 3}, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate…
+
+---
+
+### [MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation](https://arxiv.org/abs/2612.34555v1)
+
+- **arXiv**: `2612.34555v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yi Lu, Tianyu Xiong, Qiu Shen, Xun Cao
+
+Monocular video-driven humanoid imitation typically chains human pose estimation, motion retargeting, and motion tracking. Because the first two stages optimize separate objectives open-loop and only the tracker observes robot execution, estimation and retargeting errors compound along the chain and cap physical stability, while multi-frame optimization over future video adds seconds of latency. We propose MirrorMan, an end-to-end framework that closes the loop over the entire video-to-action chain under one system-level objective -- the consistency between executed robot motion and the true…
+
+---
+
+### [Bidirectional Latent World Models](https://arxiv.org/abs/2612.34388v1)
+
+- **arXiv**: `2612.34388v1`  |  **提交日期**: 2026-12-21
+- **作者**: Filipe Laitenberger, Patrick Haller, Alan Akbik
+
+Latent world models plan by imagining the future from the current observation, a search that becomes unreliable when the goal lies far away. We introduce ReWorldModel, a joint-embedding predictive world model that learns the dynamics of an environment in both directions of time and uses both directions to plan. ReWorldModel (1) trains a single predictor to predict the next latent from the current one and the previous latent from the next one, and (2) plans with subgoals that it generates itself by rolling out actions backward from the (given or imagined) goal. This planner requires neither…
+
+---
+
+### [Moonwalk: Recursive Backward Suffix Grafting in a Frozen Visual World Model](https://arxiv.org/abs/2612.34362v1)
+
+- **arXiv**: `2612.34362v1`  |  **提交日期**: 2026-12-21
+- **作者**: Zeev Hananis, Guy Nachshon, Gil Zorenstein
+
+With a limited budget of model calls per MPC round, forward search in visual world models can miss goal-reaching actions as the planning horizon grows. Searching backward from the goal suggests how to finish, but errors accumulate over backward steps. We show that an imperfect backward predictor (20.12M parameters in a 26.52M-parameter auxiliary stack) improves planning under a fixed call budget. Moonwalk grows a backward tree from the goal to propose short action suffixes and uses latent proximity to shortlist attachment points in an independent forward tree. Within a verification budget,…
+
+---
+
+### [KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models](https://arxiv.org/abs/2612.34143v1)
+
+- **arXiv**: `2612.34143v1`  |  **提交日期**: 2026-12-21
+- **作者**: Quanhui Tang, Daiguo Zhou, Peng Zhang, Fei Wang, Jian Luan, Siyu Zhu
+
+Video world models require precise, disentangled 3D control over both camera ego-motion and dynamic foreground objects. However, existing 3D-aware frameworks typically represent each object as a single monolithic proxy, leaving fine-grained articulated motion to the generative prior, while point-based and parametric alternatives either lack compact part-level handles or remain restricted to specific categories. We introduce KinePart, a video world model for part-level 4D control that jointly directs camera trajectories and articulated part dynamics from a reference image. At the core of our…
+
+---
+
+### [WorldState: Scalable Implicit Memory for Interactive Video World Models](https://arxiv.org/abs/2612.34122v1)
+
+- **arXiv**: `2612.34122v1`  |  **提交日期**: 2026-12-21
+- **作者**: Wenbo Nie, Xuanyang Zhang, Lehan He, Wei Cheng, Xianfang Zeng, Gang Yu et al.
+
+Interactive video world models generate videos conditioned on user inputs and camera movements. Long-horizon interaction requires these models to preserve previously generated environments and recover historically consistent content during spatial revisits. Explicit memories either require growing storage and retrieval or rely on potentially inaccurate geometric estimates. Recurrent linear memory offers a compact alternative but suffers from imbalanced frame-wise updates and fixed capacity: spatial normalization weakens erasure relative to writing, while a single state cannot scale with video…
+
+---
+
+### [Experience Prompting: In-context Adaptation to Object Physics in Video Models](https://arxiv.org/abs/2612.34022v1)
+
+- **arXiv**: `2612.34022v1`  |  **提交日期**: 2026-12-21
+- **作者**: Zitian Tang, Jerry Xia, Yinghua Zhou, Evan Luo, Maria Yan Ma, Adwith Mukherjee et al.
+
+Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the objects at hand and the physical properties it reveals. We introduce in-context adaptation to object physics, a new task in which a video model must base its predictions on observed physical behavior. Given one or more reference videos showing how objects respond to physical interactions, the model generates videos of the…
+
+---
+
+### [MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning](https://arxiv.org/abs/2612.33778v1)
+
+- **arXiv**: `2612.33778v1`  |  **提交日期**: 2026-12-21
+- **作者**: Md Rifat Ur Rahman, Md Abtahi Majeed Chowdhury
+
+Choosing a cancer treatment means comparing how a tumor would evolve under each option, yet a retrospective cohort records only one treatment and one follow-up scan per patient. Medical world models tackle this by generating treatment-conditioned follow-up images and scoring them for outcome, but current models rely on multi-step diffusion, so each simulated follow-up costs tens to hundreds of network evaluations, limiting how many treatments a planner can try. We present MedDriftWM, an action-conditioned 3D medical world model trained with generative modeling via drifting, which simulates a…
+
+---
+
+### [An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys](https://arxiv.org/abs/2612.33459v1)
+
+- **arXiv**: `2612.33459v1`  |  **提交日期**: 2026-12-20
+- **作者**: Chaohua Liang, Jun Matsushima
+
+An autoregressive world model for predicting the multiyear evolution of subsurface CO2 storage systems is developed and evaluated. The proposed framework learns the spatiotemporal dynamics of multiphase flow from physically consistent reservoir simulations, enabling autonomous prediction of evolving subsurface states between two observations without repeatedly solving the governing flow equations. The model is trained on 35 numerical realizations of a geologically layered, Sleipner-inspired CO2 storage system and predicts the evolution of gas saturation, pressure and gas-phase CO2 density on…
+
+---
+
+### [ALWM: Accessible Latent World Modeling for Video Event Prediction](https://arxiv.org/abs/2612.32982v1)
+
+- **arXiv**: `2612.32982v1`  |  **提交日期**: 2026-12-20
+- **作者**: Daiqing Wu, Junqiao Wang, Yuman Wang, Junjie Ke, Runhao Zeng, Guiguang Ding et al.
+
+Video event prediction requires models to infer future events from observed video contexts, demanding internal world representations that support anticipation beyond basic perception. Existing approaches express these representations through textual descriptions or synthesized visual futures, but the former may omit predictive visual cues, while the latter incurs the cost of reconstructing incidental appearance details. Latent-space reasoning offers a compact alternative, yet accompanying textual context can overshadow latent states, risking a functional collapse back into language-space…
+
+---
+
+### [Mind the Space: Benchmarking Spatial State Evolution in Video World Models](https://arxiv.org/abs/2612.32905v1)
+
+- **arXiv**: `2612.32905v1`  |  **提交日期**: 2026-12-20
+- **作者**: Xinyun Liu, Mingyang Wu, Yi Nian, Siyuan Yang, Fangzhou Lin, Zhengzhong Tu
+
+A generated video can depict the requested action while failing to realize its spatial consequences. We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. Its 337 curated cases pair image-to-video (I2V) and text-to-video (T2V) formulations across scene, view, and coupled motion. Case-specific rubrics assess initial-state fidelity, instruction execution, consequence prediction, temporal consistency, and endpoint completion. We evaluate nine I2V and eight T2V…
+
+---
+
+### [Code2Anything: Agent Harness and World Model Co-Evolution](https://arxiv.org/abs/2612.32888v1)
+
+- **arXiv**: `2612.32888v1`  |  **提交日期**: 2026-12-20
+- **作者**: Ziyang Xu, Wei Wu, Zeyu Zhang, Ling Shao, Hao Tang
+
+When observations diverge from predictions, an agent must determine what to revise in its world model or in the procedures that govern how it observes and acts. In Code2Anything, we examine how executable world models and agent harnesses co-evolve through successive rounds of interaction and revision. Executable code can predict state transitions, construct environments, and generate observations. Agent harnesses use these capabilities to plan actions, execute them, and collect feedback. Retained changes to the world model guide later actions, while retained changes to the harness shape the…
+
+---
+
+### [ChangeJEPA: Learning and Planning in the Space of Changes](https://arxiv.org/abs/2612.32781v1)
+
+- **arXiv**: `2612.32781v1`  |  **提交日期**: 2026-12-20
+- **作者**: Liang Yao, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen, Chuanyi Zhang et al.
+
+A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on…
+
+---
+
+### [How World Models Misjudge Actions: A Case Study of LeWM](https://arxiv.org/abs/2612.32755v1)
+
+- **arXiv**: `2612.32755v1`  |  **提交日期**: 2026-12-20
+- **作者**: Yingjie Lei
+
+World models guide planning by comparing predicted action consequences, yet the distinctions they make need not match those that matter for execution. We study this mismatch in LeWorldModel (LeWM) across Reacher, TwoRoom, Cube, and PushT through matched candidate executions and controlled interventions on physical states, commands, scoring, and output formation. Across all four tasks, realized-endpoint scoring ranks candidates better than predicted-endpoint scoring, and interventions reveal mismatches in both directions. Cube's action encoder nearly ignores differences that move the object,…
+
+---
+
+### [Minimally Intrusive Distribution Regularization for End-to-End Latent World Models](https://arxiv.org/abs/2612.32733v1)
+
+- **arXiv**: `2612.32733v1`  |  **提交日期**: 2026-12-20
+- **作者**: Zhongliang Yu, Xiqiao Zhao
+
+End-to-end latent world models learn forward environment dynamics directly from raw pixels without decoders, rewards, or frozen vision backbones, enabling robotic planning and control. Without explicit regularization, however, joint encoder-predictor training collapses to trivial constant embeddings, so end-to-end world models typically rely on distribution regularization to prevent collapse. Because a distribution regularizer carries no dynamics semantics, this creates a fundamental conflict with forward prediction: weak constraints fail to prevent collapse, whereas overly strong constraints…
+
+---
+
+### [SlotWorld: A Fast Object-Centric World Model for Robot Learning](https://arxiv.org/abs/2612.32619v1)
+
+- **arXiv**: `2612.32619v1`  |  **提交日期**: 2026-12-19
+- **作者**: Liangguang Zhou, Charles Cheng Ji, Tianxing Zhou, Lerrel Pinto, Nicklas Hansen, Irmak Guzey
+
+World models let robots plan and learn policies without costly trials on real hardware. Existing world models typically learn dynamics on top of a frozen visual representation that was never trained to be predictable, and are either too slow for policy learning or inaccurate over long horizons. We present SlotWorld, a world model that represents every frame with a few object slots and learns them jointly with their action-conditioned dynamics, predicting hundreds of steps from a single frame. This small object-centric state makes its rollouts up to two orders of magnitude faster than prior…
+
+---
+
+### [Tactile World Models for Robotic Grasping and Manipulation](https://arxiv.org/abs/2612.32297v1)
+
+- **arXiv**: `2612.32297v1`  |  **提交日期**: 2026-12-19
+- **作者**: Mohsen Kaboli
+
+The value of a tactile world model lies in its ability to anticipate the physical consequences of an action while those consequences can still be altered. This review examines action-conditioned contact prediction in robotic grasping and manipulation, relating the prediction problem to mechanical observability, interactive estimation, sensor dynamics and feedback control. Unlike a tactile representation or a reactive contact estimator, a world model must describe how contact evolves under an intended interaction. Its prediction accuracy, however, does not establish a corresponding improvement…
+
+---
+
+### [Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation](https://arxiv.org/abs/2612.32233v1)
+
+- **arXiv**: `2612.32233v1`  |  **提交日期**: 2026-12-19
+- **作者**: Mohsen Kaboli
+
+Robust robotic grasping and manipulation in unstructured environments require more than passive perception of object geometry. While vision provides global information about objects and their surroundings, physical properties such as friction, compliance, mass distribution and contact dynamics often become observable only through purposeful physical interaction. This chapter presents a comprehensive perspective on embodied visuo-tactile intelligence, encompassing tactile sensing technologies, tactile signal processing, multimodal perception, geometric reconstruction, pose estimation,…
+
+---
+
+### [ORBIT: On-Manifold Bayesian Rollout Inference and Planning for World Models](https://arxiv.org/abs/2612.32033v1)
+
+- **arXiv**: `2612.32033v1`  |  **提交日期**: 2026-12-19
+- **作者**: Swapnil Parekh
+
+Physical world models that adapt instantaneously when hidden physical parameters shift at deployment are essential for reliable simulation, model-based control, and future imagined reinforcement learning. Yet under unfamiliar friction, mass, joint damping, or restitution, standard test-time calibration breaks down: averaging physics embeddings and running test-time gradients both degrade accuracy and fail under mismatched clips. Across four 2D/3D domains and three world-model architectures, mechanistic diagnostics and manifold-projection tests uncover the practical consequences of two…
+
+---
+
+### [I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation](https://arxiv.org/abs/2612.31969v1)
+
+- **arXiv**: `2612.31969v1`  |  **提交日期**: 2026-12-19
+- **作者**: Shivani Kamtikar, Ninad Khargonkar, Joao Marcos Correia Marques, Aditya Mehrotra, Mudit Agrawal, Harpreet Sawhney
+
+In contact-rich manipulation, forces and torques are the fundamental drivers of contact dynamics, dictating how objects move and react to manipulation. Yet most world models today forgo the grounding that comes from predicting plausible force/torque (F/T) traces alongside their predicted robot trajectories. Addressing this gap, we present a Bin Dynamics Model, BDM, for robotic bin stowing via different space-creating sweep motions. Conditioned solely on pre-contact information (an RGB-D image, item segmentation, and the planned blade sweep), a single flow-matching velocity field jointly…
+
+---
+
+### [HistoDelta: Forecasting Serial Histology by Learning Only What Changes](https://arxiv.org/abs/2612.31846v1)
+
+- **arXiv**: `2612.31846v1`  |  **提交日期**: 2026-12-19
+- **作者**: Yu-Fan Lin, Chia-Yen Lee, Yixiang Wang, Chih-Chung Hsu, Yi-Chen Yeh, Lalit K. Mestha et al.
+
+Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test…
+
+---
+
+### [GIRO: Robust Reinforcement Learning with Generative Model Induced Uncertainty Set](https://arxiv.org/abs/2612.31814v1)
+
+- **arXiv**: `2612.31814v1`  |  **提交日期**: 2026-12-19
+- **作者**: Zilong Deng, Alvaro Velasquez, Shaofeng Zou
+
+Offline model-based reinforcement learning uses learned transition dynamics to generate training experience, but policies optimized against an estimated model may exploit its errors and fail under distribution shift. We introduce GIRO, a distributionally robust RL method that defines an uncertainty set of generative transition models through a training-loss budget. Because shared model parameters couple transitions across state-action pairs, the resulting set is generally non-rectangular, making robust policy evaluation challenging. GIRO alternates adversarial model updates with robust policy…
+
+---
+
+### [CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading](https://arxiv.org/abs/2612.31771v1)
+
+- **arXiv**: `2612.31771v1`  |  **提交日期**: 2026-12-19
+- **作者**: Yangming Zhang, Siyi Wu, Yuanbin Man, Miao Yin
+
+Robotic world models support planning by predicting how a scene will change as a robot acts. A longer attention window lets the model use earlier observations to keep its predictions consistent over time. It also requires a larger key-value (KV) cache. Offloading older KV states to host memory saves GPU memory, but fetching them only after each layer computes its attention query can stall generation. We introduce CadenceKV, a training-free framework for predictive KV offloading in autoregressive video diffusion. Its multi-timescale predictor uses attention scores from the preceding chunk to…
+
+---
+
 ## 📅 2026-12-21
 
 ### [Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges](https://arxiv.org/abs/2612.31362v1)

@@ -2,6 +2,89 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-22
+
+### [Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation](https://arxiv.org/abs/2612.34667v1)
+
+- **arXiv**: `2612.34667v1`  |  **提交日期**: 2026-12-21
+- **作者**: Xiangzhu Kong, Shaokun Wang, Peng Zhang, Yiming Nie, Weili Guan
+
+Vision-and-language navigation (VLN) requires agents to ground language instructions in visual observations and make sequential navigation decisions in unseen environments. However, generalization across diverse scenes, instruction styles, and tasks, as well as sim-to-real transfer, remains challenging. We therefore propose FLARE-Nav, a Frequency-Guided Learning and Action REfinement method for General VLN, and evaluate it across these four dimensions. First, to improve spatial understanding for generalization, we introduce an \textbf{angular low-frequency spatial representation} of panoramic…
+
+---
+
+### [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071v1)
+
+- **arXiv**: `2612.34071v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yongwei Chen, Zexin He, Zhi Hou, Xingang Pan
+
+Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified…
+
+---
+
+### [RITE: Reference Interrupts for Time-Critical Evasion in Humanoids](https://arxiv.org/abs/2612.33269v1)
+
+- **arXiv**: `2612.33269v1`  |  **提交日期**: 2026-12-20
+- **作者**: Rui Song, Shuyang Shi, Zheyan Xu, Tianshu Wu, Tianxiang Gui, Jingya Wang et al.
+
+Animals can interrupt ongoing activity with an innate protective reflex when danger appears. A humanoid facing an incoming threat must detect it, choose an escape, and move clear within the available warning time, while making protection reusable across ongoing tasks without retraining task policies or whole-body controllers. We propose Reference Interrupts for Time-Critical Evasion (RITE), a reflex layer between a high-level task source and a frozen whole-body tracker. RITE predicts contact from head-mounted depth, gives a protective motion temporary priority independently of task updates,…
+
+---
+
+### [Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation](https://arxiv.org/abs/2612.33252v1)
+
+- **arXiv**: `2612.33252v1`  |  **提交日期**: 2026-12-20
+- **作者**: Constant Roux, Mathias Gatineau, Vincent Bonnet, Thomas Flayols, Olivier Stasse, Philippe Souères
+
+Humanoid policies are often trained with the manufacturer's (CAD) model, which differs from the robot. Classical exciting trajectories fix the duration and optimize a global criterion. We instead bound the accuracy and the coupling of each parameter, and the duration becomes the result. We minimize it by column generation over brief collision-free minimum-time motions. The certificate is checked before the experiment, for a rigid model and a reference noise. On a simulated Unitree H1-2, certified trajectories last 74 s for an arm and 24 s for the legs, at most half as long as literature…
+
+---
+
+### [Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation](https://arxiv.org/abs/2612.32909v1)
+
+- **arXiv**: `2612.32909v1`  |  **提交日期**: 2026-12-20
+- **作者**: Yu Chan, Shao-Xiang Yuan, Wen-Ai Ho, Chen-Yu Lin, Shao-Hua Sun
+
+Frontier agents can solve manipulation tasks without task-specific training, but their inference latency prevents them from handling moving objects. We introduce \ours{} (TSAF): a real-to-sim-to-real framework that distills frontier agents into real-time visuomotor policies for dynamic manipulation. Our key insight is that pausing the simulation while the agent reasons lets it demonstrate dynamic tasks regardless of its latency. From a short real-world recording without expert demonstrations, TSAF reconstructs the task in simulation, where the agent demonstrates it while deciding how long the…
+
+---
+
+### [WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control](https://arxiv.org/abs/2612.32725v1)
+
+- **arXiv**: `2612.32725v1`  |  **提交日期**: 2026-12-20
+- **作者**: Siheng Zhao, Toan Nguyen, Ting-Hsuan Chen, Louison Lu, Daniel Seita, Yue Wang
+
+Scaling autonomous self-improvement offers a path toward general-purpose humanoids whose capabilities continually expand through experience. Existing agentic frameworks developed primarily for robotic manipulation struggle to bridge the gap between agent reasoning and the real-time, high-dimensional demands of whole-body control. We introduce WBC-Agent, a framework for scaling humanoid self-improvement through open-ended exploration. A Skill Development Agent uses simulation feedback to develop and refine skill programs that selectively specify body-part goals, while a promptable whole-body…
+
+---
+
+### [DANCER: Learning Agile Visual Flight through Clutter](https://arxiv.org/abs/2612.32090v1)
+
+- **arXiv**: `2612.32090v1`  |  **提交日期**: 2026-12-19
+- **作者**: Xin Guan, Yuanli Feng, Shengyang Wang, Xian Wang, Fanxing Li, Chengcheng Zhao et al.
+
+Maintaining dynamically feasible high-speed flight with reliable obstacle avoidance remains challenging for vision-based quadrotor navigation under limited onboard sensing. We present DANCER, a single-stage differentiable reinforcement learning framework for agile flight in clutter. A multimodal context estimator jointly estimates velocity and infers latent context from state and depth-image histories, helping the actor mitigate local trapping under partial observability. To improve dynamic feasibility, a flatness-based regularizer incorporates thrust and body rate limits into point-mass…
+
+---
+
+### [Demystifying Cross-Domain Policy Adaptation with World Models](https://arxiv.org/abs/2612.31964v1)
+
+- **arXiv**: `2612.31964v1`  |  **提交日期**: 2026-12-19
+- **作者**: Chenyang Cao, Yifan Ruan, Ali Pesaranghader, Igor Gilitschenski, Nicholas Rhinehart
+
+Cross-domain policy adaptation seeks to reuse source-domain knowledge under dynamics shifts with limited target-domain interaction. Model-based methods address this problem by adapting source-pretrained world models, but we find that their apparent sample-efficiency advantage partly arises from value transfer: model-based methods often retain source-trained value functions, while model-free baselines learn critics from scratch. When we give model-free baselines the same source-trained critic, they initially adapt faster than their Dyna-style model-based counterparts. Our further analysis…
+
+---
+
+### [When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies](https://arxiv.org/abs/2612.31783v1)
+
+- **arXiv**: `2612.31783v1`  |  **提交日期**: 2026-12-19
+- **作者**: Yutong Zhang, Alessandro Roncone, Nikolaus Correll
+
+When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we show that the counter arm's weight holds at most 15 N m against the 57-115 N m the soles allow, and that its momentum only redistributes the disturbance in time. For a policy that partly anticipates the arm motion and also responds to the counter arm, we derive sufficient conditions for the counter…
+
+---
+
 ## 📅 2026-12-21
 
 ### [Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](https://arxiv.org/abs/2612.31359v1)

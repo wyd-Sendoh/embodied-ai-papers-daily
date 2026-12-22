@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-22
+
+### [Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots](https://arxiv.org/abs/2612.34182v1)
+
+- **arXiv**: `2612.34182v1`  |  **提交日期**: 2026-12-21
+- **作者**: Runze Zheng, Wei Zhu, Mitsuhiro Hayashibe
+
+Wheeled bipedal robots enable more agile and efficient loco-manipulation than purely legged robots. However, due to their inherently unstable dynamics, arm-induced dynamic coupling readily degrades both locomotion tracking accuracy and body stability. We propose counterfactual residual learning (CRL), a hierarchical whole-body control framework that augments existing nominal locomotion and manipulation controllers instead of training a full control stack end to end. The learned residual policy compensates for arm-induced dynamic coupling solely through wheel-torque corrections, leaving…
+
+---
+
+### [Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning](https://arxiv.org/abs/2612.33284v1)
+
+- **arXiv**: `2612.33284v1`  |  **提交日期**: 2026-12-20
+- **作者**: Fangcheng Jin, Yuqi Wang, Xiaoze Yuan, Guodong Yang, Zhengtao Zhang, En Li et al.
+
+GPU-parallel physics engines accelerate robot reinforcement learning by stepping thousands of environments in lockstep inside a single compiled execution graph. However, this design assumes a static scene topology and a fixed shared contact pool across all parallel worlds. When training spans heterogeneous scenes, such as variable-object clutter, articulated furniture, uneven terrain, or multiple robot morphologies, practitioners must either pad every world to the union of all objects, wasting memory and compute, or step separate simulator instances serially, sacrificing GPU concurrency. We…
+
+---
+
+### [Movens-Live: Humanoid Full-Duplex Interaction with Concurrent Speech and Whole-Body Motion](https://arxiv.org/abs/2612.33213v1)
+
+- **arXiv**: `2612.33213v1`  |  **提交日期**: 2026-12-20
+- **作者**: Tinghong Ye, Wendong Bu, Xinglei Pang, Zekai Li, Yujin Long, Zhiyuan Liu et al.
+
+Humanoid robots have shown significant promise for homes and public spaces, where they must keep understanding people while speaking and moving. However, current methods face critical limitations in such interaction, including reliance on pre-segmented instructions, deciding when to respond from speech alone, and a lack of motion continuity across interaction events. To address these challenges, we propose Movens-Live, an end-to-end humanoid full-duplex model that generates concurrent speech and whole-body motion from a continuous audiovisual stream. Specifically, we begin by designing shared…
+
+---
+
+### [Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation](https://arxiv.org/abs/2612.32859v1)
+
+- **arXiv**: `2612.32859v1`  |  **提交日期**: 2026-12-20
+- **作者**: Feifan Liu, Yongyan Wen, Peng Liu, Siyuan Li
+
+Whole-body loco-manipulation represents a core capability of embodied agents, particularly for humanoid robots across diverse real-world applications. Existing approaches that leverage human-object interaction (HOI) data as motion priors or references primarily rely on observed human and object motions, while physical object properties that are critical to manipulation, such as density, are typically not directly observable from the data. When object density varies, the control policy must adapt to the resulting interaction dynamics, while the original HOI reference may become incompatible…
+
+---
+
+### ["Iron Buddies": Embedding, Resisting, and Extending Robot Imaginaries at China's Spring Festival Gala](https://arxiv.org/abs/2612.31958v1)
+
+- **arXiv**: `2612.31958v1`  |  **提交日期**: 2026-12-19
+- **作者**: Jiangen He, Jiaying 'Lizzy' Liu, Wanqi Zhang
+
+China's Spring Festival Gala in 2025 and 2026, a nationally televised variety show, presents a state-sponsored vision of humanoid robots in three roles, as symbols of national capability, household workers, and family companions. Prior work investigates Chinese sociotechnical imaginaries from official texts but says less about how audiences interpret such visions on screen. We examine three layers of public response to all four acts featuring full-size humanoid robots in the 2025 and 2026 Galas. On Bilibili, a Chinese video platform, we collected 18,147 danmu (messages overlaid on specific…
+
+---
+
 ## 📅 2026-12-21
 
 ### [From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids](https://arxiv.org/abs/2612.29852v1)

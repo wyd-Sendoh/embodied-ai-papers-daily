@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-22
+
+### [GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion](https://arxiv.org/abs/2612.34551v1)
+
+- **arXiv**: `2612.34551v1`  |  **提交日期**: 2026-12-21
+- **作者**: Mohsen Omidi, Bryan Duggan, Maria Chiara Leva, Brian Vaughan
+
+Safe quadruped locomotion on uncertain terrain requires online adaptation of stochastic exploration without driving the robot toward unsafe states. We present GWO-SVPIO, an STL-guided adaptive exploration framework that tunes the action-noise variance $σ^2$ applied around a fixed locomotion policy, using Signal Temporal Logic (STL) robustness as the fitness signal. A Grey Wolf Optimizer (GWO) provides a lightweight, gradient-free instantiation; the framework is optimizer-agnostic and drops onto existing sampling-based controllers without redesign. In simulation on the ANYmal-C quadruped…
+
+---
+
+### [Tell Me What You See: AR-enhanced Quadruped Load-Aware Transportation System](https://arxiv.org/abs/2612.33957v1)
+
+- **arXiv**: `2612.33957v1`  |  **提交日期**: 2026-12-21
+- **作者**: Qi Yin, Yuhai Wang, Xiaoli Zhang, Yang Ye, Yangming Shi
+
+Quadruped robots are promising solutions for payload transportation tasks. However, varying oversized payloads could dynamically change the robot's geometric boundary and challenge existing payload navigation methods that assume a fixed robot footprint. To address this challenge, we propose an AR-enhanced load-aware quadruped transportation system in which a novel load-aware navigation policy is trained through reinforcement learning that uses the estimated geometry to autonomously navigate with payloads of varying shapes and sizes. In addition, we integrate human input into the robot's…
+
+---
+
+### [ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning](https://arxiv.org/abs/2612.33888v1)
+
+- **arXiv**: `2612.33888v1`  |  **提交日期**: 2026-12-21
+- **作者**: Qi Yin, Meida Chen, Yangming Shi
+
+The construction industry is facing a severe labor shortage, and robotic automation systems are increasingly being deployed to support construction tasks. However, most existing robotic navigation systems in construction environments rely on manually designed modular pipelines, where each component is developed independently. Errors introduced by earlier modules are difficult to compensate for in subsequent modules, which ultimately degrades overall navigation performance. In this paper, we propose a perception-to-command end-to-end navigation framework for quadruped robots on complex…
+
+---
+
+### [SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints](https://arxiv.org/abs/2612.33859v1)
+
+- **arXiv**: `2612.33859v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yanlai Yan, Feng Zhu, Jiarui Lv, Haitao Yu, Zhichao Tian, Kaihong Chen et al.
+
+Wheel-legged survey robots can roll along paved roads and step across obstacles or between floors. Mapping these environments requires a continuous sensor trajectory through changes in wheel contact and shocks at touchdown. We introduce SmartPNT-WLR, a multisensor dataset comprising 17 mixedterrain surveys with 12.54 km of reference trajectories. A MID-360 LiDAR, two fisheye cameras, two onboard 96-channel LiDARs and IMUs record the scene and platform motion alongside measurements from all 12 leg joints and four driven wheels. Raw rover and base-station GNSS observations and separate handheld…
+
+---
+
 ## 📅 2026-12-21
 
 ### [Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains](https://arxiv.org/abs/2612.31010v1)
