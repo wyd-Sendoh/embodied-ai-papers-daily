@@ -2,6 +2,89 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-23
+
+### [BBM: Brain-Body Models for Real-Time Embodied Intelligence](https://arxiv.org/abs/2612.36600v1)
+
+- **arXiv**: `2612.36600v1`  |  **提交日期**: 2026-12-22
+- **作者**: Haoran Lv, Yongchang Yu, Manqin Wang, Chengjin Ni
+
+Autoregressive language models condition on a fixed input per turn and define no distribution over whether to act at a given moment. End-to-end embodied models couple cognition and motor control: action-space changes may require retraining, and running the full model on every observation slows response. We address both by organizing computation and learning by physical time scales: semantic decisions span sub-second to tens of seconds across devices, motor control needs millisecond, mechanism-specific feedback, and each receives learning signals at a different rate. We introduce the…
+
+---
+
+### [EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents](https://arxiv.org/abs/2612.36417v1)
+
+- **arXiv**: `2612.36417v1`  |  **提交日期**: 2026-12-22
+- **作者**: Kuofei Fang, Xinyi Che, Zheng Lian
+
+Social Proactive Intelligence (SPI) is the capacity of embodied agents to transcend mere task completion, enabling them to perceive nuanced social contexts and act in accordance with social conventions. However, most existing embodied agents fall short of truly understanding or proactively applying the social norms demanded by SPI. Drawing on Social Learning Theory, which posits that humans refine social competence through repeated trial-and-error and cumulative feedback, this iterative, experience-driven refinement makes Recursive Self-Improvement (RSI) a natural paradigm for SPI. To this…
+
+---
+
+### [Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents](https://arxiv.org/abs/2612.36183v1)
+
+- **arXiv**: `2612.36183v1`  |  **提交日期**: 2026-12-22
+- **作者**: Hongbo Jin, Junfu Pu, Zixiang Liu, Guangzhi Wang, Yiran Wang, Cheng Cheng et al.
+
+Supervising decision-time reasoning in embodied agents faces a fundamental information asymmetry: an offline annotator of a recorded demonstration observes the executed action and its outcome, whereas the acting policy must decide from pre-action context alone. In Minecraft, where agents coordinate first-person visual observations, interface cues, and interaction history over long horizons in a partially observed world, unrestricted retrospective annotation risks teaching rationales that presuppose future outcomes rather than observable decision cues. We present Minecraft-CoT, a framework and…
+
+---
+
+### [RoboVIF: Do Robots Follow What They Are Shown?](https://arxiv.org/abs/2612.35352v1)
+
+- **arXiv**: `2612.35352v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yuyang Liu, Xueguang Lyu, Yang Gao
+
+A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether that intent survives a change of scene. This calls for a benchmark that systematically varies both…
+
+---
+
+### [Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents](https://arxiv.org/abs/2612.35350v1)
+
+- **arXiv**: `2612.35350v1`  |  **提交日期**: 2026-12-21
+- **作者**: Congsheng Xu, Mingzhe Ye, Xiaoqian Wu, Zhihong Liu, Xiangcheng Liu, Chengrui Wu et al.
+
+Advances in foundation models show that embodied agents can move beyond tabletop manipulation to reason and act as a scene-level intelligence. Realizing this potential requires infrastructure that supports large-scale interaction with diverse environments and consistent evaluation across them. We present MoMaInf, a platform for building and running standardized simulation sandboxes for embodied agents. MoMaInf generates interactive scenes, transfers demonstrated skills across layouts, and automatically builds benchmarks from the interactions each scene supports. To increase throughput,…
+
+---
+
+### [STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models](https://arxiv.org/abs/2612.35226v1)
+
+- **arXiv**: `2612.35226v1`  |  **提交日期**: 2026-12-21
+- **作者**: Iván del Pino, Anaís Garrell, Alberto Sanfeliu
+
+Open-vocabulary 3D scene graphs enable rich semantic querying, yet while they excel in simulation, they remain fragile in physical deployments. Dense geometric-semantic fusion tightly couples open-set features with metric geometry, leaving representations vulnerable to real-world localization noise, depth artifacts, and segmentation errors. These unmodeled perturbations trigger cascading metric failures, such as depth smearing and entity duplications, compromising map reliability under non-ideal conditions. To address these limitations, we present Semantic Topological Object Retrieval and…
+
+---
+
+### [Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming](https://arxiv.org/abs/2612.35217v1)
+
+- **arXiv**: `2612.35217v1`  |  **提交日期**: 2026-12-21
+- **作者**: Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu
+
+Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human adversaries iteratively probe deployed robots during live tasks. In a two-week deployment, eight teams conducted 78 annotated adversarial trials across three embodiments: a desktop robot, a wheeled assistant, and a mobile manipulator. Testers elicited constraint violations in…
+
+---
+
+### [Measuring progress in embodied AI for autonomous scientific experimentation](https://arxiv.org/abs/2612.35038v1)
+
+- **arXiv**: `2612.35038v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, Jiahao Tang, Yixuan Ye et al.
+
+Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding…
+
+---
+
+### [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](https://arxiv.org/abs/2612.35034v1)
+
+- **arXiv**: `2612.35034v1`  |  **提交日期**: 2026-12-21
+- **作者**: Siddhant Ray, Ganesh Ananthanarayanan, Xenofon Foukas, Sanjeev Mehrotra, Bozidar Radunovic, Nick Feamster et al.
+
+Physical AI applications increasingly rely on fleets of robots executing long-horizon tasks, which contain individual milestones with different computational requirements. Serving these tasks using a single generalist model is inefficient as expensive models waste compute on simpler milestones, while lightweight models compromise reliability on harder ones. While milestone-specific models can improve the tradeoff between inference latency and task success, serving them independently incurs redundant model weight storage, fragmented batching, and costly model switching delays. We present…
+
+---
+
 ## 📅 2026-12-22
 
 ### [FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation](https://arxiv.org/abs/2612.34800v1)

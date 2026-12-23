@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-23
+
+### [A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery](https://arxiv.org/abs/2612.37229v1)
+
+- **arXiv**: `2612.37229v1`  |  **提交日期**: 2026-12-22
+- **作者**: Jordan Dowdy, Nicolas Kosanovic, Jean Chagas Vaz
+
+We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual (GRR)…
+
+---
+
+### [Grounding Visual Evidence for Long-Range Language-Conditioned Navigation](https://arxiv.org/abs/2612.36646v1)
+
+- **arXiv**: `2612.36646v1`  |  **提交日期**: 2026-12-22
+- **作者**: Yufei Zhang, Zeyu Jiang, Kunpeng Tu, Changhao Chen
+
+Long-range language-conditioned visual navigation (LCVN) requires embodied agents to follow natural-language instructions across environments spanning hundreds of meters. Topology-based LCVN relies on visual appearance for target retrieval, map construction, and navigation, but appearance becomes an unreliable proxy for task relevance at long range: similar landmarks confuse retrieval, visually redundant observations can be instruction-critical, and appearance variation causes waypoint errors to accumulate. We present GRONav, a unified grounded topology-based navigation framework that makes…
+
+---
+
+### [TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms](https://arxiv.org/abs/2612.34900v1)
+
+- **arXiv**: `2612.34900v1`  |  **提交日期**: 2026-12-21
+- **作者**: Zhenfeng Gan, ZhongYang Wu, Zilong Chen, Yanbo Chen, Xueqian Wang, Houde Liu
+
+Planners often use LiDAR elevation maps to assess terrain. A shrub can look as tall as a rock, yet pushing through flexible branches may cost less energy than a detour. TerraPlan learns crossing costs from experience, preserves local slopes and can replan after probing uncertain ground. We test this framework on a wheeled vehicle, a quadruped and an Articulate Tracked Robot (ATR). For the ATR, our Path-Flipper Policy (PF-Policy) learns paths from linked quasi-static poses and flipper motions from recorded commands aligned by distance. One selected expert predicts both angles along the path.…
+
+---
+
+### [PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots](https://arxiv.org/abs/2612.34892v1)
+
+- **arXiv**: `2612.34892v1`  |  **提交日期**: 2026-12-21
+- **作者**: Yuchen Wang, Jiangtao Kong, Yandong Luo, Fujie Zhang, Xiaochang Li, Junzhou Chen et al.
+
+Online multitask reinforcement learning (RL) offers a promising way to generalist robot control. Recent methods have scaled online multitask RL to hundreds of tasks, but they still suffer from interference across heterogeneous tasks and rely on computationally expensive designs to stabilize value estimates. To address these limitations, we introduce PILOT, an efficient and stable off-policy actor-critic framework for online multitask RL across diverse robots. To tackle task interference, we propose novel Parallel Domain Critics (PDC), which group tasks by embodiment and task similarity and…
+
+---
+
+### [PRIME: Predictive Real-Time Inertial Motion Estimation](https://arxiv.org/abs/2612.34875v1)
+
+- **arXiv**: `2612.34875v1`  |  **提交日期**: 2026-12-21
+- **作者**: I-Hao Lu, Dongsoo Han
+
+Recent learning-based Inertial Measurement Unit (IMU) estimators reconstruct motion over already-observed intervals, whereas dense forecasting of future platform ego-motion remains less explored. We introduce PRIME, a single-pass dense inertial forecaster that maps a 1 s observed IMU window to the subsequent 1 s linear-velocity sequence (100 samples), together with auxiliary angular-rate predictions. PRIME combines a Mamba-2 sequence model with diffusion-schedule noisy-input training and adversarial temporal regularization. Under one timestamp-aligned subsequent-window protocol, PRIME…
+
+---
+
 ## 📅 2026-12-22
 
 ### [GWO-SVPIO: STL-Guided Grey Wolf Noise Adaptation for Quadruped Locomotion](https://arxiv.org/abs/2612.34551v1)

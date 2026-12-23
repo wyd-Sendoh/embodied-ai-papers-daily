@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-23
+
+### [Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations](https://arxiv.org/abs/2612.36216v1)
+
+- **arXiv**: `2612.36216v1`  |  **提交日期**: 2026-12-22
+- **作者**: Yuan Ding, Bingxu Zhu, Nan Luo, Mingbo Zhang, Yuhan Wang, Ke Li et al.
+
+Visual navigation seeks continuous closed-loop generation of safe, coherent, executable trajectories from onboard visual observations. Diffusion-based navigation policies commonly generate sequences of motion increments, causing inference errors to accumulate and impair executability and geometric quality of generated trajectories. We propose ArcDP, an absolute-representation-centered diffusion policy for visual navigation. While preserving the global geometric correlations of trajectory points during training and generation, it eliminates the error accumulation introduced by incremental…
+
+---
+
+### [Design and Control of an Open-Source Biped under Intrinsic Structural Compliance](https://arxiv.org/abs/2612.35944v1)
+
+- **arXiv**: `2612.35944v1`  |  **提交日期**: 2026-12-21
+- **作者**: Elena Sorina Lupu, Patrick Spieler, Leo Zhang, Adrian B. Ghansah, Xichen Shi, Soon-Jo Chung
+
+This paper presents the design, development, and control of an open-source bipedal robot for research. Built with low-cost fabrication and 3D-printed components, our robot has more compliant legs than comparable robots. We hypothesize that a single linear hip-spring model captures this compliance across three walking controllers, though model-based and learned approaches differ sharply in their sensitivity to model mismatch. As a baseline, a capture point controller corrects for leg deflection with a static deformation compensator. Two reinforcement learning (RL) policies, learned with…
+
+---
+
+### [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514v1)
+
+- **arXiv**: `2612.35514v1`  |  **提交日期**: 2026-12-21
+- **作者**: Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu
+
+We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body…
+
+---
+
+### [Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management](https://arxiv.org/abs/2612.35051v1)
+
+- **arXiv**: `2612.35051v1`  |  **提交日期**: 2026-12-21
+- **作者**: Sihoo Yoon, Kanghyeok Yang, Changbum Ryan Ahn, Namgyun Kim
+
+Rapid advances in physical AI and humanoid robotics are opening new possibilities for construction automation. Their integration into construction sites raises fundamental questions about industry preparedness. While previous studies have examined construction robot adoption and technical capabilities, limited evidence is available on how expectations regarding humanoid robots translate into site management arrangements. To this end, this study examined construction practitioner perspectives on humanoid robot autonomy, operational integration, and safety management. Six critical management…
+
+---
+
+### [ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907v1)
+
+- **arXiv**: `2612.34907v1`  |  **提交日期**: 2026-12-21
+- **作者**: Aocheng Luo, Shaoan Wang, Shihan Kong, Xiheng Yu, Yifei Wang, Xingyu Chen et al.
+
+Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However, extending RL to multiple navigation tasks can undermine the performance of individual tasks. Empirically, a policy trained jointly on instruction following, object goal navigation and embodied visual tracking underperforms its single-task counterparts. To address this, we present ConfluxNav, a framework that decouples task specialization from policy unification. We first train a dedicated RL specialist for each task family and subsequently…
+
+---
+
 ## 📅 2026-12-22
 
 ### [Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots](https://arxiv.org/abs/2612.34182v1)
