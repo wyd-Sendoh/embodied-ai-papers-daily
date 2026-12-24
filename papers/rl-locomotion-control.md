@@ -2,6 +2,35 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-24
+
+### [LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control](https://arxiv.org/abs/2612.39159v1)
+
+- **arXiv**: `2612.39159v1`  |  **提交日期**: 2026-12-23
+- **作者**: Zeru Zhao, Junhao Li, Yujun Liang, Yuzhi Jiang, Aoyang Li, Han Ding et al.
+
+Behavioral Foundation Models (BFMs) unify pose goals, motion tracking, and reward-driven humanoid control under one promptable policy. However, existing unsupervised RL BFMs largely rely on Forward-Backward (FB) representations, whose contrastive objective and strong orthonormality constraints can limit latent expressivity in high-DoF whole-body control. We propose LatentBFM, which replaces FB with TD-JEPA to jointly learn state and task representations by predicting future latent features, relaxing heavy orthonormality constraints for a physically richer latent space. Extending TD-JEPA…
+
+---
+
+### [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](https://arxiv.org/abs/2612.38887v1)
+
+- **arXiv**: `2612.38887v1`  |  **提交日期**: 2026-12-23
+- **作者**: Jaehyeok Oh, Yongmyeong Kwon, Joonhee Ryoo, Minho Hwang
+
+Inserting a crimped terminal into a connector housing is challenging because the flexible cable deforms and the housing occludes the terminal. A blocked terminal can bend the cable under further pushing. Real-world recovery demonstrations are costly. We present LATCH, a sim-to-real visual-force imitation learning framework for insertion and recovery. We incorporate measured latching force profiles and sensor characteristics into the simulated force signals. Using privileged simulator states, a scripted teacher demonstrates nominal insertion and recovery from deliberately induced failures. We…
+
+---
+
+### [Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning](https://arxiv.org/abs/2612.38754v1)
+
+- **arXiv**: `2612.38754v1`  |  **提交日期**: 2026-12-23
+- **作者**: Devdutt Subhasish, Henrik Hose, Bernd Frauenknecht, Sebastian Trimpe
+
+Reinforcement learning (RL) is a popular method for pushing agile robots to their performance limits. Most RL approaches train policies in randomized simulation and deploy them on hardware. However, doing so requires substantial engineering to design accurate simulators and domain randomization strategies that capture complex near-limit dynamics. In this work, we instead learn aggressive, generalizable racing directly from hardware interaction on a challenging, unstable platform, the Mini Wheelbot. Central to our approach is Infoprop Dyna, a recent model-based RL algorithm whose principled…
+
+---
+
 ## 📅 2026-12-23
 
 ### [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](https://arxiv.org/abs/2612.37522v1)

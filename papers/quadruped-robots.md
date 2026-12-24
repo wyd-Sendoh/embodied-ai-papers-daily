@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-24
+
+### [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717v1)
+
+- **arXiv**: `2612.39717v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yuchen Cao, Sam Kriegman
+
+It is usually much easier to compute meaningful policy gradients than meaningful design gradients, especially in jointed rigid bodies that move quickly and gracefully on land. Whereas soft bodies without bones and joints naturally lend themselves to continuous modeling, they are generally slower, weaker, and less interesting in terrestrial environments. Here we demonstrate end-to-end differentiable evolution of articulated agents capable of agile legged locomotion. Starting from a primordial capsule, jointed links emerge and grow and move along the body as others shrink and disappear, across…
+
+---
+
+### [From Robot Data to a Lightweight Structure: Dimensioning and Optimizing a Quadruped Robot](https://arxiv.org/abs/2612.39072v1)
+
+- **arXiv**: `2612.39072v1`  |  **提交日期**: 2026-12-23
+- **作者**: Akash Kumar, Arman Suman, Jagadeesh Kadiyam
+
+The principal dimensions of a quadruped robot are usually chosen by intuition or copied from an existing platform, and its structure is then sized by trial and error. This paper presents a design method that begins with data from existing robots and ends with an optimized structure. We compiled the dimensions of 22 quadrupeds: 12 from robot-description files and 10 from published sources. The robot-description data give design equations with prediction intervals. From a single known quantity (torso length, a leg segment, or mass), these equations reproduce existing robots with a mean…
+
+---
+
+### [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820v1)
+
+- **arXiv**: `2612.38820v1`  |  **提交日期**: 2026-12-23
+- **作者**: Niraj Pudasaini, Nikolaus Correll
+
+World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear. Unlike the equations of an analytical model, a world model has no input for an outside force, yet a robot that is led by the hand or carries a load must sense such forces. When such forces act but are not recorded, fine-tuning teaches the model that the pulled motion is the robot's own, a bias that system identification avoids by measuring the force. We measure what this costs a world model by replaying each simulated step without the force. After fine-tuning on…
+
+---
+
+### [Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion](https://arxiv.org/abs/2612.38079v1)
+
+- **arXiv**: `2612.38079v1`  |  **提交日期**: 2026-12-23
+- **作者**: Nick Karydakis, Konstantinos Chatzilygeroudis
+
+We present a terrain-aware whole-body model predictive controller (MPC) for agile quadrupedal locomotion that jointly optimizes whole-body motion, contact forces, and continuous foothold placement under explicit physical bounds. To run full rigid-body dynamics in real time, we introduce a reduced inverse-dynamics formulation that eliminates unactuated base accelerations while preserving exact base-joint inertial coupling and imposing explicit nonlinear bounds on recovered actuator torques. From an online local elevation map, we extract soft foothold references, fitted contact planes, oriented…
+
+---
+
+### [Anytime Spatio-Semantic 3D Grounding for Online Navigation](https://arxiv.org/abs/2612.38041v1)
+
+- **arXiv**: `2612.38041v1`  |  **提交日期**: 2026-12-22
+- **作者**: Andrew Jong, Omar Alama, Junyang Zhang, Lihong Jin, Muhammad Fadhil Ginting, Andrzej Reinke et al.
+
+Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language, beyond the capabilities of existing works that focus on collision avoidance and goal reaching. A quadrotor told not to fly under a bridge or a quadruped instructed to avoid coned-off regions must be able to reason about spatially referenced regions. In this work, we present Quarry; an embodiment-agnostic online perception and grounding system that models semantic and spatial constraints explicitly as continuously-scored 3D volumes in an evolving map, abstracting away complex…
+
+---
+
 ## 📅 2026-12-23
 
 ### [A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery](https://arxiv.org/abs/2612.37229v1)

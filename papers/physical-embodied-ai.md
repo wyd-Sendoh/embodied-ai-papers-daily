@@ -2,6 +2,71 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-24
+
+### [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037v1)
+
+- **arXiv**: `2612.39037v1`  |  **提交日期**: 2026-12-23
+- **作者**: Jiaji Rao, Shengbang Liu, Yixian Zhang, Xinyu Shi, Chang Ge, Yuyang Yan et al.
+
+Embodied agents powered by foundation models have become a mainstream paradigm for generalizable robotic manipulation. However, long-horizon manipulation accumulates redundant multimodal context, causing prohibitive token costs, high latency, and degraded task performance. Existing context management methods for LLM agents rely on compression to preserve broad history for open-ended future requests. In contrast, embodied agents execute a fixed physical task requiring only sparse task-critical cues, for which summarization incurs unnecessary latency and information distortion. To this end, we…
+
+---
+
+### [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://arxiv.org/abs/2612.38897v1)
+
+- **arXiv**: `2612.38897v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang et al.
+
+High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…
+
+---
+
+### [Intent-Aware UAV Communications for Embodied Agents via LLM-Enabled Temporal Service Specifications](https://arxiv.org/abs/2612.38678v1)
+
+- **arXiv**: `2612.38678v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yuqi Ping, Tianhao Liang, Jie Cao, Longyu Zhou, Tingting Zhang, Qinyu Zhang
+
+Embodied agents impose communication requirements whose mission dependence and temporal structure cannot be captured by static quality of service (QoS) profiles. We develop an intent-aware unmanned aerial vehicle (UAV) communication framework that uses signal temporal logic (STL) to formalize these requirements and quantify their satisfaction. An interface for natural language to STL (NL-to-STL) translation combines a large language model (LLM) with an STL task library for communication services to generate specifications that machines can interpret and the UAV can execute. We jointly…
+
+---
+
+### [RISE: Reconstructing Interactive 3D Scene from a Single Image](https://arxiv.org/abs/2612.38588v1)
+
+- **arXiv**: `2612.38588v1`  |  **提交日期**: 2026-12-23
+- **作者**: Xiaocong Zeng, Zehuan Huang, Yiran Qin, Yihang Jiao, Yuzhi Zhang, Guangcong Wang et al.
+
+Interactive 3D scenes serve as the foundational infrastructure for embodied AI, digital twins, and immersive metaverses. Existing methods still fail to directly reconstruct interactive scenes with part-level articulated structures for fine-grained physical interactions. The primary challenges lie in integrating fine-grained, interactable object modeling with holistic scene layouts, and in recovering detailed interactive properties from limited supervision. To bridge this gap, we introduce the task of Single-Image 3D Interactive Scene Reconstruction. By unifying fine-grained object…
+
+---
+
+### [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163v1)
+
+- **arXiv**: `2612.38163v1`  |  **提交日期**: 2026-12-23
+- **作者**: Wanqi Zhong, Tianyu Xin, Jiankun Zhong, Haoran Liao, Heyang Yu, Haomin Li et al.
+
+Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved. Simulators for embodied AI have gone through three generations (hand-crafted physics engines, GPU-parallel and photorealistic platforms, and data-grounded or generative simulation), and we argue a fourth has begun. In an agentic simulator, coding agents build the world, add physics, calibrate it against measurements, and develop policies, with every step recorded so it can be checked by people and on hardware. The physics a task needs is set by the scale at which…
+
+---
+
+### [VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning](https://arxiv.org/abs/2612.38122v1)
+
+- **arXiv**: `2612.38122v1`  |  **提交日期**: 2026-12-23
+- **作者**: Anjali Parashar, Apoorva Sharma, Heng Yang, Wenhao Ding, Zheng Lian, Chenyu Zhang et al.
+
+Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups examples into scenario leaves based on operational scenario attributes such as road topology, traffic, lighting conditions, etc. These fine-grained units enable targeted mixing but…
+
+---
+
+### [Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds](https://arxiv.org/abs/2612.38003v1)
+
+- **arXiv**: `2612.38003v1`  |  **提交日期**: 2026-12-22
+- **作者**: Zhiqi Ai, Han Cheng, Xi Xuan, Shiyi Mu, Jun Jiang, Xu Shen et al.
+
+Spatial hearing enables embodied agents to recognize what is sounding, localize where sounds come from, and associate sources across viewpoints. However, acquiring realistic, spatially synchronized audio--visual data at scale remains challenging. Real-world collection is costly, while acoustic simulators face a fidelity--speed trade-off: geometric methods neglect low-frequency wave physics, whereas hybrid wave--geometric solvers are prohibitively slow for large-scale generation. In this paper, we introduce PhysHear, centered on PhysHear-Sim, a hybrid acoustic simulator that accelerates wave…
+
+---
+
 ## 📅 2026-12-23
 
 ### [BBM: Brain-Body Models for Real-Time Embodied Intelligence](https://arxiv.org/abs/2612.36600v1)

@@ -2,6 +2,242 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-24
+
+### [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768v1)
+
+- **arXiv**: `2612.39768v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel
+
+We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models…
+
+---
+
+### [SolarWM-Lite: Less Is More for Interactive World Models](https://arxiv.org/abs/2612.39765v1)
+
+- **arXiv**: `2612.39765v1`  |  **提交日期**: 2026-12-23
+- **作者**: Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao, Guian Fang, Dongyue Lu et al.
+
+Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancing event-rich dynamics, aligned audio, and clean camera motion. This reduces FVD by 23% with one-fifth the bidirectional adaptation steps while preserving MiniMax-H3's native audio-video and…
+
+---
+
+### [Interpretable Speaker Verification via a Structured Speaker World Model](https://arxiv.org/abs/2612.39660v1)
+
+- **arXiv**: `2612.39660v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yang Liu, Florian Pinel, Li Wan, Ming Sun, Ankur Bansal, Surya Appini et al.
+
+Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or…
+
+---
+
+### [The Geometry of Action-Induced Change in World Models](https://arxiv.org/abs/2612.39633v1)
+
+- **arXiv**: `2612.39633v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yupu Yao, Lu Cheng
+
+World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM…
+
+---
+
+### [WorldVerse: Any Views To Compose, One World To Traverse](https://arxiv.org/abs/2612.39578v1)
+
+- **arXiv**: `2612.39578v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin, Junta Wu et al.
+
+Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…
+
+---
+
+### [FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation](https://arxiv.org/abs/2612.39492v1)
+
+- **arXiv**: `2612.39492v1`  |  **提交日期**: 2026-12-23
+- **作者**: Jiaju Yin, Ke Zhang, Jie Tan, Lixin Xu, Renjing Xu
+
+Dexterous in-hand manipulation policies enable robots to reorient objects without setting them down, a skill needed in everyday tasks such as flipping a pencil to use its eraser. Many existing methods rely on model-free reinforcement learning, but training a policy this way can take hours even for a single object. We present FastWhirl, a pipeline for fast and stable policy learning that uses a differentiable hand-object world model to trace how finger commands affect object motion over several steps. Rapid changes in contact can cause gradients to explode, so we recompute finger positions and…
+
+---
+
+### [MV-JEPA: A World Model for Planning across Observation Conditions](https://arxiv.org/abs/2612.39254v1)
+
+- **arXiv**: `2612.39254v1`  |  **提交日期**: 2026-12-23
+- **作者**: Kaibo Xiang, Qingfeng Liu
+
+Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We…
+
+---
+
+### [DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models](https://arxiv.org/abs/2612.39173v1)
+
+- **arXiv**: `2612.39173v1`  |  **提交日期**: 2026-12-23
+- **作者**: Haobo Li, Yanhong Zeng, Zeyu Lou, ZePeng Lin, Haoran Qian, Qin Zhao et al.
+
+Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly…
+
+---
+
+### [Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos](https://arxiv.org/abs/2612.39166v1)
+
+- **arXiv**: `2612.39166v1`  |  **提交日期**: 2026-12-23
+- **作者**: Junlin He, Zikang Wang, Delin Zhao, Zhengrong Yue, Shaobin Zhuang, Xiaoyu Chen et al.
+
+Spatial reasoning is an important problem for world modeling and embodied AI. Despite recent progress, most existing approaches operate on a fixed set of sampled frames, lacking in-depth exploration of the relevant 3D space in videos for reliable reasoning. To alleviate this problem, we introduce Re3D, a training-free agent system for spatial reasoning via Recursive 3D-guided evolution, which alternates between measuring on a 3D map and updating this map with newly selected frames. Specifically, Re3D comprises three core agents. First, a Perceiver agent leverages tools to parse clues from the…
+
+---
+
+### [CoastWM: Cross-Modal Outage-Aware Spatiotemporal World Model for Visible-Thermal Tracking](https://arxiv.org/abs/2612.39117v1)
+
+- **arXiv**: `2612.39117v1`  |  **提交日期**: 2026-12-23
+- **作者**: Hongrui Liang, Yunfeng Yan
+
+Dual-modality tracking over visible and thermal infrared imagery relies on current-frame appearance matching and therefore loses targets during prolonged simultaneous outages. To bridge such outages, we propose CoastWM, a 17.69M-parameter Cross-Modal Outage-Aware Spatiotemporal World Model pairing a frozen dual-modality observer with a learnable dynamics module. From a short observation history, CoastWM sequentially predicts optical flow, warps observer features via forward splatting to estimate relative 3D point maps, and generates future latent features. Differential template readout…
+
+---
+
+### [StreamRender-H3: Interactive Coding Worlds with Real-time Streaming Diffusion Render](https://arxiv.org/abs/2612.39090v1)
+
+- **arXiv**: `2612.39090v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yanzuo Lu, Tian Ye, Yitong Li, Shuchen Xue, Haozhe Liu, Jiankang Deng et al.
+
+Interactive worlds must maintain deterministic state transitions under user input while synthesizing coherent, photorealistic video in real time. Purely neural world models offer flexible visual appearance, while struggling with exact geometry, physics, and persistent map consistency over long play sessions. Conventional game engines enforce executable rules and reliable state, though visual fidelity still relies on bespoke 3D assets and shaders. We present StreamRender-H3, a real-time interactive rendering framework that decouples world simulation from visual synthesis across a flat semantic…
+
+---
+
+### [DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998v1)
+
+- **arXiv**: `2612.38998v1`  |  **提交日期**: 2026-12-23
+- **作者**: Zhizhong Fu, Zhaoyang Jiang, Jiajia Qu, Yudong Lin, Songlun Li, Wei Zhou et al.
+
+The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that actively reshapes execution conditions through preparatory actions to unlock the causal efficacy of subsequent target actions. To plan this process, DCC employs an action-conditioned world model that forecasts complete preparation-and-execution trajectories. Through paired comparisons against fixed subsequent actions and a no-execution baseline, the framework…
+
+---
+
+### [SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow](https://arxiv.org/abs/2612.38982v1)
+
+- **arXiv**: `2612.38982v1`  |  **提交日期**: 2026-12-23
+- **作者**: Taekhyun Park, Minseop Kim, Sunghyun Sim, Hyerim Bae
+
+Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe $R^2$ can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg…
+
+---
+
+### [IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation](https://arxiv.org/abs/2612.38689v1)
+
+- **arXiv**: `2612.38689v1`  |  **提交日期**: 2026-12-23
+- **作者**: Hong Hong, Feiyu Liao, Haitao Wang, Guowei Zou, Yukun Qian, Hejun Wu
+
+Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this…
+
+---
+
+### [ERP-JEPA: A Latent World Model for Planning in Enterprise Software](https://arxiv.org/abs/2612.38630v1)
+
+- **arXiv**: `2612.38630v1`  |  **提交日期**: 2026-12-23
+- **作者**: Ayush Adarsh, Harshit Samrat, Abhay Shukla, Shivam Kumar, Devyesh Tandon, Abhipray Dohane
+
+Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to…
+
+---
+
+### [Control Delayed, Not Denied: Low-Latency Video World Models with Speculative Camera Conditioning and Late-Arrival Correction](https://arxiv.org/abs/2612.38546v1)
+
+- **arXiv**: `2612.38546v1`  |  **提交日期**: 2026-12-23
+- **作者**: Haolin Lu, Yanni Zhang, Jinxu Xiang, Hanlei Guo, Haodong Li, Alan Zhao et al.
+
+Recent video world models can generate realistic videos at real-time frame rates. However, high throughput does not necessarily mean low response latency. We reveal that existing generation pipelines introduce substantial input-waiting latency beyond the cost of denoising itself. To address this, we propose a latency-hiding approach that begins denoising with predicted camera controls and corrects intermediate latents as actual inputs arrive. Specifically, we combine infinite-homography warping with modified DMD post-training to enable joint camera correction and denoising. Our method…
+
+---
+
+### [MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](https://arxiv.org/abs/2612.38307v1)
+
+- **arXiv**: `2612.38307v1`  |  **提交日期**: 2026-12-23
+- **作者**: Pin-Yen Chiu, Jiang Liu, Jun-Cheng Chen
+
+Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved. Current video generators often freeze or reset hidden processes, while memories of past observations do not explicitly specify how those processes should advance. We present \textbf{MemReVeil}, an \emph{agentic framework} for out-of-sight video generation that integrates \emph{predictive multimodal memory} with \emph{recursive self-improvement (RSI)}. Predictive memory extrapolates a future state from observed dynamics and encodes it as text and an end frame edited from…
+
+---
+
+### [WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model](https://arxiv.org/abs/2612.38306v1)
+
+- **arXiv**: `2612.38306v1`  |  **提交日期**: 2026-12-23
+- **作者**: Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, Wenzhen Li, Xinchao Wang et al.
+
+Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps…
+
+---
+
+### [Game-Theoretic Federated Aggregation for 6G Edge Intelligence Under Byzantine Attacks](https://arxiv.org/abs/2612.38202v1)
+
+- **arXiv**: `2612.38202v1`  |  **提交日期**: 2026-12-23
+- **作者**: Farhan Hamid, Nicolò Michelusi
+
+In this paper, we study Byzantine model-poisoning attacks in federated learning for 6G edge intelligence, where participating nodes may differ in trustworthiness. A fixed aggregation rule gives the attacker a predictable target, while a fixed attack can be countered by a tailored aggregation rule. We model this interaction as a finite zero-sum game. The defender can randomize among Krum-family aggregation rules, and the attacker can randomize among poisoning mechanisms. We estimate the game's payoffs through federated learning simulations, compute equilibrium strategies by linear programming,…
+
+---
+
+### [Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan](https://arxiv.org/abs/2612.37969v1)
+
+- **arXiv**: `2612.37969v1`  |  **提交日期**: 2026-12-22
+- **作者**: Francisco J. Parrado-García, Javier Vales-Alonso
+
+Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites…
+
+---
+
+### [DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras](https://arxiv.org/abs/2612.37926v1)
+
+- **arXiv**: `2612.37926v1`  |  **提交日期**: 2026-12-22
+- **作者**: Mats Ole Kurz, Raphael Schwinger, Sven Tomforde
+
+Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the…
+
+---
+
+### [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900v1)
+
+- **arXiv**: `2612.37900v1`  |  **提交日期**: 2026-12-22
+- **作者**: Manoj Alwani, Baishali Chaudhury, Himanshu Sharma, Chun-Hao Liu, Jae Oh Woo, Sungmin Hong et al.
+
+Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single…
+
+---
+
+### [PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model](https://arxiv.org/abs/2612.37847v1)
+
+- **arXiv**: `2612.37847v1`  |  **提交日期**: 2026-12-22
+- **作者**: Cheng Yang, Chen Shi, Li Jiang
+
+Generating explorable photorealistic worlds that faithfully follow text instructions while remaining consistent over long camera trajectories is essential for interactive world generation. Explicit 3D methods coupled with inpainting offer strong geometric grounding, camera control, and control over newly synthesized content, but often accumulate rendering artifacts and appearance inconsistencies as the world expands. Video diffusion models produce realistic and temporally coherent transitions, yet provide limited control over the content and spatial layout of newly revealed regions. We…
+
+---
+
+### [Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate](https://arxiv.org/abs/2612.37772v1)
+
+- **arXiv**: `2612.37772v1`  |  **提交日期**: 2026-12-22
+- **作者**: Mathis Immertreu, Achim Schilling, Thomas Kinfe, Patrick Krauss
+
+Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement,…
+
+---
+
+### [Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model](https://arxiv.org/abs/2612.37544v2)
+
+- **arXiv**: `2612.37544v2`  |  **提交日期**: 2026-12-22
+- **作者**: Ciem Cornelissen, David Vander Mijnsbrugge, Pieter Simoens
+
+World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time. We…
+
+---
+
+### [Mira-Action: Canonical Visual Action Maps for Robotic World Models](https://arxiv.org/abs/2612.36781v2)
+
+- **arXiv**: `2612.36781v2`  |  **提交日期**: 2026-12-22
+- **作者**: Zeyuan He, Tianjia Liu, Yang-Tian Sun, Zehuan Huang, Rui Wang, Yan-Pei Cao et al.
+
+Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a…
+
+---
+
 ## 📅 2026-12-23
 
 ### [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](https://arxiv.org/abs/2612.37754v1)

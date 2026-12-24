@@ -2,6 +2,26 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-24
+
+### [Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives](https://arxiv.org/abs/2612.39146v1)
+
+- **arXiv**: `2612.39146v1`  |  **提交日期**: 2026-12-23
+- **作者**: Irfan Tito Kurniawan, Guanda Li, Wei Zhu, Mitsuhiro Hayashibe
+
+Diverse locomotion styles help humanoid robots communicate intent and gain social acceptance. With deep reinforcement learning (DRL), making each style controllable and terrain-adaptive typically requires dedicated rewards, motion data across speeds and terrains, or extra networks and training stages. We present Adaptive Imitated Motion Primitives (AI-MP), a single-stage framework that trains one policy for 12 styles from one flat-ground, single-speed clip each (0.9-8.4 s). The policy adapts each clip to velocity commands and terrain by adjusting its playback rate and adding joint-angle…
+
+---
+
+### [AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds](https://arxiv.org/abs/2612.38400v1)
+
+- **arXiv**: `2612.38400v1`  |  **提交日期**: 2026-12-23
+- **作者**: Lu Dong, Deep Patel, Iain Melvin, Ruiqi Xian, Xiao Wang, Martin Renqiang Min et al.
+
+Generating goal-directed whole-body human motion among moving people is key to populating virtual environments and to synthesizing training data for humanoid robots, yet remains challenging: pretrained motion generators are unaware of other people, avoiding them requires anticipating where they will be, and forecasts of human motion are inevitably imperfect. Prior methods either generate whole-body motion in static scenes without people, or steer a point or a disc through a crowd and leave the arms and legs unchecked. We propose AnticipSteer, a closed-loop framework that steers a frozen…
+
+---
+
 ## 📅 2026-12-23
 
 ### [Beyond Incremental Trajectory: Diffusion Policy for Visual Navigation Centered on Absolute Trajectory Representations](https://arxiv.org/abs/2612.36216v1)
