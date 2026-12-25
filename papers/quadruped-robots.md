@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-25
+
+### [Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention](https://arxiv.org/abs/2612.40820v1)
+
+- **arXiv**: `2612.40820v1`  |  **提交日期**: 2026-12-24
+- **作者**: Yumu Wang
+
+Adapting a strong receding-horizon quadruped stair-climbing policy to out-of-distribution physical perturbations without eroding prior capability remains unresolved under strict survival contracts. Across more than 1.8 million simulated rollouts on a twelve-degree-of-freedom quadruped over two disjoint cohorts (an eight-source unconditioned fixed-source cohort and a sixteen-source dynamics-conditioned cohort), we isolate four adaptation mechanisms on one 50 Hz execution-constrained control stack: pre-contact action selection, recursive online dynamics identification via a learned local affine…
+
+---
+
+### [A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion](https://arxiv.org/abs/2612.40524v1)
+
+- **arXiv**: `2612.40524v1`  |  **提交日期**: 2026-12-24
+- **作者**: Yuanzhuo Zhang, Tan Kai Noel Quah, Yuanshuo Zhang, Han Boon Siew, Li King Ho Holden
+
+Blind quadruped locomotion has achieved strong robustness through reinforcement learning, but many existing policies rely on implicit latent representations whose physical meaning is difficult to inspect. During stair ascent, this makes it difficult to distinguish how the controller uses current foot contacts and anticipated changes in support. We present a differentiable structured stabilization framework that decomposes proprioceptive adaptation into temporal history encoding, interpretable contact-state abstraction, short-horizon stability prediction, and a latent-conditioned optimization…
+
+---
+
+### [DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic](https://arxiv.org/abs/2612.40433v1)
+
+- **arXiv**: `2612.40433v1`  |  **提交日期**: 2026-12-24
+- **作者**: Xiaoyong Zhang, Xiyan Liu, Guoyong Mao
+
+A key challenge for first-order reinforcement learning on legged robots is computing accurate gradients through hard contact. Each update of the policy, or actor, relies on two gradients, one through a short window of differentiable simulation and one from a critic that estimates the return beyond it. Neither is reliable. At touchdown, both velocity and contact force jump, and when sliding starts or stops, friction can jump although velocity is continuous. Small changes in state or action shift these jumps in time and thus alter all later motion. Time-stepping simulators hide this shift, so…
+
+---
+
+### [PhysFauna: World-Grounded 3D Quadruped Motion Across Species](https://arxiv.org/abs/2612.39975v1)
+
+- **arXiv**: `2612.39975v1`  |  **提交日期**: 2026-12-23
+- **作者**: Yuhan Wu, Jenmy Zhang
+
+Wildlife footage offers diverse examples of natural quadruped movement that can serve as reference for character animation. However, recovering 3D quadruped motion in a gravity-aligned world frame from monocular video remains challenging and underconstrained. Unlike human motion capture, limited public 3D quadruped mocap exists mostly for dogs and horses. In our experiments, a model trained on these datasets alone struggles to reconstruct some poses in the wild. We introduce PhysFauna, a two-phase framework for recovering world-space 3D quadruped motion from monocular video. In the first…
+
+---
+
 ## 📅 2026-12-24
 
 ### [Differentiable evolution of agile agents](https://arxiv.org/abs/2612.39717v1)

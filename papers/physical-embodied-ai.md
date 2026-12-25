@@ -2,6 +2,62 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-25
+
+### [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457v1)
+
+- **arXiv**: `2612.41457v1`  |  **提交日期**: 2026-12-24
+- **作者**: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, Hao Fei
+
+Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in…
+
+---
+
+### [PHYSCAST: Accurate and Efficient Neural Simulation for Rigid Bodies](https://arxiv.org/abs/2612.41311v1)
+
+- **arXiv**: `2612.41311v1`  |  **提交日期**: 2026-12-24
+- **作者**: Dhrubo Saha, Chuanxia Zheng
+
+Neural simulators have emerged as a promising direction for physical AI, but existing approaches typically predict the motion of dense surface points autoregressively. In this paper, we introduce PHYSCAST: a simple, flexible, and general framework for accurate and efficient neural simulation of rigid bodies. To enforce rigidity, PHYSCAST directly predicts the SE(3) motion of each object, so that all of its surface points move together as a coherent whole. We also predict all future frames simultaneously, without relying on error-prone motion histories. Extensive experiments on four MOVi…
+
+---
+
+### [Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback](https://arxiv.org/abs/2612.40783v1)
+
+- **arXiv**: `2612.40783v1`  |  **提交日期**: 2026-12-24
+- **作者**: Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang et al.
+
+Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution…
+
+---
+
+### [Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness](https://arxiv.org/abs/2612.40347v1)
+
+- **arXiv**: `2612.40347v1`  |  **提交日期**: 2026-12-24
+- **作者**: Edward Y. Chang
+
+Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after it has silently failed, and (iii) executing a response, including responses that fail or arrive too late. A finite analytical example computes every term, and a synthetic model instantiates its monitoring term. A closed-loop MetaDrive study…
+
+---
+
+### [Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents](https://arxiv.org/abs/2612.40344v1)
+
+- **arXiv**: `2612.40344v1`  |  **提交日期**: 2026-12-24
+- **作者**: Yueshan Lin, Jia Zhang, Wei Feng, Yongxu Zhu, Yunfei Chen, Ning Ge et al.
+
+In future emergency-response scenarios, embodied artificial intelligence (AI) agents are envisioned to perform rescue tasks. Given their limited individual capabilities, these agents need to form an Internet of Embodied AI Agents (IoA) to exchange information and cooperate. To establish such an IoA, an edge information hub (EIH) integrating communication and computing modules can connect the agents and perform mission-oriented inference, with an autonomous aerial vehicle (AAV) serving as a viable deployment platform in disaster areas. The agents and the EIH work synergistically to accomplish…
+
+---
+
+### [Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space](https://arxiv.org/abs/2612.39846v1)
+
+- **arXiv**: `2612.39846v1`  |  **提交日期**: 2026-12-23
+- **作者**: Wanshui Gan, Jinghao Yan, Kaixu Chen, Xinyu Lian, Qiao Yu, Junjie Liu et al.
+
+We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and $δ_1$ across six datasets. To establish the practical relevance of…
+
+---
+
 ## 📅 2026-12-24
 
 ### [Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation](https://arxiv.org/abs/2612.39037v1)
