@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-29
+
+### [Learning Decision-Aware Forward Dynamics with Path-Conditioned Risk for Humanoid Navigation](https://arxiv.org/abs/2612.44446v1)
+
+- **arXiv**: `2612.44446v1`  |  **提交日期**: 2026-12-28
+- **作者**: Hanjun Kim, Dong-Guw Lee, Ayoung Kim
+
+Safe humanoid navigation on stairs and cluttered terrain requires anticipating how a walking policy responds to commands. Learned forward dynamics models (FDMs) predict motion and failure risk, but accuracy on recorded trajectories (rollouts) does not ensure reliable risk ranking among candidate commands from the same state. Near humanoid locomotion limits, small state and contact variations can change the outcome of identical commands, and planners may favor trajectories with underestimated risk. In this work, we present a decision-aware perceptive FDM for humanoid navigation that predicts…
+
+---
+
+### [Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.44265v1)
+
+- **arXiv**: `2612.44265v1`  |  **提交日期**: 2026-12-28
+- **作者**: Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai, Xuelong Li
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to…
+
+---
+
+### [BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence](https://arxiv.org/abs/2612.44088v1)
+
+- **arXiv**: `2612.44088v1`  |  **提交日期**: 2026-12-28
+- **作者**: Pengyu Mo, Po-Yun Cheng, Chao-Chin Cheng, Yu-Wei Lin, Junying Wang, Evans Han et al.
+
+Many everyday tasks in human environments require coordinated whole-body motion of legs and hands. Humanoid robots are well suited to these tasks because their embodiment fits spaces and objects designed for humans. Humanoid policies are evolving rapidly, but progress on whole-body tasks is challenging to measure without a common benchmark. Simulation has become a standard tool for benchmarking robot policies at scale, yet existing large-scale benchmarks mainly target tabletop arms and wheeled mobile manipulators. The few humanoid benchmarks cover only a handful of simple tasks with limited…
+
+---
+
+### [The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots](https://arxiv.org/abs/2612.43528v1)
+
+- **arXiv**: `2612.43528v1`  |  **提交日期**: 2026-12-27
+- **作者**: Huichan Seo
+
+Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China. We test whether the country changes the action that a model selects for a robot. We collect 142 documented country-norm pairs in five families of etiquette and evaluate seven open-weight models with 7 to 8 billion parameters. We introduce country sensitivity, which measures how well a model's preference ranks countries with a documented norm above other countries (0.5…
+
+---
+
+### [Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots](https://arxiv.org/abs/2612.43096v1)
+
+- **arXiv**: `2612.43096v1`  |  **提交日期**: 2026-12-27
+- **作者**: Yan Gong, Zheng Chu, Hari Mohan Pandey, Jingrui Hou
+
+LLM agents such as Codex and OpenCode live in the world of software. We extend them into the physical world by giving them a body. An off-the-shelf command-line (CLI) agent can then operate a full humanoid robot: it walks, squats, and uses both hands to finish household tasks, with no robot training and no task-specific code. What makes this possible is Agent2Body, an operating platform between the agent and a whole-body controller. It offers short commands that move the whole body, images and distances on demand, and a receipt after every motion that says how far the robot moved, what is…
+
+---
+
 ## 📅 2026-12-25
 
 ### [Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use](https://arxiv.org/abs/2612.40767v1)

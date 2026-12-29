@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-29
+
+### [Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement](https://arxiv.org/abs/2612.44533v1)
+
+- **arXiv**: `2612.44533v1`  |  **提交日期**: 2026-12-28
+- **作者**: Seongju Jang, Jinsik Park, SangHyun Lee
+
+Although crane automation has been widely studied, load guiding, which is essential for collision-free transportation and accurate placement of suspended loads, still largely relies on manual labor. This increases safety risks and ties up workers in crane operations, limiting productivity gains from automation. To address these challenges, we propose a planning and control framework for autonomous load guiding using a general-purpose mobile robot. It covers the entire load guiding process, including path planning, guiding during transportation, and final placement. We tested the framework in…
+
+---
+
+### [A Quadrupedal Guide Robot for Multi-Floor Indoor Navigation with Blind and Low-Vision Users](https://arxiv.org/abs/2612.44241v1)
+
+- **arXiv**: `2612.44241v1`  |  **提交日期**: 2026-12-28
+- **作者**: Davide Plozza, Pietro Bonazzi, Leonard Lochte-Holtgreven, Alireza Darvishy, Michele Magno
+
+Guide robots for blind and low-vision (BLV) travelers must do more than follow collision-free routes. When traversing a building requires actions the robot cannot perform, such as operating elevator controls, travel depends on handoffs between robot and user. We present a quadrupedal guide robot that accepts and confirms spoken destinations, plans routes through a mapped multi-floor building, physically guides users through a rigid handle, manages elevator entry, exit, and floor detection while the user operates the controls, and answers spoken questions about the scene. Speech, language, and…
+
+---
+
+### [Slope-Aware Resistive Force Theory for Learning Quadruped Locomotion on Loose Granular Slopes](https://arxiv.org/abs/2612.43811v1)
+
+- **arXiv**: `2612.43811v1`  |  **提交日期**: 2026-12-27
+- **作者**: Ashutosh Mishra, Giulio Turrisi, Victor Barasuol, Claudio Semini
+
+Legged robots exploring planetary and volcanic terrain must climb loose granular slopes, where their feet sink and slip. Reinforcement learning (RL) policies trained on rigid terrain do not account for this, and granular simulators such as the material point method (MPM) are too slow to run inside RL training. Resistive force theory (RFT) models granular forces fast enough for training, but its 3D form for level beds, 3D-RFT, overstates the support of a tilted sand bed. We propose slope-aware 3D-RFT, which adds to 3D-RFT an analytical directional slope model that weakens the support of the…
+
+---
+
+### [Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies](https://arxiv.org/abs/2612.43538v1)
+
+- **arXiv**: `2612.43538v1`  |  **提交日期**: 2026-12-27
+- **作者**: Filippo Luca Ferretti, Fabio Bergonti, Melissa Taliani, Lorenzo Moretti, Davide Gorbani, Ines Sorrentino et al.
+
+Actuator requirements depend on motions produced by controllers that are often developed after hardware selection. We present a simulation-based sizing workflow using whole-body motion-tracking policies conditioned on per-joint peak-torque ratings. With network weights fixed during evaluation, we measure constraint activity: the fraction of control steps at or near an actuator's torque limit. On a 22-actuator humanoid performing six loaded tasks, similar nominal returns coexist with differences of up to 3.5-fold in ankle constraint activity among the evaluated designs. Marginal sweeps convert…
+
+---
+
 ## 📅 2026-12-25
 
 ### [Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention](https://arxiv.org/abs/2612.40820v1)

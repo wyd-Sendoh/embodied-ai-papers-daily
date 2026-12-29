@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-29
+
+### [Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents](https://arxiv.org/abs/2612.44020v1)
+
+- **arXiv**: `2612.44020v1`  |  **提交日期**: 2026-12-27
+- **作者**: Emmanuel A. Olowe, Danial Chitnis
+
+Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures.…
+
+---
+
+### [Value Sim-to-Real: Simulation Values for Efficient Real-World RL](https://arxiv.org/abs/2612.43279v1)
+
+- **arXiv**: `2612.43279v1`  |  **提交日期**: 2026-12-27
+- **作者**: Weijun Dong, Yilin Wang, Jiawei Fu, Yuchen Zhou, Henrik I. Christensen, Zhao-Heng Yin et al.
+
+Real-world reinforcement learning (RL) is a promising approach for advancing robotic manipulation, but how to obtain informative and robust reward signals remains a central challenge. Recent works have explored reward models trained on real robotic data to enable efficient real-world RL. However, this formulation can be expensive and infeasible due to the high-dimensional state space and its dependence on high-quality human data collection or annotation. In this paper, we propose Value Sim-to-Real (VSR), a novel framework that learns state-value functions in simulation to provide dense reward…
+
+---
+
+### [FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions](https://arxiv.org/abs/2612.42822v1)
+
+- **arXiv**: `2612.42822v1`  |  **提交日期**: 2026-12-26
+- **作者**: Yaman Yeşilnur, Ahmet Eren Çolak, Aytaç Sekmen, Muhammet Ali Şentürk, Deniz Aynur, Murat Kantaş et al.
+
+Frozen vision encoders are commonly evaluated through downstream probes. In robotic manipulation, however, visual representations are typically evaluated within complete visuomotor policies, making it difficult to separate representation quality from downstream control. We propose FakeVLA, a framework for probing frozen visual representations through manipulation-specific tests connecting feature geometry to action selection. FakeVLA uses nearest-neighbor (NN) retrieval to select actions from demonstrations. We introduce Drift, the distance between the end-effector positions of demonstrations…
+
+---
+
+### [MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place](https://arxiv.org/abs/2612.42819v1)
+
+- **arXiv**: `2612.42819v1`  |  **提交日期**: 2026-12-26
+- **作者**: Wenjing Qiu, Wenqing Xu, Yufei Jin, Yidong Xu, Heng Tao Shen, Yunfan Ren
+
+Grasping is fundamental to robotic manipulation. Evaluations often focus on grasp success rate, but productivity in continuous pick-and-place depends on the number of successful placements per minute. To sustain high throughput, the robot needs low-latency visual feedback to correct alignment errors before the gripper closes. Recent methods distill privileged teachers into visual policies for zero-shot grasping. However, the sim-to-real gap in throughput can vary substantially across visual representations, even when policies achieve nearly identical placement rates in simulation. We…
+
+---
+
+### [RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation](https://arxiv.org/abs/2612.42508v1)
+
+- **arXiv**: `2612.42508v1`  |  **提交日期**: 2026-12-26
+- **作者**: Xiangyu Shi, Putong Kang, Danish Tiro Galebotswe, Zahra Sadeghi, Guanzhong Hu, Yi-Ping Chen et al.
+
+Artisan-type manufacturing is flexible but depends on skilled operators, which limits its throughput and repeatability. Automating it with a robot raises two challenges: solving a complex inverse problem to plan where to apply the tool, and adapting to physical uncertainty when errors cannot be undone. To address these challenges, we present RoboTisan, a closed-loop robotic system for English-wheel forming, a representative artisan-type task in which repeated rolling passes transform flat sheet metal into curved panels. Our hypothesis is that a planner trained in simulation can decide the…
+
+---
+
 ## 📅 2026-12-25
 
 ### [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback](https://arxiv.org/abs/2612.41132v1)

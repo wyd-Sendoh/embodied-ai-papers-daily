@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-29
+
+### [Connected Physical AI Systems: Why Robots at Scale Need Beyond 6G Wireless](https://arxiv.org/abs/2612.43990v1)
+
+- **arXiv**: `2612.43990v1`  |  **提交日期**: 2026-12-27
+- **作者**: Haris Gacanin
+
+Physical artificial intelligence (Physical AI) systems, in which learned models perceive, reason, and act through robots and machines, are moving from research laboratories to industrial applications. Their models are too large and power-hungry to run entirely on battery-powered heterogeneous autonomous guided vehicles (hAGVs), yet their control loops are too time-critical to depend on a remote server over an unreliable link. In this vision paper, we argue that beyond-6G (B6G) radio access technologies, which bring embodied communications, sensing, and computing to every robot, are the key…
+
+---
+
+### [HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction](https://arxiv.org/abs/2612.42892v1)
+
+- **arXiv**: `2612.42892v1`  |  **提交日期**: 2026-12-26
+- **作者**: David Romero, Alexander Pondaven, Viacheslav Iablochnikov, Fabio Pizzati, Ivan Laptev
+
+Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint…
+
+---
+
+### [ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks](https://arxiv.org/abs/2612.42731v1)
+
+- **arXiv**: `2612.42731v1`  |  **提交日期**: 2026-12-26
+- **作者**: Tuyun Shang, Lei Zhang, Zeyu Zhang, Bo Yue, Yan Ding, Wei Zhai et al.
+
+Despite rapid progress in embodied AI, learned robot policies still inevitably fail under train-to-deployment distribution shifts. Existing human-in-the-loop remedies such as HG-DAgger rely on continuous human oversight to intervene and collect out-of-distribution (OOD) corrections, which is difficult to scale and remains tightly bound to specific tasks and scenes. To address these limitations, we introduce ReFlex, an agent-in-the-loop paradigm for real-time failure monitoring and pose-adaptive recovery without human intervention at runtime. ReFlex pairs a real-time multimodal risk monitor,…
+
+---
+
+### [BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI](https://arxiv.org/abs/2612.42716v1)
+
+- **arXiv**: `2612.42716v1`  |  **提交日期**: 2026-12-26
+- **作者**: Alessandro Sestini, Florian Fuchs Joakim Bergdahl, Amir Baghi, Jean-Philippe Barrette-LaPierre, Linus Gisslén
+
+Large Language Models (LLMs) have demonstrated strong reasoning capabilities that raise hopes for their use for embodied AI. However, their computational cost limits real-time, on-device deployment. Smaller models provide efficiency but fall short on reasoning-intensive tasks. We propose Behavioral Inference and Reasoning Distillation (BIRD), an on-policy online distillation framework that transfers reasoning from LLM teachers to efficient small language-action models. BIRD introduces a dual-head architecture comprising a non-autoregressive action head and an autoregressive reasoning head,…
+
+---
+
+### [Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents](https://arxiv.org/abs/2612.42494v1)
+
+- **arXiv**: `2612.42494v1`  |  **提交日期**: 2026-12-26
+- **作者**: Lin Li, Lixin Li, Wensheng Lin, Yufeng Zheng, Zhu Han
+
+Deploying large foundation models in embodied federated edge networks faces a dual bottleneck: the uplink volume of parameter-efficient fine-tuning exceeds the capacity of bandwidth-constrained wireless links; conventional magnitude-based compression ignores loss curvature and erroneously discards action-critical parameters, causing embodied task failures; and time-varying fading channels render static compression budgets either wasteful or deadline-violating. To address this, we propose CAFE (Curvature-Aware Federated Edge Fine-Tuning), a sparse uplink framework built on two complementary…
+
+---
+
 ## 📅 2026-12-25
 
 ### [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](https://arxiv.org/abs/2612.41457v1)

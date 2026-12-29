@@ -2,6 +2,170 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-29
+
+### [ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](https://arxiv.org/abs/2612.44685v1)
+
+- **arXiv**: `2612.44685v1`  |  **提交日期**: 2026-12-28
+- **作者**: Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai, Boxiao Wang, Zhaoran Feng et al.
+
+A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct…
+
+---
+
+### [When Do World Models Get "What If" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE](https://arxiv.org/abs/2612.44547v1)
+
+- **arXiv**: `2612.44547v1`  |  **提交日期**: 2026-12-28
+- **作者**: Junichiro Niimi
+
+World models aim to simulate "what if" futures under interventions, yet standard benchmarks grade only factual trajectories -- missing models that forecast realized paths accurately while misjudging unforeseen exogenous interventions. We introduce a checkpoint-forked Rung-2 CATE audit for model-in-the-loop agents: freezing a pretrained agent's environment state, internal state, observation context, and RNG at step $t$, we fork paired futures under exogenous $W_t \in \{0,1\}$ across disjoint seeds -- paired with calibrated reference forks and forced-action probes -- to grade the agent's own…
+
+---
+
+### [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518v1)
+
+- **arXiv**: `2612.44518v1`  |  **提交日期**: 2026-12-28
+- **作者**: Jiaxin Bai, Jiaxuan Xiong, Weizhi Fei, Hao Shi, Hongjun Xu, Yufei Li et al.
+
+An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…
+
+---
+
+### [Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence](https://arxiv.org/abs/2612.44398v1)
+
+- **arXiv**: `2612.44398v1`  |  **提交日期**: 2026-12-28
+- **作者**:  Genmo Team
+
+World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and…
+
+---
+
+### [AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search](https://arxiv.org/abs/2612.44292v1)
+
+- **arXiv**: `2612.44292v1`  |  **提交日期**: 2026-12-28
+- **作者**: Tianyi Gao, Danielle Beaulieu, Chih-Chuan Hsu, Brian Wei, Xiaohan Zhang, Srikumar Sastry et al.
+
+Efficient aerial search for human-specified goals requires anticipating what each move will reveal. Content next to the current view is often predictable even when distant regions are not, yet existing agents remain limited in turning such local foresight into better actions. We introduce AeroEVA (Envision, Verify, and Act), a vision-language model (VLM) agent that uses transition prediction in two roles: as a training signal, and as evidence checked before each move. To envision, its vision tower learns to predict features of the nearest patches in the neighboring region under each action,…
+
+---
+
+### [Harnessing General Foundation Models as World Models](https://arxiv.org/abs/2612.44233v1)
+
+- **arXiv**: `2612.44233v1`  |  **提交日期**: 2026-12-28
+- **作者**: Zongtan Li, Peng Shu, Hanqi Jiang, Tianming Liu
+
+A foundation model can forecast the effects of an action, but repeated calls make it costly to compare many actions. We present a harness for physical prediction from structured observations. It uses past errors and task rules to choose a local program, a frozen foundation model or a blend. It can also expand its program library by testing new proposals on past interactions. Across five models on 36 simulated systems, the harness skipped 37 of 108 calls per model and used 23% to 34% fewer inference tokens than direct prediction. Mean scores rose for all five models. After revising the tools,…
+
+---
+
+### [Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It](https://arxiv.org/abs/2612.44217v1)
+
+- **arXiv**: `2612.44217v1`  |  **提交日期**: 2026-12-28
+- **作者**: Yigui Feng, Junhan Sun, Mingzhe Liu, Yaojie Shen, Zhengxian Chen
+
+Video world models that predict in a learned latent space are surprised by physically impossible events, much as infants are. Because natural video is full of agents and frozen encoders yield strong semantic probes, intuitive psychology might be expected to emerge too. Instead, we find knowing without expecting. On mirror-symmetric violation-of-expectation stimuli modeled on infant tasks, V-JEPA 2's surprise (ViT-L, -H and -g, in 2D and 3D) ignores goals and beliefs, favoring familiar locations over goals (side-controlled AUC 0.09-0.37) and showing no false-belief effect (0.35-0.46); the same…
+
+---
+
+### [Do Physical World Models Get Interventions Right? Exact Counterfactual Tests in Fission and Fusion](https://arxiv.org/abs/2612.43794v1)
+
+- **arXiv**: `2612.43794v1`  |  **提交日期**: 2026-12-27
+- **作者**: Bahumanya R G, Samrendra Roy, Kazuma Kobayashi, Syed Bahauddin Alam
+
+World models are often selected by forecast error on held-out trajectories, yet are used to predict what happens when actions change. We test that second ability directly. Two physical simulators, a fission-reactor model and the TORAX tokamak transport code, allow exact replay from any saved state, giving the true response to any completed intervention. Across up to ten model families, forecast error and relative intervention-effect error rank models identically for new sequences from the training distribution (Kendall $τ_b=1.00$ on both simulators). For single-step, sustained and…
+
+---
+
+### [Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE](https://arxiv.org/abs/2612.43772v1)
+
+- **arXiv**: `2612.43772v1`  |  **提交日期**: 2026-12-27
+- **作者**: Yanzuo Lu, Ronglai Zuo, Shuiyang Mao, Wei Liu, Stefanos Zafeiriou, Jiankang Deng
+
+Most recent works on interactive world models distill offline teachers into few-step streaming students through Distribution Matching Distillation (DMD). However, this distillation is heterogeneous, as DMD must not only reduce steps but also address exposure bias and adapt bidirectional attention over a full clip to causal or windowed attention for generating video chunk by chunk. To resolve this mismatch, we introduce Relay Forcing, which pretrains a relay teacher in the streaming regime of the student so that DMD is homogeneous and focuses on reducing steps. In each window, our relay DiT…
+
+---
+
+### [VILM: Voxel-Indexed Latent Memory for Video World Models](https://arxiv.org/abs/2612.43557v1)
+
+- **arXiv**: `2612.43557v1`  |  **提交日期**: 2026-12-27
+- **作者**: Changsong Lei, Sheng Ye, Mengfei Xia, Yuze He, Kairui Wen, Shaocong Wang et al.
+
+Video world models use explicit 3D memory to preserve spatial consistency across generated views. However, RGB-space memories store dense scene observations and require rendering and re-encoding to condition generation on a new view. We propose VILM, a voxel-indexed latent memory framework that stores observations in sparse voxels together with their source viewing geometry. Given a target camera, VILM identifies visible memory entries and uses target-conditioned attention to aggregate relevant observations into target-aligned latent features for generation. Reading directly from latent…
+
+---
+
+### [Ananke-WorldModel via Contractive 4D Lorentz Dynamics](https://arxiv.org/abs/2612.43483v1)
+
+- **arXiv**: `2612.43483v1`  |  **提交日期**: 2026-12-27
+- **作者**: Zhongping Ji
+
+Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic. In our experiments, the covariance condition numbers of baseline models range from $10^5$ to nearly $10^7$ at step 50. We introduce \textbf{Ananke-WorldModel} (\textbf{Ananke-WM}), a joint-embedding predictive world model that represents visual features as points on a product of unit hyperboloids $(\HH^3)^K$, each with a separate log radius. Given recent observations and actions, a causal Transformer predicts a rotation…
+
+---
+
+### [Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding](https://arxiv.org/abs/2612.43389v1)
+
+- **arXiv**: `2612.43389v1`  |  **提交日期**: 2026-12-27
+- **作者**: Yuxuan Cai, Jie Zhou, Yutao Yang, Zhilong Ge, Xinzhi Wang, Yuting Shao et al.
+
+Autonomous scientific agents need executable, deterministically verifiable environments pairing a researcher's specification, a pre-task workspace, and offline checks. Unlike software engineering, where public pull requests provide issues, repositories, and tests, computational science relies on specialized empirical data and brittle toolchains that resist a priori synthesis and rarely include tests. Scalable pipelines fail under this gap: forward synthesis constructs fully synthetic sandboxes, whereas lossy trace reuse substitutes language world models or compromises offline isolation,…
+
+---
+
+### [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling](https://arxiv.org/abs/2612.43260v1)
+
+- **arXiv**: `2612.43260v1`  |  **提交日期**: 2026-12-27
+- **作者**: Yibiao Hu, Haoyu Zhao, Xudong Wang, Weiguang Zhao, Xun Xu, Ziyi Ye et al.
+
+Visuomotor imitation policies learn complex manipulation skills from demonstrations, yet they must infer grasp stability from images and proprioception. When the fingers obscure the object, a policy may miss the onset of slip and continue to the next stage after losing its grasp. Changes in fingertip forces can reveal slip before the object visibly moves, giving the hand time to respond. We present DexTacMimic, a visuotactile framework for long-horizon bimanual dexterous manipulation that uses touch to correct grasps and track task progress. The Visuotactile Action Policy adjusts wrist and…
+
+---
+
+### [PhyStory Technical Report: Persistent Chronological Memory and Real-Time Egocentric World Modeling](https://arxiv.org/abs/2612.42818v1)
+
+- **arXiv**: `2612.42818v1`  |  **提交日期**: 2026-12-26
+- **作者**: Yijie Xu, Sicheng Hu, Hongyang Cheng, Meihao Fan, Hao Jiang, Gyeryung Oh et al.
+
+Hands change the world; cameras only look at it. An egocentric world model must therefore remember not only where things are but what happened to them, such as which drawer was opened or what went into a cup, long after those objects leave the view. Most long-horizon video world models build a retrieval rule such as camera overlap or a sliding window into training, which discards the intervening actions that explain these changes. We present PhyStory, an open-source 5B egocentric world model that instead keeps the full chronological history in context. Each 30 fps chunk attends to up to 2,048…
+
+---
+
+### [When Can Local Planning Replace Search in World Models?](https://arxiv.org/abs/2612.42714v1)
+
+- **arXiv**: `2612.42714v1`  |  **提交日期**: 2026-12-26
+- **作者**: Ashesh Kaji
+
+Test-time planning in latent world models currently relies on broad zero-order sampling (CEM) or backpropagated multiple shooting (PALM), both of which face steep latency or memory walls as predictors and visual latents scale. A natural expectation is that as world models become more accurate, lightweight forward-only local refinement should replace broad search. We test when this transition occurs by studying Ray-GN, a forward-only Gauss-Newton planner requiring zero backpropagation, across 2D manipulation (PushT), 2D navigation (Wall), and 3D manipulation (RoboJEPA). We find that the gap…
+
+---
+
+### [World Models Beyond Native Encoders: Guiding Perception and Task Readouts with Frozen Dynamics](https://arxiv.org/abs/2612.42651v1)
+
+- **arXiv**: `2612.42651v1`  |  **提交日期**: 2026-12-26
+- **作者**: Kaixiang Shu
+
+Can a frozen world model support different visual encoders and task objectives? We use forecasts from the public DINO-WM PushT predictor to guide both perception and task readouts while keeping the predictor and visual backbones frozen. Each encoder independently fits a ridge map using 1,024 shared image pairs. On 50 previously inspected validation tasks, ViT-B/16 observations and MobileNetV3 goals solve 44 tasks, compared with 45 for native DINOv2. In a separate closed-loop test with MobileNetV3 on both inputs, live images raise success by 26.8 percentage points over repeating the initial…
+
+---
+
+### [Tunnel Room: Probing What JEPA World Models Preserve](https://arxiv.org/abs/2612.42557v1)
+
+- **arXiv**: `2612.42557v1`  |  **提交日期**: 2026-12-26
+- **作者**: Yash Dagade, Taj Gillin
+
+Joint-Embedding Predictive Architectures (JEPAs) learn representations that abstract away visual details unnecessary for prediction, but which information is preserved or discarded remains poorly understood. We introduce Tunnel Room, a controlled navigation benchmark that probes this question by making a small visual cue, such as color or shape, determine where a tunnel leads. We study LeWorldModel (LeWM) and find a consistent separation between learning where tunnels are and where they lead. On Tunnel Room Color, linear probes recover tunnel locations with mean $R^2 = .934$, but achieve only…
+
+---
+
+### [Rank-JEPA: Relative Action Scoring with Latent Prediction Differences](https://arxiv.org/abs/2612.42507v1)
+
+- **arXiv**: `2612.42507v1`  |  **提交日期**: 2026-12-26
+- **作者**: Ling Chen, Junhao Chen, Zhen Tian
+
+A world model can predict two grasps more accurately and still switch its preference to the one that misses. In joint-embedding predictive architectures (JEPAs), prediction error measures agreement with each action's outcome. Goal-based selection depends on the cost gap. Rank-JEPA scores changes in commands and predicted states relative to a policy proposal, using rollouts from a common start. On grasp pairs where H-JEPA reversed a correct ranking as both forecasts improved, Rank-JEPA ranked 77.8% correctly from the initial image, versus 67.3% for goal distance on the same forecasts. On Cube…
+
+---
+
 ## 📅 2026-12-25
 
 ### [WorldShop: Training-Free Scene Editing for Interactive World Models](https://arxiv.org/abs/2612.41455v1)
