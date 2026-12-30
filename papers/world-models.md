@@ -2,6 +2,251 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-30
+
+### [WorldBind: Surfel-Anchored Memory for Persistent World Generation](https://arxiv.org/abs/2612.47186v1)
+
+- **arXiv**: `2612.47186v1`  |  **提交日期**: 2026-12-29
+- **作者**: Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu, Menghan Xia, Ying Shan et al.
+
+Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe…
+
+---
+
+### [PixelWorld: Physically Consistent Video Generation with Pixel Programming](https://arxiv.org/abs/2612.47147v1)
+
+- **arXiv**: `2612.47147v1`  |  **提交日期**: 2026-12-29
+- **作者**: Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang et al.
+
+Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes…
+
+---
+
+### [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118v1)
+
+- **arXiv**: `2612.47118v1`  |  **提交日期**: 2026-12-29
+- **作者**: Haowen Sun, Yiwei Zhang, Ruian Zeng, Yanran Zhang, Wenzhao Zheng, Jie Zhou et al.
+
+Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based…
+
+---
+
+### [Discovering Efficient Formulas from Code World Models](https://arxiv.org/abs/2612.47064v1)
+
+- **arXiv**: `2612.47064v1`  |  **提交日期**: 2026-12-29
+- **作者**: Kai Ruan, Hao Sun
+
+Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration.…
+
+---
+
+### [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951v1)
+
+- **arXiv**: `2612.46951v1`  |  **提交日期**: 2026-12-29
+- **作者**: Xuyuan Xiong, Jiwen Yu, Yao Lai, Xintao Wang, Pengfei Wan, Xihui Liu
+
+Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard commands, mouse motion, camera poses, and robot-arm trajectories. Yet existing models typically train action-specific modules in isolated representations that are difficult to combine without paired multi-action supervision. We introduce CompWorld, a framework that projects heterogeneous action streams into a text-aligned unified action space using the pretrained text space of a video…
+
+---
+
+### [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933v1)
+
+- **arXiv**: `2612.46933v1`  |  **提交日期**: 2026-12-29
+- **作者**: Mohan Liu
+
+A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to…
+
+---
+
+### [When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models](https://arxiv.org/abs/2612.46760v1)
+
+- **arXiv**: `2612.46760v1`  |  **提交日期**: 2026-12-29
+- **作者**: Pradeep Kr. Banerjee, Frank Röder, Nihat Ay
+
+Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned world model to identify decision-critical bottleneck states, prioritizes replay and imagination around them, and propagates value through sparse bottleneck chains using replay-derived returns. A…
+
+---
+
+### [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670v1)
+
+- **arXiv**: `2612.46670v1`  |  **提交日期**: 2026-12-29
+- **作者**: Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, Juncheng Hu, Zhenji Li, Guotao Liang et al.
+
+A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We…
+
+---
+
+### [VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds](https://arxiv.org/abs/2612.46643v1)
+
+- **arXiv**: `2612.46643v1`  |  **提交日期**: 2026-12-29
+- **作者**: Zhengyuan Lin, Xiaojie Xu, Zhen Li, Yufei Zheng, Runyi Li, Yonghao Yu et al.
+
+Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate…
+
+---
+
+### [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525v1)
+
+- **arXiv**: `2612.46525v1`  |  **提交日期**: 2026-12-29
+- **作者**: Bohan Li, Hongsi Liu, Shu Han, Baorui Peng, Hu Zhu, Chao Ma et al.
+
+Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint. We present OmniNWM-fast, a real-time interactive 4D driving world model that unifies action-controlled causal generation, online 4D scene reconstruction, and lightweight 3D sensor prediction. Building on OmniNWM's joint multimodal latent space and canonical Plucker ray maps, we distill a 50-step bidirectional generator into a few-step causal model with a rolling key-value cache. Staged distillation limits long-horizon drift across modalities. To sharpen RGB images…
+
+---
+
+### [A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results](https://arxiv.org/abs/2612.46500v1)
+
+- **arXiv**: `2612.46500v1`  |  **提交日期**: 2026-12-29
+- **作者**: Jee Eun Kim, Donghyeon Choi, Sunho Lee, Seonhwa Kim, Jungin Jang, Woo Kyoung Han et al.
+
+Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are…
+
+---
+
+### [Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft](https://arxiv.org/abs/2612.46165v1)
+
+- **arXiv**: `2612.46165v1`  |  **提交日期**: 2026-12-29
+- **作者**: Hang Yin, Zongwei Huo, Junfu Pu, Guangzhi Wang, Xiaodong Cun, Xin Li et al.
+
+Minecraft game agents must understand how their actions change the scene and respond with low latency. Discrete autoregressive world models offer a way to predict these changes, but long token sequences limit generation efficiency, and separate image and action segments complicate parallel decoding across frames. To address these challenges, we propose a novel framework that represents visual observations and controls with shared discrete tokens. Built on a pretrained visual tokenizer, our model uses action-conditioned feature modulation to scale and shift hidden image-feature channels,…
+
+---
+
+### [SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving](https://arxiv.org/abs/2612.46121v1)
+
+- **arXiv**: `2612.46121v1`  |  **提交日期**: 2026-12-29
+- **作者**: Xiaoyu Li, Jiajia Fu, Xian Wu, Jianyun Xu, Chunyong Hu, Ruihang Li et al.
+
+Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This…
+
+---
+
+### [Auditing world models with limited controller access](https://arxiv.org/abs/2612.45978v1)
+
+- **arXiv**: `2612.45978v1`  |  **提交日期**: 2026-12-29
+- **作者**: Ayush Bhardwaj, Aditya Varna Iyer
+
+A world model can accurately predict how often a robot succeeds while recommending actions that substantially reduce its achievable performance. In a selected CartPole experiment, a learned model predicts average success within 0.05 percentage points of the reference estimate, yet its final recommendation sacrifices 11.23 percentage points relative to the best decision using the recorded history. Can such failures be established from historical trajectories alone? We study this question when an evaluator observes the robot's actions and outcomes but has limited access to the controller that…
+
+---
+
+### [World Models as Version Spaces: Safe Tool Use under Hidden Rules](https://arxiv.org/abs/2612.45800v1)
+
+- **arXiv**: `2612.45800v1`  |  **提交日期**: 2026-12-29
+- **作者**: Yi Xu, Qiang Chen, Jian Yang, Sijin Wang, Yi Chen, Xin Cao
+
+World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible errors that later replanning cannot undo. To address this challenge, we introduce VERSA, a world model that represents a version space of execution rules that remain plausible given the available evidence. VERSA learns a joint rule posterior through conditional flow matching and predicts plan…
+
+---
+
+### [JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models](https://arxiv.org/abs/2612.45727v1)
+
+- **arXiv**: `2612.45727v1`  |  **提交日期**: 2026-12-29
+- **作者**: Zhewen He, Junyi Hu, Jiazhao Liang, Haomian Huang, Yi Fang
+
+A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for…
+
+---
+
+### [Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks](https://arxiv.org/abs/2612.45710v1)
+
+- **arXiv**: `2612.45710v1`  |  **提交日期**: 2026-12-29
+- **作者**: Md. Najib Hasan, Mst. Jannatun Ferdous Rain, Nazmul Siddique
+
+The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongside employment displacement, inequality, and intellectual dependency, raise a fundamental question: does AI genuinely serve human development? This study investigates AI benefits and burdens through a structured evidence synthesis of 237 records, including 207 quantitative observations. We propose the AI-Human Balance (AIHB) framework, a mathematically defined…
+
+---
+
+### [From Goal Competence to Predictive World Models in POMDPs](https://arxiv.org/abs/2612.45693v1)
+
+- **arXiv**: `2612.45693v1`  |  **提交日期**: 2026-12-29
+- **作者**: Keshav Goyal, Suraj Yadav
+
+What predictive information does competence across many goals reveal about a partially observed environment? We study finite communicating partially observable Markov decision processes, using only the first actions of a deterministic goal-conditioned policy. Our approach pulls back a distance on observable path distributions to the space of environments. With strictly positive emissions, this geometry characterizes exactly when two environments admit competent agents whose first actions agree on every finite observable goal. Under the same assumption, relative regret $δ<1$ on every such goal…
+
+---
+
+### [FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL](https://arxiv.org/abs/2612.45543v1)
+
+- **arXiv**: `2612.45543v1`  |  **提交日期**: 2026-12-28
+- **作者**: Zhanxiang Cao, Simiao Wang, Mingrui Yu, Jiaxi Huang, Liangyu Qin, Xiaofan Li et al.
+
+Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same…
+
+---
+
+### [Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance](https://arxiv.org/abs/2612.45474v1)
+
+- **arXiv**: `2612.45474v1`  |  **提交日期**: 2026-12-28
+- **作者**: Amol Harsh, Jean Lahoud, Rao Muhammad Anwer, Hisham Cholakkal, Vineeth N Balasubramanian, Salman Khan et al.
+
+Video world models are increasingly explored as simulators for robotics, autonomous driving, and content creation. In such scenarios, they must generate plausible scene appearances from previously unseen viewpoints, while preserving the identity of objects as the camera moves. This capability is particularly challenging in open-world environments, where objects may differ substantially from those encountered during training. However, whether current world models preserve scene and object consistency equally well for familiar and unfamiliar inputs remains largely unexplored. To address this…
+
+---
+
+### [GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408v1)
+
+- **arXiv**: `2612.45408v1`  |  **提交日期**: 2026-12-28
+- **作者**: Dianyi Wang, Leheyi De, Shu Yao, Wenhan Wang, Wenhao Fan, Xiangzhao Hao et al.
+
+Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the…
+
+---
+
+### [MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.45358v2)
+
+- **arXiv**: `2612.45358v2`  |  **提交日期**: 2026-12-28
+- **作者**: Yufei Jia, Zhanxiang Cao, Simiao Wang, Zifan Wang, Meng Li, Heng Zhang et al.
+
+Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlier. Short-window differentiable simulation gives accurate gradients but cannot see such drift, so existing methods screen the library with a learned world model. Finding drift needs only full-clip forward rollouts, and correcting it only short-window gradients: the state the policy reaches, not the gradient, should cross the long horizon. The simulator must sweep the…
+
+---
+
+### [Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models](https://arxiv.org/abs/2612.45303v1)
+
+- **arXiv**: `2612.45303v1`  |  **提交日期**: 2026-12-28
+- **作者**: Aniruddha Chattopadhyay, Ashraf Abdul-Muumin, Kaushik Roy
+
+In multi-hop question answering, an agent must combine facts from different passages to answer a user's question. As the agent builds a world model from these passages, its predictions can influence which facts it records. Greater agreement between predictions and recorded facts may therefore reflect better anticipation or more selective evidence acquisition. We introduce Q-PAIR, a framework for learning symbolic world models from successive documents. As a language model builds a knowledge graph, it generates its own open questions about missing information. Each open question predicts that…
+
+---
+
+### [Gamification Is All You Need](https://arxiv.org/abs/2612.45075v1)
+
+- **arXiv**: `2612.45075v1`  |  **提交日期**: 2026-12-28
+- **作者**: Bill X. Huang, Hui Xie, Jinxin Yao, Xinzhou Wang, Jianquan Wei
+
+We propose a cloud robotics architecture based on a persistent multiplayer world shared by human teachers and AI agents. HARIX Cloud Brain maintains the digital-twin world model. The super-agent plays the game as the robot apprentice and controls the robot's digital twin. The human teacher acts as mentor and can take over the same avatar to demonstrate or correct a motion. The cloud computing platform runs the world and configures groups of large models to work together. The Robot Connect Unit (RCU) maintains an onboard digital twin, checks requests and maps approved motions to reference…
+
+---
+
+### [The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support](https://arxiv.org/abs/2612.44923v1)
+
+- **arXiv**: `2612.44923v1`  |  **提交日期**: 2026-12-28
+- **作者**: Paria Mehrani, Markus D. Solbach, John K. Tsotsos
+
+There is great interest recently in world models, specifically, the ways in which intelligent systems represent the external world and use that representation to reason, plan, act and affect real environments. Tolman's seminal cognitive map had the same intent and spawned a wealth of ideas. We examine here a spatial model-focussed literature on this topic, human, rodent, and machine, from a different vantage point than seen previously. We imagine a realistic scenario where no model or map of the spatial environment is available and consider the questions one might ask of a spatial map if one…
+
+---
+
+### [MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents](https://arxiv.org/abs/2612.44851v1)
+
+- **arXiv**: `2612.44851v1`  |  **提交日期**: 2026-12-28
+- **作者**: Yang Li, Wenyuan Sheng, Hao Zhou, Zhehan Li, Feng Yan, Lin Ma et al.
+
+A dexterous intent never specifies how the fingers should contact the object, often omits the finger motion, and is accompanied by an object state that is refreshed intermittently and with error. We argue that a dexterous controller should be trained and judged by what happens to the object, so that it completes what the intent leaves out. We present Heft, a single tactile policy that encodes a hand-object intent as a discrete action code and closes the feedback loop at every control step using proprioception and touch. Heft is trained through a learned world model that predicts per-link…
+
+---
+
+### [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518v2)
+
+- **arXiv**: `2612.44518v2`  |  **提交日期**: 2026-12-28
+- **作者**: Jiaxin Bai, Jiaxuan Xiong, Weizhi Fei, Hao Shi, Hongjun Xu, Yufei Li et al.
+
+An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…
+
+---
+
 ## 📅 2026-12-29
 
 ### [ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation](https://arxiv.org/abs/2612.44685v1)

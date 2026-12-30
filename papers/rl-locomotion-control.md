@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-30
+
+### [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093v1)
+
+- **arXiv**: `2612.47093v1`  |  **提交日期**: 2026-12-29
+- **作者**: Lei Huang, Abhay Deshpande, Samuel M. Batema, Edison Zhu, Muhammad Zubair Irshad, Sergey Zakharov et al.
+
+Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated…
+
+---
+
+### [Code-Guided Policy Learning](https://arxiv.org/abs/2612.46251v1)
+
+- **arXiv**: `2612.46251v1`  |  **提交日期**: 2026-12-29
+- **作者**: Yaoyutong Shen, Di Wu, Dongchen Zheng, Jiahui Chen, Feiran You, Jiayu Chen et al.
+
+Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency and inference costs, or deploy executable programs, whose development requires considerable effort to ensure robustness in real-world environments. A promising solution is to distill the task-solving capabilities of coding agents into neural policies, but existing approaches primarily rely on offline demonstration…
+
+---
+
+### [Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement](https://arxiv.org/abs/2612.46234v1)
+
+- **arXiv**: `2612.46234v1`  |  **提交日期**: 2026-12-29
+- **作者**: Hanjiang Hu, Silong Yong, Cheng Yang, Menglei Chai, Spencer Ma, Bowei Li et al.
+
+Reinforcement learning (RL) is cheap in simulation, but its result is judged on the real robot. The sim-to-real gap is difficult to close because a policy can learn to exploit small errors in the simulator. To narrow this gap, we study how the simulator and the policy co-evolve. Recursive Sim-to-Real (RS2R) alternates between two parameter spaces. In the policy space, it trains a residual policy on a reference trajectory by safe RL in the current simulator. In the simulation space, it keeps the played trajectories fixed and re-fits the simulator's physical parameters to what the robot did.…
+
+---
+
+### [Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing](https://arxiv.org/abs/2612.45721v1)
+
+- **arXiv**: `2612.45721v1`  |  **提交日期**: 2026-12-29
+- **作者**: Zheng Pan, Peilin Li, Xinxiang Huang, Hao Sun, Yan Ma, Liang Yu et al.
+
+A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front…
+
+---
+
+### [An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study](https://arxiv.org/abs/2612.45486v1)
+
+- **arXiv**: `2612.45486v1`  |  **提交日期**: 2026-12-28
+- **作者**: Johannes Ringwald, Sami Haddadin
+
+Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering…
+
+---
+
 ## 📅 2026-12-29
 
 ### [Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents](https://arxiv.org/abs/2612.44020v1)

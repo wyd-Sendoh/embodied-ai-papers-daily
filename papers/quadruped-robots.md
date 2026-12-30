@@ -2,6 +2,44 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-30
+
+### [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](https://arxiv.org/abs/2612.47032v1)
+
+- **arXiv**: `2612.47032v1`  |  **提交日期**: 2026-12-29
+- **作者**: Trishit Mondal, Ameya D. Jagtap
+
+Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent…
+
+---
+
+### [Interpretable and Efficient Equivariant State Representations for Locomotion Policies](https://arxiv.org/abs/2612.46728v1)
+
+- **arXiv**: `2612.46728v1`  |  **提交日期**: 2026-12-29
+- **作者**: Evelyn D'Elia, Luc Brogat-Motte, Edoardo Caldarelli, Giulio Turrisi, Claudio Semini, Lorenzo Rosasco
+
+Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra complexity to the RL algorithm, which increases training time. In this work, we propose eRFFKooP, which employs fixed equivariant random Fourier features and closed-form Koopman approximation to reduce the number of samples and time required to train a successful policy. We accompany this framework with theoretical…
+
+---
+
+### [One Action Protocol for All Robots](https://arxiv.org/abs/2612.45982v1)
+
+- **arXiv**: `2612.45982v1`  |  **提交日期**: 2026-12-29
+- **作者**: Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen, Jianhuan Lai et al.
+
+Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This…
+
+---
+
+### [SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents](https://arxiv.org/abs/2612.45878v1)
+
+- **arXiv**: `2612.45878v1`  |  **提交日期**: 2026-12-29
+- **作者**: Dongze He, Qianqian Xu, Zitai Wang, Cong Hua, Qingming Huang
+
+Embodied agents in changing environments need to learn motor skills from scratch, reuse earlier skills when conditions return, and redesign broken gaits without losing prior ones. Existing robot-use agents (RUAs) often rely on pre-built actions or edit one script in place, overwriting earlier skills and struggling with structural faults. Inspired by cognitive schemas, we introduce SchemaRUA, a two-timescale RUA framework that builds a library of local joint-control programs with a frozen foundation model and no between-stage resets. Local programs drive joints at hundreds of steps per second…
+
+---
+
 ## 📅 2026-12-29
 
 ### [Autonomous Guiding of Crane-Suspended Loads Using a General-Purpose Mobile Robot during Transport and Placement](https://arxiv.org/abs/2612.44533v1)

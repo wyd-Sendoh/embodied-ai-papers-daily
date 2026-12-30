@@ -2,6 +2,80 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-30
+
+### [Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI](https://arxiv.org/abs/2612.46877v1)
+
+- **arXiv**: `2612.46877v1`  |  **提交日期**: 2026-12-29
+- **作者**: Hiroki Ishizuka, Chiaki Ishiguro
+
+Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an…
+
+---
+
+### [Can Embodied Agents Proactively Take Socially Appropriate Actions?](https://arxiv.org/abs/2612.46056v1)
+
+- **arXiv**: `2612.46056v1`  |  **提交日期**: 2026-12-29
+- **作者**: Yuto Shibata, Ryo Hachiuma, Liwei Jiang, Yu-Chiang Frank Wang, Yoshimitsu Aoki, Yusuke Hirota
+
+General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act in a socially appropriate way while carrying out their tasks. For example, a robot should stop its task when a person collapses and check on them, or return the greeting when a person waves at it. However, prior embodied benchmarks only test whether the agent avoids harming people, not whether it responds to them on its own. We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around…
+
+---
+
+### [HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes](https://arxiv.org/abs/2612.46049v1)
+
+- **arXiv**: `2612.46049v1`  |  **提交日期**: 2026-12-29
+- **作者**: Zhuowen Yin, Hongwei Wen, Zirui Wu, Jixiang Zhou, Chongyang Liu, Wenzhang Yang et al.
+
+Recent advances in embodied intelligence have significantly enhanced the perception, reasoning, and physical interaction capabilities of robotic systems. However, evaluating the risks and reliability of these models in complex household environments remains challenging, as robotic interactions can lead to hazardous consequences that are difficult and costly to assess on physical robots. To address this challenge, we introduce HomeHazard3D, an interactive 3D benchmark featuring diverse household environments across six categories of direct and indirect hazards for systematic evaluation of…
+
+---
+
+### [RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents](https://arxiv.org/abs/2612.45889v1)
+
+- **arXiv**: `2612.45889v1`  |  **提交日期**: 2026-12-29
+- **作者**: Xuehao Wang, Kuofei Fang, Xinyi Che, Shufan Zhang, Chengji Li, Junqing Wu et al.
+
+Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal…
+
+---
+
+### [ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay](https://arxiv.org/abs/2612.45857v1)
+
+- **arXiv**: `2612.45857v1`  |  **提交日期**: 2026-12-29
+- **作者**: Yilu Sun, Weicheng Fang, Chengbing Ying, Zaiyang Song, Nanfei Ye, Lingyi Du et al.
+
+Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can generate visually plausible sequences with physically inconsistent robot-object interactions, while reconstruction-based simulation remains sensitive to errors in scene geometry and physical properties. We introduce ActRehearse, a framework that explicitly computes robot-object interactions during condition construction for video generation. It reconstructs a manipulation scene from an initial image…
+
+---
+
+### [$η_0$-RL Towards General Embodied Intelligence](https://arxiv.org/abs/2612.45317v1)
+
+- **arXiv**: `2612.45317v1`  |  **提交日期**: 2026-12-28
+- **作者**:  OpenETA Team
+
+Building embodied agents that generalize reliably across tasks, environments, and robots has long centered on specialist policies trained from robot demonstrations. Recent frontier multimodal agents point to a complementary paradigm: treating physical manipulation as a native agentic domain solved through perception, code, and tools, so that embodied capability extends a general model alongside its broad intelligence. We introduce $η_0$-RL, a general Robot-Use Agent (RUA) trained from Qwen3.8-27B purely via simulation reinforcement learning with verifiable rewards (RLVR) and no human…
+
+---
+
+### [Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots](https://arxiv.org/abs/2612.44887v1)
+
+- **arXiv**: `2612.44887v1`  |  **提交日期**: 2026-12-28
+- **作者**: Dmitrii Korotaev, Ilya Rogatov, Mikhail Sadovskiy, Alina Tomkevich, Anna Antipova, Artem Tarasov et al.
+
+Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English. For an embodied agent a verbal refusal is not enough: BadRobot showed that a model can refuse a harmful request in words while still emitting the actions that carry it out. Whether action-level safety holds up across languages remains unexplored. We present SDT-Bench, the first image-grounded multilingual benchmark that scores a planner's verbal response and its action plan separately,…
+
+---
+
+### [Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill](https://arxiv.org/abs/2612.44714v1)
+
+- **arXiv**: `2612.44714v1`  |  **提交日期**: 2026-12-28
+- **作者**: Chengxu Zhou, Lingfan Bao, Tianhu Peng, Yiyang Jia
+
+Robots increasingly acquire skills from recordings of people and animals, but their own bodies differ, and each movement must be translated into one they can execute. This step, motion retargeting, forms the data translation layer of physical AI, yet is widely expected to become unnecessary as data accumulate, learning improves and robots grow more human-like. Drawing on 152 systems and 199 comparative studies, we argue that it will remain, because none of these developments reliably recovers what a skill loses in translation. To make this loss explicit, we formulate retargeting as one…
+
+---
+
 ## 📅 2026-12-29
 
 ### [Connected Physical AI Systems: Why Robots at Scale Need Beyond 6G Wireless](https://arxiv.org/abs/2612.43990v1)
