@@ -2,6 +2,98 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-31
+
+### [When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models](https://arxiv.org/abs/2612.48454v1)
+
+- **arXiv**: `2612.48454v1`  |  **提交日期**: 2026-12-30
+- **作者**: Xiyue Xu, Xuanhan Wang, Taotao Lu, Duo Peng, Pengpeng Zeng, Ying Cheng et al.
+
+Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from…
+
+---
+
+### [Interject: Measuring the Value of Interrupting a Robot Policy](https://arxiv.org/abs/2612.48327v1)
+
+- **arXiv**: `2612.48327v1`  |  **提交日期**: 2026-12-30
+- **作者**: Ziying Song, Zejian Kang, Lei Yang, Lin Liu, Shaoqing Xu, Mingyu Ma et al.
+
+A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted continuation under the same deadline, and credits only the margin over a second, fresh continuation. In closed loop it pairs whole episodes from the same start and adds a task…
+
+---
+
+### [CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment](https://arxiv.org/abs/2612.48262v1)
+
+- **arXiv**: `2612.48262v1`  |  **提交日期**: 2026-12-30
+- **作者**: Chang Wu, Yuqi Zhu, Gang He, Jiahao Shi, Guancheng Quan, Kepeng Xu et al.
+
+Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a two-stage compression adapter, consisting of Compression Prior Extraction (CPE) and Compression-Aware Modulation (CAM). CPE employs a pretrained compression-adaptive extractor to…
+
+---
+
+### [Adversarially Robust Failure Monitoring for Vision--Language--Action Policies](https://arxiv.org/abs/2612.48217v1)
+
+- **arXiv**: `2612.48217v1`  |  **提交日期**: 2026-12-30
+- **作者**: Amirmohammad Farzaneh, Osvaldo Simeone
+
+Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure monitors are needed to promptly detect executions that are likely to be unsuccessful without repeatedly interrupting successful ones. Existing monitors, such as SAFE, control the probability of a false alarm via conformal calibration, assuming that successful calibration and test rollouts are exchangeable. However, this guarantee may not hold under inference-time adversarial attacks to the VLA, which…
+
+---
+
+### [BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces](https://arxiv.org/abs/2612.47872v1)
+
+- **arXiv**: `2612.47872v1`  |  **提交日期**: 2026-12-30
+- **作者**: Weidong Wang, Yifan Han, Ruojiang Bai, Lu Yin, Hanqing Wang, Weiyu Guo et al.
+
+Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstrations. Under a fixed rank budget, however, each new update can displace directions that earlier policies rely on. Even when a direction is preserved, the shared backbone's response along it may already differ from the response an earlier action head was trained to use. We propose BasisMerge, a framework that uses the accumulated update as the reference for merging and each source update as the reference for execution.…
+
+---
+
+### [Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$](https://arxiv.org/abs/2612.47722v1)
+
+- **arXiv**: `2612.47722v1`  |  **提交日期**: 2026-12-30
+- **作者**: Raahim Arbaz, Muhammad Ibrahim Khalid, Walid Khalid, Eury Raza, Daneyal Rafique, Irtaza Khalid
+
+Fine-tuning a vision-language model (VLM) into a vision-language-action model (VLA) for robot control often costs the model its language output. Three descendants of PaliGemma show this: $π_0$ and $π_0$-FAST write no COCO captions, and yet $π_{0.5}$ captions when asked a plain question - which naturally begs the question: where in the network is the loss? We use functional diffing with the parent as a fixed reader to swap each descendant's output layers into PaliGemma, feed its intermediate hidden states into PaliGemma's upper layers through linear maps, and probe those states for image…
+
+---
+
+### [Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching](https://arxiv.org/abs/2612.47505v1)
+
+- **arXiv**: `2612.47505v1`  |  **提交日期**: 2026-12-30
+- **作者**: Matthew H. Taylor, Hongzhan Yu, Sicun Gao
+
+Vision-language-action (VLA) policies often remain effective under visual disturbances such as changes in lighting, but it is not well understood why their behavior is insensitive to some perturbations and highly sensitive to others. As a first step toward understanding this robustness, we study a more local question: given a fixed observation and a perturbation to its visual conditioning, how much can the distribution of executed action chunks change? We formulate this question probabilistically and derive a local bound on the shift of the action distribution under small perturbations. The…
+
+---
+
+### [Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO](https://arxiv.org/abs/2612.47436v1)
+
+- **arXiv**: `2612.47436v1`  |  **提交日期**: 2026-12-29
+- **作者**: Bojun Long, Zonghao Yan, Xuanlu Zhao, Zhonghao Sun, Hanbo Ma, Liuhaichen Yang et al.
+
+When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a vision-language-action policy under visual feedback from WoVR. We replay each sequence in LIBERO and independently evaluate the same policy with simulator feedback. Among sequences classified as successful by a visual reward model, 27.0% failed on replay (95% scene bootstrap CI, 25.2%-28.8%). From the starting states of these failed replays, the policy succeeded in 71.3% of trials when allowed to respond to simulator…
+
+---
+
+### [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](https://arxiv.org/abs/2612.47340v1)
+
+- **arXiv**: `2612.47340v1`  |  **提交日期**: 2026-12-29
+- **作者**: Shaokai Wu, Yong Deng, Zeyu Huang, Yubo Dong, Yue Ding, He Zhang et al.
+
+Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves four failure modes unresolved: constant source height and white tabletops yield zero height-sensitivity gradient or local stereo disparity information; regressing altered views onto uncoupled action targets collapses conditional action variance; independent Gaussian draws across overlapping chunks create seam discrepancies while standardized 6D…
+
+---
+
+### [S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130v2)
+
+- **arXiv**: `2612.45130v2`  |  **提交日期**: 2026-12-28
+- **作者**: Chujie Wang, Yuhao Pan, Sibo He, Zien Wang, Wenchao Xu, Xi Chen et al.
+
+General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution…
+
+---
+
 ## 📅 2026-12-30
 
 ### [When and How to Apply Visual Instructions for Vision-Language-Action Models](https://arxiv.org/abs/2612.46896v1)

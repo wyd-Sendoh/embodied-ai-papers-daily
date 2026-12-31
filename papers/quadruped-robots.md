@@ -2,6 +2,98 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-31
+
+### [More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion](https://arxiv.org/abs/2612.48841v1)
+
+- **arXiv**: `2612.48841v1`  |  **提交日期**: 2026-12-30
+- **作者**: Jackson Habala, Chen Mo, Guijing Duan, Andrei Zamfiroiu, Xiyuan Wang, Sihan Wang et al.
+
+Animals with six or more legs constitute much of terrestrial animal diversity, yet the pursuit of agility in robotics has largely focused on machines with two or four legs. The benefits of additional legs are commonly attributed to stability and robustness, leaving fundamental questions unresolved: Can additional legs make robots faster and more adaptable, and how do these benefits depend on environmental conditions? Here, we develop a physics-designed control framework integrating geometric and statistical mechanics to uncover controllers that emerge with increasing morphological complexity.…
+
+---
+
+### [Many-Legged Morphology Enables Dynamic Robotic Climbing](https://arxiv.org/abs/2612.48389v1)
+
+- **arXiv**: `2612.48389v1`  |  **提交日期**: 2026-12-30
+- **作者**: Massimiliano Iaschi, Jianfeng Lin, Tianyu Wang, Juntao He, Aleksandar Boskovic, Lorenzo Dolfi et al.
+
+A wide variety of climbing robots have been developed for locomotion across different surfaces. Despite substantial progress, at the kilogram scale, combining terrestrial versatility with simplicity in mechanics and control remains challenging. Moreover, most existing platforms rely on relatively few supporting limbs, making local attachment loss potentially destabilizing and often motivating conservative quasi-static locomotion. Inspired by the performance of elongate many-legged robots on complex terrestrial terrains, we hypothesize that their elongated, low-profile geometry and spatially…
+
+---
+
+### [RigSDF: Real-Time Signed Distance Fields for Skinned Articulated Rigs](https://arxiv.org/abs/2612.48117v1)
+
+- **arXiv**: `2612.48117v1`  |  **提交日期**: 2026-12-30
+- **作者**: Hunor Laczkó, Meysam Madadi, Sergio Escalera, Hugo Bertiche Argila, Thabo Beeler
+
+Articulated characters continually change pose as they interact with one another and their surroundings. To keep these interactions plausible, a system must tell when surfaces meet and how they should move apart. Collision and contact queries need that information quickly. A signed distance field reports both distance to a surface and which side a point lies on, but a skinned rig defines a deforming surface rather than providing these quantities directly. Mesh queries must re-skin it and update a bounding volume hierarchy (BVH) every frame, while learned body fields require motion-capture…
+
+---
+
+### [OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers](https://arxiv.org/abs/2612.47947v1)
+
+- **arXiv**: `2612.47947v1`  |  **提交日期**: 2026-12-30
+- **作者**: Philip Niu, Xiaofeng Han, Sylvie Pan, Yang Wang
+
+Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building, reusing and evaluating legged controllers under common test conditions. For analytical feedback, model-based optimization, reinforcement learning and motion imitation, OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible…
+
+---
+
+### [EgoHID: Video-based Human Identification from an Egocentric Perspective](https://arxiv.org/abs/2612.47925v1)
+
+- **arXiv**: `2612.47925v1`  |  **提交日期**: 2026-12-30
+- **作者**: Shiwen Cao, Chuanfu Shen, Zirui Zhou, Lingfei Li, Manuel J. Marín-Jiménez, Shiqi Yu
+
+Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds. Perceiving crowds from a moving egocentric view brings three challenges: invisible faces, clothing changes, and frequent occlusions. Image-based person search locates and identifies targets in scenes, but relies on single-frame appearance and fails under these challenges. Video-based methods accumulate clothes-invariant shape and motion cues across frames, yet existing video ReID and gait methods only match pre-cropped clips without multi-person localization, as prior…
+
+---
+
+### [Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry](https://arxiv.org/abs/2612.47924v1)
+
+- **arXiv**: `2612.47924v1`  |  **提交日期**: 2026-12-30
+- **作者**: Wei Chen, Sheng Liu, Erwei Yin
+
+Robust trajectory estimation is crucial for autonomous robot localization under aggressive motion and unreliable sensing. Existing odometry systems often drift in dynamic environments, such as under illumination variations, in low-texture settings, or during aggressive maneuvers. Classical redundancy-based methods struggle with unmodeled dynamic disturbances and transient total outages. In contrast, learning-based remedies often incur prohibitive latency and negative transfer that corrupts otherwise healthy front-ends. To address these challenges, we present MotionShield, a plug-and-play…
+
+---
+
+### [StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome](https://arxiv.org/abs/2612.47639v1)
+
+- **arXiv**: `2612.47639v1`  |  **提交日期**: 2026-12-30
+- **作者**: Yaonan Qu
+
+Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining? We study five generations of StreamDNA using three evolutionary seeds per arm. Widening a frozen 2,560-byte rule from 64 to 2,048 units per hidden layer raises vision accuracy from 74.5% to 100.0% and distractor memory from 58.3% to 93.1%. Dual eligibility traces support 15-step one-shot attribution even after removing a motor gate and a consolidation multiplier (62.5 +/- 23.3%, mean +/- sample SD). We then evolve a vertex and an edge rule across six simulated 2D environments. With…
+
+---
+
+### [Where There's a Preference, There's a Way: Embodiment-Aware, Language-Guided Off-Road Planning](https://arxiv.org/abs/2612.47557v1)
+
+- **arXiv**: `2612.47557v1`  |  **提交日期**: 2026-12-30
+- **作者**: Pranay Meshram, Jillian Manjarrez Guerrero, Chengxi Luo, Souma Chowdhury, Chen Wang, Ehsan Esfahani et al.
+
+After a storm, an operator asks a robot to avoid a waterlogged meadow on its way to a damaged culvert. The same detour can be slower or riskier for a wheeled robot than for a quadruped. To choose between crossing the meadow and taking the detour, our language-guided planner PREFER (Preference-conditioned Reasoning over Embodiment Features for Efficient Routing) weighs the operator's local terrain preference against whole-route objectives, such as minimizing travel time for the intended robot. It learns how to score routes from alternatives for each request, without optimal demonstrations. How…
+
+---
+
+### [When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery](https://arxiv.org/abs/2612.47421v1)
+
+- **arXiv**: `2612.47421v1`  |  **提交日期**: 2026-12-29
+- **作者**: Hao Zhang, Yuping Yan, Yitian Hong, Luying Feng, Tianhong Wang, Fengqi Dai et al.
+
+A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its original goal? We present a closed-loop foothold planner that uses the same fixed foothold-tracking controller for forward steps and recovery. The planner combines terrain geometry from depth images with recent motion and contact history. For each candidate step, it predicts foot placement, body motion, and the likelihood of landing near the target and…
+
+---
+
+### [Pain as a Common Interface Between Failure Models and Robot Policies](https://arxiv.org/abs/2612.47391v1)
+
+- **arXiv**: `2612.47391v1`  |  **提交日期**: 2026-12-29
+- **作者**: Andrey Morozov
+
+The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal model predicts how hot a motor gets, and a walking controller is trained to keep this motor cool. The same controller cannot help when a gear is worn. Nature has one signal for all such problems. Pain tells a human or an animal that a part of the body is in trouble, and helps to protect this part. Inspired by this, we propose pain as a common interface between failure models and robot policies. Every failure model is…
+
+---
+
 ## 📅 2026-12-30
 
 ### [Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles](https://arxiv.org/abs/2612.47032v1)

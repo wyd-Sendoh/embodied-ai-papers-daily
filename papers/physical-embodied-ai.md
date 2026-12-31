@@ -2,6 +2,71 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2026-12-31
+
+### [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312v1)
+
+- **arXiv**: `2612.48312v1`  |  **提交日期**: 2026-12-30
+- **作者**: Rongkang Chen, Yuchen Kang, Lei Yi
+
+3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose quality and feasibility judgments rest on explicit criteria, recorded check results, and traceable evidence. Its stage-aware generator extracts traceable requirements and reference visual cues into a…
+
+---
+
+### [HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting](https://arxiv.org/abs/2612.48250v1)
+
+- **arXiv**: `2612.48250v1`  |  **提交日期**: 2026-12-30
+- **作者**: Rachid El Montassir, Olivier Pannekoucke, Corentin Lapeyre
+
+This work proposes a hybrid approach that combines Physics and Artificial Intelligence (AI) for cloud cover nowcasting. It addresses the limitations of traditional deep learning methods in producing realistic and physically consistent results that can generalise to unseen data. The proposed approach, named HyPhAICC, enforces a physical behaviour. In the first model, denoted HyPhAICC-1, a multi-level advection dynamics is considered as a hard constraint for a trained U-Net model. Our experiments show that the hybrid formulation outperforms not only traditional deep learning methods, but also…
+
+---
+
+### [TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots](https://arxiv.org/abs/2612.48208v1)
+
+- **arXiv**: `2612.48208v1`  |  **提交日期**: 2026-12-30
+- **作者**: Zoe Li, Andy Peng, Qianshi Zou, Xu Chen
+
+Two cameras can agree simply because both inspected the wrong rack row. We study how the provenance and spatial alignment of observations constrain a supervisor's decision to rule out a target. TetrisDog XR specifies how an interface should display the selected region, the evidence covering it, and the conclusions that must be withdrawn when a spatial mapping changes. We derive exact check budgets under uncertain registrations and characterize when spending a single trusted reference check preserves the ability to complete verification. In a synthetic rack audit, a shared one-row shift…
+
+---
+
+### [Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback](https://arxiv.org/abs/2612.47764v1)
+
+- **arXiv**: `2612.47764v1`  |  **提交日期**: 2026-12-30
+- **作者**: Raahim Arbaz, Walid Khalid, Muhammad Ibrahim Khalid, Daneyal Rafique, Irtaza Khalid
+
+Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further,…
+
+---
+
+### [Zero-shot Puncture Detection for Soft Robots with a Single IMU](https://arxiv.org/abs/2612.47452v1)
+
+- **arXiv**: `2612.47452v1`  |  **提交日期**: 2026-12-29
+- **作者**: Tejonidhi R. Deshpande, Rishabh Goel, Yunzhi Li, Xiaonan Huang, Yaman Sangar, Josiah Hester et al.
+
+Soft robots promise safe and compliant interaction. With applications ranging from surgical robotics to search and rescue, these machines often encounter rough interaction with their environment. Soft silicone pneumatic actuators are particularly well suited for powering these systems, providing smooth, flexible, and adaptive movement. While they are inherently adaptable, they remain vulnerable to punctures, which can alter their morphology and disrupt control, limiting their use in real-world environments. To address this, one must identify the punctured chamber so recovery measures can be…
+
+---
+
+### [A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents](https://arxiv.org/abs/2612.47401v1)
+
+- **arXiv**: `2612.47401v1`  |  **提交日期**: 2026-12-29
+- **作者**: Haochen Zhang, Sachit Mahajan, Omid Alizadeh, Richard Kim, Yonatan Bisk, Luca Carlone
+
+Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and latency constraints. Thus we ask, what makes a useful memory representation for embodied agents? Recent work has proposed many ways to represent memory, yet their evaluations are primarily focused on one or two metrics, and often in a full-context non-streaming manner, making it difficult to compare. Instead, we implement a systematic evaluation…
+
+---
+
+### [Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI](https://arxiv.org/abs/2612.46877v2)
+
+- **arXiv**: `2612.46877v2`  |  **提交日期**: 2026-12-29
+- **作者**: Hiroki Ishizuka, Chiaki Ishiguro
+
+Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to such requests in the same way humans do. We compared judgments from 400 Japanese-speaking adults and eight LLMs across 40 scenarios varying in interpersonal relationship, emotional state, and interaction setting. Eight candidate agent behaviors, including a non-contact response, were evaluated with and without an…
+
+---
+
 ## 📅 2026-12-30
 
 ### [Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI](https://arxiv.org/abs/2612.46877v1)
