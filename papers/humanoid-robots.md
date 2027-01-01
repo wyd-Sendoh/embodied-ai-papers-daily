@@ -2,6 +2,53 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2027-01-01
+
+### [CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.51062v1)
+
+- **arXiv**: `2612.51062v1`  |  **提交日期**: 2026-12-31
+- **作者**: Ruturaj S. Sambhus, Dohyeon Kim, Kaveh Akbari Hamed
+
+This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures.…
+
+---
+
+### [SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions](https://arxiv.org/abs/2612.50642v1)
+
+- **arXiv**: `2612.50642v1`  |  **提交日期**: 2026-12-31
+- **作者**: Sen Peng, Xin Ma, Hu Li, Yue Cheng, Junfan Lin, Hui Li et al.
+
+Executing prescribed whole-body motions in environments shared with people requires humanoid robots to ensure human safety while preserving the intended motion as much as possible. Adjustments to avoid immediate contact may introduce subsequent risks to nearby individuals or compromise motion continuity. We introduce SafeRuna, a MuJoCo benchmark for evaluating safe humanoid motion execution under dynamic human intrusions. SafeRuna uses prescribed motions as a common reference for identifying potential human-robot conflicts and assessing motion preservation. Across seven public venues, the…
+
+---
+
+### [Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots](https://arxiv.org/abs/2612.50307v1)
+
+- **arXiv**: `2612.50307v1`  |  **提交日期**: 2026-12-31
+- **作者**: Yuzhe Gu, Reva Agarwal, Andrew Tao, Benjamin Irving, Xiaoliang "David'' Wei, Yi Zhang
+
+Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have. We introduce \textbf{Robometrics}, a benchmark that is grounded in a well-established assessment of early human development. Our benchmark comprises 150 tasks for a simulated…
+
+---
+
+### [Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion](https://arxiv.org/abs/2612.50214v1)
+
+- **arXiv**: `2612.50214v1`  |  **提交日期**: 2026-12-31
+- **作者**: Xiaoyu Xu
+
+Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports. A conditional feasible motion family captures which closed-loop trajectories complete a route for a given body state, terrain geometry, and command. Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and…
+
+---
+
+### [DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions](https://arxiv.org/abs/2612.49972v1)
+
+- **arXiv**: `2612.49972v1`  |  **提交日期**: 2026-12-31
+- **作者**: Haecheol Park, Hyunho Noh, Jaehong Kim, Kamin Lee, Hyoeun Kim, Beomjoon Kim
+
+Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion…
+
+---
+
 ## 📅 2026-12-31
 
 ### [Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation](https://arxiv.org/abs/2612.49133v1)

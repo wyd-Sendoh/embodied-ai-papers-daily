@@ -2,6 +2,134 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2027-01-01
+
+### [WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene](https://arxiv.org/abs/2612.51197v1)
+
+- **arXiv**: `2612.51197v1`  |  **提交日期**: 2026-12-31
+- **作者**: Jiahua Dong, Shuai Tang, Yu-Xiong Wang
+
+Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video…
+
+---
+
+### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122v1)
+
+- **arXiv**: `2612.51122v1`  |  **提交日期**: 2026-12-31
+- **作者**: Ciem Cornelissen, Sam Leroux, Pieter Simoens
+
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with…
+
+---
+
+### [Modeling Longitudinal Patient States with an EHR World Model](https://arxiv.org/abs/2612.51114v1)
+
+- **arXiv**: `2612.51114v1`  |  **提交日期**: 2026-12-31
+- **作者**: Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong Sun, Yanfeng Wang, Ya Zhang et al.
+
+Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal…
+
+---
+
+### [When Does Prediction Help Planning? A Survey of World Models for Language Agents](https://arxiv.org/abs/2612.51004v1)
+
+- **arXiv**: `2612.51004v1`  |  **提交日期**: 2026-12-31
+- **作者**: Tusher Bhomik, Soumik Bhattacharjee
+
+Language agents use world models to anticipate the consequences of actions, plan, and learn policies. It remains unclear how reliably predictive fidelity guides model selection. We classify 126 studies by world model construction, utilization, and application domain. We examine prediction metrics and conduct an exploratory synthesis of 1,431 pairwise comparisons from 41 studies. After excluding pairs in which exactly one variant is the study's proposed method, we find that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average across 26…
+
+---
+
+### [Reversed Action Effects in Driving World Models](https://arxiv.org/abs/2612.50937v1)
+
+- **arXiv**: `2612.50937v1`  |  **提交日期**: 2026-12-31
+- **作者**: Jewel Benny
+
+World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is…
+
+---
+
+### [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](https://arxiv.org/abs/2612.50734v1)
+
+- **arXiv**: `2612.50734v1`  |  **提交日期**: 2026-12-31
+- **作者**: Yuhao Wei, Ze Xu, Delin Ouyang, Chen Yang, Rende Cheng, Yingchen Wang et al.
+
+World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these…
+
+---
+
+### [Ontology World Models](https://arxiv.org/abs/2612.50332v1)
+
+- **arXiv**: `2612.50332v1`  |  **提交日期**: 2026-12-31
+- **作者**: Jingyuan Wang, Dayan Pan, Lin William Cong, Xiaojian Wang
+
+Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a…
+
+---
+
+### [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](https://arxiv.org/abs/2612.50227v1)
+
+- **arXiv**: `2612.50227v1`  |  **提交日期**: 2026-12-31
+- **作者**: Guangjin Pan, Zhiqiang Yuan, Minjie Tang, Lu Bai, Jeongwan Kang, Henk Wymeersch
+
+Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable…
+
+---
+
+### [One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models](https://arxiv.org/abs/2612.49893v1)
+
+- **arXiv**: `2612.49893v1`  |  **提交日期**: 2026-12-31
+- **作者**: Shubh Garg, Divyansh Pandey, Kapil Wanaskar, Aman Chadha, Vinija Jain, Gaytri Jena et al.
+
+We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models. First, diagnostic evaluation reveals systematic confounding: a large pretrained video world model (V-JEPA 2) ranks lighting changes above moved objects after camera rotation (AUC 0.40), while seven prediction-based objectives trained with one architecture reach at most 0.55 AUC on revisits. Second, an identifiability proposition with explicit rank and nuisance-coverage assumptions, tested by a pre-registered…
+
+---
+
+### [FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning](https://arxiv.org/abs/2612.49636v1)
+
+- **arXiv**: `2612.49636v1`  |  **提交日期**: 2026-12-31
+- **作者**: Yiqian Liang
+
+Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-intervention framework isolating the scalar interaction between menu-shared and candidate-relative prediction errors with candidate actions and the remaining score fixed. Its Decompose-Intervene-Diagnose design separates these errors, applies deletion, reassignment, background substitution, transport, and residual-direction interventions, and measures…
+
+---
+
+### [Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning](https://arxiv.org/abs/2612.49355v1)
+
+- **arXiv**: `2612.49355v1`  |  **提交日期**: 2026-12-30
+- **作者**: Viet Dung Nguyen, Alexander Ororbia
+
+In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation provides an important starting point for how to design an effective, more neurobiologically-plausible cognitive control system purely in the context of pulse-based transmission. Utilizing modern practical modeling tools from spiking neural networks and self-supervised learning, we demonstrate, using surrogate gradient-descent, how an active inference neuronal…
+
+---
+
+### [Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA](https://arxiv.org/abs/2612.49238v1)
+
+- **arXiv**: `2612.49238v1`  |  **提交日期**: 2026-12-30
+- **作者**: Olivier Sagit
+
+Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric…
+
+---
+
+### [Test-Time Morphology Adaptation for Shared Model-Based Control](https://arxiv.org/abs/2612.48252v2)
+
+- **arXiv**: `2612.48252v2`  |  **提交日期**: 2026-12-30
+- **作者**: Bingsheng Wei, Ziqing Zhou, Yuning Chen, Yuanjun Zhou, Zhongxue Gan, Chun Ouyang
+
+An agent that controls many robot bodies with one learned model must eventually act in a body it was not trained on. Controllers conditioned on a body description are usually deployed zero-shot, and outside the training range their performance can drop sharply even with a correct description. We study a model-based alternative that keeps all networks fixed at deployment and adapts only the body embedding. One agent with a latent world model and a planner is trained jointly on ten walker and humanoid bodies from the DeepMind Control Suite, conditioned on graph-encoder embeddings of their body…
+
+---
+
+### [LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models](https://arxiv.org/abs/2612.48061v2)
+
+- **arXiv**: `2612.48061v2`  |  **提交日期**: 2026-12-30
+- **作者**: Chengen Xie, Haochen Tian, Yihong Xu, Alexandre Boulch, Zhenjie Yang, Hongyang Li et al.
+
+Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for policy learning. To close this gap, we introduce LaGym, the first latent world model framework that supports end-to-end policy learning and closed-loop interaction in real-world driving scenes. Starting from sensor observations and ego state, an end-to-end policy repeatedly plans from imagined states. To train the framework, we construct LaGym-Data through targeted trajectory…
+
+---
+
 ## 📅 2026-12-31
 
 ### [QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114v1)

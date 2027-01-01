@@ -2,6 +2,17 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2027-01-01
+
+### [Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty](https://arxiv.org/abs/2612.49213v1)
+
+- **arXiv**: `2612.49213v1`  |  **提交日期**: 2026-12-30
+- **作者**: Yeseul E. Chang, Woosang Lim, Jaewoo Lee
+
+When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. A 2x2 design varies visual evidence…
+
+---
+
 ## 📅 2026-12-31
 
 ### [AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI](https://arxiv.org/abs/2612.48312v1)

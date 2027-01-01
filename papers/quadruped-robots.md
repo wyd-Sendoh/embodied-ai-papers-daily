@@ -2,6 +2,35 @@
 
 _自动追踪 arXiv 最新论文，最新更新在最上方。_
 
+## 📅 2027-01-01
+
+### [Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches](https://arxiv.org/abs/2612.50580v1)
+
+- **arXiv**: `2612.50580v1`  |  **提交日期**: 2026-12-31
+- **作者**: Tolga Demirdal, Bora Güneş, Arda Alnıak, Afşar Saranlı, M. Mert Ankaralı, Sinan Kalkan et al.
+
+Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale. In this paper, we present OGAM-VO, a learned stereo visual odometry system that extends sparse patch tracking to a calibrated stereo pair. For each patch, we introduce a single additional correspondence in the right image of the same stereo pair, which makes metric scale and patch depth observable without camera motion. Previous systems…
+
+---
+
+### [KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation](https://arxiv.org/abs/2612.50234v1)
+
+- **arXiv**: `2612.50234v1`  |  **提交日期**: 2026-12-31
+- **作者**: Qijin Song, Weibang Bai
+
+General-purpose robotic agents face significant end-to-end latency when performing dynamic manipulation, spanning from target observation capture to gripper closure. Targets move continuously throughout perception, reasoning, and execution, so grasps planned from stale observations frequently fail. This creates a core decision challenge for the agent, which needs to judge both when to acquire additional observations and when to commit to interception. We introduce KalmanAgent, a training-free framework that adapts the prediction and update principle of Kalman filtering to a frozen…
+
+---
+
+### [QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation](https://arxiv.org/abs/2612.50035v1)
+
+- **arXiv**: `2612.50035v1`  |  **提交日期**: 2026-12-31
+- **作者**: Gal Versano, Itzik Klein
+
+Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to challenging operational conditions (e.g., darkness, dust, or high dynamics). Under these conditions, navigation relies solely on inertial sensors and leg odometry. In the latter, velocity measurements are corrupted by contact detection errors, foot deformation, and kinematic model inaccuracies, causing position error to accumulate with traveled distance. To enhance leg odometry performance, we propose…
+
+---
+
 ## 📅 2026-12-31
 
 ### [More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion](https://arxiv.org/abs/2612.48841v1)
